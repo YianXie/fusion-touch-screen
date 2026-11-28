@@ -182,6 +182,11 @@ class TouchAdapter:
         self._two_over = None
         return out or []
 
+    def end_recognizer_streams(self) -> list:
+        """Close an open recognizer pan or zoom (before the recognizers move to another view or
+        come off it mid-gesture, so Fusion is not left mid-scroll or mid-magnify)."""
+        return self._pan_out(self._pans.reset()) + self._zoom_out(self._zooms.reset())
+
     def tick(self, now: float) -> list:
         acts = self._machine.tick(now)
         if not acts:

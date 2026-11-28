@@ -387,3 +387,14 @@ def test_zoom_stream_spread_jitter_while_panning_never_zooms():
     assert z.reset() == [] and z.feed(REC_CHANGED, 0.05) == []             # reset = fresh start
     z.reset()
     assert z.feed(REC_BEGAN, 0.3) != [] and z.feed(REC_BEGAN, 0.01) == [ScaledMagnify(pytest.approx(0.015), PH_CHANGED)]
+
+
+def test_zoom_stream_changed_after_reset_rebases_without_a_jump():
+    # review: a reset mid-pinch (e.g. the recognizers moved to another view) followed by a
+    # Changed report must not apply the whole cumulative magnification in one step
+    z = ZoomStream(Config())
+    z.feed(REC_BEGAN, 0.1)
+    z.feed(REC_CHANGED, 0.2)
+    assert z.reset() == [ScaledMagnify(0.0, PH_ENDED)]
+    assert z.feed(REC_CHANGED, 0.5) == []                                  # re-based, no zoom
+    assert z.feed(REC_CHANGED, 0.6) == [ScaledMagnify(pytest.approx(0.15), PH_BEGAN)]

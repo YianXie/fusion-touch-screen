@@ -72,6 +72,8 @@ class EventHook:
         def send_hook(self_, cmd, event):
             self._on_event(self_, cmd, event)
 
+        self._errors.clear()            # a re-enable starts with a fresh fail-safe
+        self._fatal_sent = False
         flags_cb = _FLAGS_IMP(flags_hook)
         send_cb = _SEND_IMP(send_hook)
         self._keep = [self._send_orig, flags_orig, flags_cb, send_cb]

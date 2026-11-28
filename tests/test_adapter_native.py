@@ -270,3 +270,16 @@ def test_find_canvas_view_prefers_the_deepest_match():
                                                 ((400, 300), False, False))
     scale = objc.send_double(win, objc.sel("backingScaleFactor")) or 1.0
     assert adapter.find_canvas_view((400 * scale, 300 * scale), [win]) == inner
+
+
+def test_end_recognizer_streams_closes_open_pan_and_zoom_once(tmp_path, monkeypatch):
+    # review: moving the recognizers to another view (or detaching them) mid-gesture must not
+    # leave Fusion mid-scroll or mid-magnify
+    a = make(tmp_path, monkeypatch=monkeypatch)
+    a.on_pan(1, 4.0, 2.0, 500.0, 300.0, 0)
+    a.on_zoom(1, 0.2, 500.0, 300.0, 0)
+    closing = a.end_recognizer_streams()
+    types = sorted(objc.send_ulong(e, objc.sel("type")) for e, _ in closing)
+    assert types == [22, 30]
+    assert _phases([c for c in closing if objc.send_ulong(c[0], objc.sel("type")) == 22]) == [8]
+    assert a.end_recognizer_streams() == []

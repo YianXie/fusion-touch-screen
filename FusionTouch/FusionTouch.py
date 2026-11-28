@@ -92,10 +92,17 @@ def _sync_recognizers():
         return
     if _hook and _hook.installed and _adapter and _adapter.wants_recognizers():
         view = find_canvas_view(_viewport_px())
-        if view:
+        if view and view != _panrec.attached_view:
+            _end_recognizer_streams()   # moving mid-gesture: close Fusion's open scroll/magnify
             _panrec.attach(view)
-    else:
+    elif _panrec.attached_view:
+        _end_recognizer_streams()
         _panrec.detach()
+
+
+def _end_recognizer_streams():
+    if _adapter:
+        _dispatch(_adapter.end_recognizer_streams())
 
 
 def _on_pan(*report):
@@ -214,7 +221,7 @@ def run(context):
 
         if panrec.available():      # macOS 27: two-finger pans only reach gesture recognizers
             try:
-                _panrec = panrec.TouchRecognizers(_on_pan, _on_zoom)
+                _panrec = panrec.TouchRecognizers(_on_pan, _on_zoom, on_error=_adapter.log_error)
                 _panrec.install()
                 _adapter.recognizer_active = True
                 _sync_recognizers()

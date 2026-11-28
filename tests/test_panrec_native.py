@@ -148,3 +148,39 @@ def test_pinch_recognizer_overrides_magnify_and_survives_a_trackpad_event():
         assert objc.send_long(pinch, objc.sel("state")) == 0
     finally:
         r.remove()
+
+
+def test_callback_exception_is_reported_to_on_error():
+    def boom(*a):
+        raise RuntimeError("kaput")
+    errors = []
+    r = panrec.TouchRecognizers(boom, boom, on_error=errors.append)
+    r.install()
+    view = new_view()
+    r.attach(view)
+    recs = by_class(view)
+    try:
+        objc.send_id_id(r.target, objc.sel(panrec.PAN_ACTION), recs["NSPanGestureRecognizer"])
+        objc.send_id_id(r.target, objc.sel(panrec.ZOOM_ACTION), recs[panrec.PINCH_CLASS.decode()])
+    finally:
+        r.remove()
+    assert len(errors) == 2 and all("kaput" in e for e in errors)
+
+
+REQUIRED = [("NSPanGestureRecognizer", "setMinimumNumberOfTouches:"),
+            ("NSPanGestureRecognizer", "setMaximumNumberOfTouches:"),
+            ("NSPanGestureRecognizer", "setAllowedTouchTypes:"),
+            ("NSEvent", "touchesMatchingPhase:inView:")]
+
+
+@pytest.mark.parametrize("missing", REQUIRED)
+def test_available_checks_every_macos27_selector(monkeypatch, missing):
+    names = {objc.cls(c): c for c, _ in REQUIRED}
+    real = objc.responds
+
+    def fake(obj, selector, instances=False):
+        if (names.get(obj), selector) == missing:
+            return False
+        return real(obj, selector, instances)
+    monkeypatch.setattr(objc, "responds", fake)
+    assert panrec.available() is False

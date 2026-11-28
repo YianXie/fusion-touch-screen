@@ -14,6 +14,7 @@ from __future__ import annotations
 import ctypes
 import math
 import os
+import traceback
 
 from . import objc
 
@@ -70,14 +71,22 @@ def _ensure_class(name: bytes, superclass: str, methods: list) -> int:
     return klass
 
 
+# Every macOS 27 selector the recognizers call later (a missing one would raise inside Fusion).
+_REQUIRED = (("NSPanGestureRecognizer", "setMinimumNumberOfTouches:"),
+             ("NSPanGestureRecognizer", "setMaximumNumberOfTouches:"),
+             ("NSPanGestureRecognizer", "setAllowedTouchTypes:"),
+             ("NSEvent", "touchesMatchingPhase:inView:"))
+
+
 def available() -> bool:
-    return objc.responds(objc.cls("NSPanGestureRecognizer"), "setMinimumNumberOfTouches:", instances=True)
+    return all(objc.responds(objc.cls(c), s, instances=True) for c, s in _REQUIRED)
 
 
 class TouchRecognizers:
-    def __init__(self, on_pan, on_zoom):
+    def __init__(self, on_pan, on_zoom, on_error=None):
         self._on_pan = on_pan
         self._on_zoom = on_zoom
+        self._on_error = on_error
         self.target = None
         self._recs = []
         self.attached_view = None
@@ -166,7 +175,7 @@ class TouchRecognizers:
             dy = -t.y if view and _get_bool(view, s("isFlipped")) else t.y
             self._on_pan(objc.send_long(rec, s("state")), t.x, dy, *_where(rec, view))
         except Exception:   # never let an exception reach AppKit
-            pass
+            self._report("pan action")
 
     def _zoom_action(self, self_, cmd, rec) -> None:
         try:
@@ -175,7 +184,14 @@ class TouchRecognizers:
             total = objc.send_double(rec, s("magnification"))
             self._on_zoom(objc.send_long(rec, s("state")), total, *_where(rec, view))
         except Exception:
-            pass
+            self._report("zoom action")
+
+    def _report(self, where: str) -> None:
+        if self._on_error:
+            try:
+                self._on_error("%s failed:\n%s" % (where, traceback.format_exc()))
+            except Exception:
+                pass
 
     # -- the pinch recognizer subclass: give up on a one-finger drag ---------------------------
     def _pinch_touches(self, rec, cmd, event, sup) -> None:

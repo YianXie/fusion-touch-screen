@@ -45,7 +45,9 @@ hand; changes apply at your next gesture):
 
 Two fingers can pan and zoom in the same motion.
 
-Advanced, used only on macOS before 27 (where two-finger gestures still arrive as events):
+Advanced, used only for two-finger gestures that arrive as events: on macOS before 27, and
+on macOS 27 until the recognizers are attached to the 3D canvas (they are not when the
+add-in can't find the canvas view or the recognizers fail to install):
 `simultaneous`, `pan_lock_px`, `gesture_timeout_s`, `zoom_share`, `min_decide_s`,
 `max_undecided_s`.
 

@@ -43,3 +43,9 @@ def test_non_object_json_gives_defaults(tmp_path):
     p = tmp_path / "settings.json"
     p.write_text("[1, 2]")
     assert load_config(str(p)) == Config()
+
+
+def test_non_finite_numbers_fall_back(tmp_path):
+    p = tmp_path / "settings.json"
+    p.write_text('{"orbit_speed": Infinity, "pan_speed": NaN, "zoom_speed": -Infinity}')
+    assert load_config(str(p)) == Config()

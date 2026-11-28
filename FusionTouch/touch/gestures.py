@@ -261,6 +261,7 @@ class ZoomStream:
         self._cfg = cfg
         self._acc = 0.0
         self._prev = 0.0
+        self._open = False      # a Began or Changed report seen since the last reset
         self._zooming = False
 
     def set_config(self, cfg: Config) -> None:
@@ -275,6 +276,11 @@ class ZoomStream:
             return []
         if state == REC_BEGAN:
             self._prev = 0.0
+        elif not self._open:        # Changed after a reset: re-base on the total, no jump
+            self._open = True
+            self._prev = total
+            return []
+        self._open = True
         dmag, self._prev = total - self._prev, total
         if self._zooming:
             return [ScaledMagnify(dmag * self._cfg.zoom_speed, PH_CHANGED)]
@@ -287,6 +293,7 @@ class ZoomStream:
     def reset(self) -> list:
         self._acc = 0.0
         self._prev = 0.0
+        self._open = False
         if not self._zooming:
             return []
         self._zooming = False

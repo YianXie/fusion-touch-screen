@@ -151,3 +151,18 @@ def test_dispatch_from_outside_uses_original(recorder):
     h.remove()
     assert recorder == [(ev, True)]
 
+
+
+def test_fail_safe_works_again_after_reinstall(recorder):
+    fatal = []
+
+    def boom(ev, t):
+        raise RuntimeError("kaput")
+    h = EventHook(boom, fatal.append, {22})
+    for round_ in (1, 2):
+        h.install()
+        send(scroll_ev())                       # one error: still installed after a re-enable
+        assert h.installed
+        for _ in range(7):
+            send(scroll_ev())
+        assert not h.installed and len(fatal) == round_
