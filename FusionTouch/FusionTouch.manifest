@@ -1,0 +1,11 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "e2d7c1a9-3b48-4f6e-a0c5-81f94d2b7e36",
+  "author": "",
+  "description": { "": "Touchscreen orbit, pan and zoom for Fusion's 3D view." },
+  "version": "0.1.0",
+  "runOnStartup": false,
+  "supportedOS": "mac",
+  "editEnabled": true
+}
