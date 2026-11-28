@@ -38,7 +38,7 @@ hand; changes apply at your next gesture):
 | `pan_invert` | `false` | Flip pan direction |
 | `debug_log` | `false` | Write `FusionTouch/debug.log` |
 
-Advanced: `pan_lock_px`, `zoom_lock`, `max_undecided_s`, `gesture_timeout_s` tune how a
+Advanced: `pan_lock_px`, `zoom_share`, `min_decide_s`, `max_undecided_s`, `gesture_timeout_s` tune how a
 two-finger gesture is classified as pan or zoom.
 
 ## How it works / caveats

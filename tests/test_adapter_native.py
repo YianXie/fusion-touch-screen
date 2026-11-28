@@ -23,8 +23,9 @@ def scroll_ev(phase_cg=1, dy=2, pid=PID):
     return objc.ns_from_cg(ev)
 
 
-def translate_ev(dx, cg132):
+def translate_ev(dx, cg132, ts=1.0):
     ev = objc.cg_create(29)
+    objc.cg_set_timestamp(ev, int(ts * 1e9))
     for f, v in [(110, 4), (132, cg132), (41, PID)]:
         objc.cg_set_int(ev, f, v)
     objc.cg_set_double(ev, 119, dx)
@@ -92,10 +93,10 @@ def test_non_design_product_passes_through(tmp_path, monkeypatch):
 
 def test_adapter_pans_two_finger_translate(tmp_path, monkeypatch):
     a = make(tmp_path, over=True, monkeypatch=monkeypatch)
-    first = translate_ev(3.0, 1)
+    first = translate_ev(3.0, 1, ts=1.0)
     t = objc.send_ulong(first, objc.sel("type"))
     assert a.handle(first, t) == []                     # undecided -> dropped
-    out = a.handle(translate_ev(5.0, 2), t)             # 8 px > 6 -> pan locks
+    out = a.handle(translate_ev(5.0, 2, ts=1.13), t)    # 8 px after 0.13 s -> pan locks
     assert len(out) == 1 and out[0][1] is False
     assert objc.send_ulong(out[0][0], objc.sel("type")) == 22
     assert objc.send_double(out[0][0], objc.sel("scrollingDeltaX")) == pytest.approx(-12.0)
@@ -119,19 +120,19 @@ def test_two_finger_canvas_check_rechecked_until_lock(tmp_path, monkeypatch):
     answers = iter([False, False, True, True, True])
     monkeypatch.setattr(adapter, "is_over_canvas", lambda ev, vp: next(answers))
     a = make(tmp_path)
-    first = translate_ev(1.0, 1)
+    first = translate_ev(1.0, 1, ts=1.0)
     t = objc.send_ulong(first, objc.sel("type"))
     a.handle(first, t)
-    a.handle(translate_ev(1.0, 2), t)
-    out = a.handle(translate_ev(6.0, 2), t)        # 8 px total -> locks while over canvas
+    a.handle(translate_ev(1.0, 2, ts=1.05), t)
+    out = a.handle(translate_ev(6.0, 2, ts=1.13), t)   # 8 px total -> locks while over canvas
     assert out and objc.send_ulong(out[0][0], objc.sel("type")) == 22
 
 
 def test_two_finger_not_over_canvas_at_lock_passes_through(tmp_path, monkeypatch):
     monkeypatch.setattr(adapter, "is_over_canvas", lambda ev, vp: False)
     a = make(tmp_path)
-    first = translate_ev(3.0, 1)
+    first = translate_ev(3.0, 1, ts=1.0)
     t = objc.send_ulong(first, objc.sel("type"))
     assert a.handle(first, t) is None
-    assert a.handle(translate_ev(5.0, 2), t) is None
-    assert a.handle(translate_ev(5.0, 2), t) is None
+    assert a.handle(translate_ev(5.0, 2, ts=1.05), t) is None
+    assert a.handle(translate_ev(5.0, 2, ts=1.13), t) is None

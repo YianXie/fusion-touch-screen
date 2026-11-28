@@ -44,6 +44,9 @@ class PanScroll:
 
 
 _IDLE, _UNDECIDED, _PAN, _ZOOM = "idle", "undecided", "pan", "zoom"
+# Magnification -> approximate finger-spread change in points (two fingers ~200 pt apart), so
+# pinch and drag evidence are compared in the same unit.
+ZOOM_PTS_PER_UNIT = 200.0
 _TWO_FINGER = (TRANSLATE, MAGNIFY, ROTATE)
 
 
@@ -106,16 +109,19 @@ class GestureMachine:
         if f.kind == TRANSLATE:
             self._tx += f.dx
             self._ty += f.dy
-        elif f.kind == MAGNIFY:
+        elif f.kind == MAGNIFY and f.phase != PH_BEGAN:
+            # the Began magnify is a landing spike from the fingers touching down: ignore it
             self._mag += f.magnification
-        pan_ratio = math.hypot(self._tx, self._ty) / self._cfg.pan_lock_px
-        zoom_ratio = abs(self._mag) / self._cfg.zoom_lock
-        if pan_ratio >= 1.0 or zoom_ratio >= 1.0:
-            choice = _PAN if pan_ratio >= zoom_ratio else _ZOOM
-        elif f.timestamp - self._start_ts >= self._cfg.max_undecided_s and (pan_ratio or zoom_ratio):
-            choice = _PAN if pan_ratio >= zoom_ratio else _ZOOM
-        else:
+        pan_pts = math.hypot(self._tx, self._ty)
+        zoom_pts = abs(self._mag) * ZOOM_PTS_PER_UNIT
+        elapsed = f.timestamp - self._start_ts
+        # Thresholds tuned on recorded gestures (docs/research/touch-probe/): pinches move the
+        # finger midpoint too, so zoom wins on spread change relative to translation.
+        ready = elapsed >= self._cfg.min_decide_s and max(pan_pts, zoom_pts) >= self._cfg.pan_lock_px
+        timed_out = elapsed >= self._cfg.max_undecided_s and (pan_pts or zoom_pts)
+        if not (ready or timed_out):
             return []
+        choice = _ZOOM if zoom_pts >= self._cfg.zoom_share * pan_pts else _PAN
         self._state = choice
         if choice == _PAN:
             s = self._pan_scale()
