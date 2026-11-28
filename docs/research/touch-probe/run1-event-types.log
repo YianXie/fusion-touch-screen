@@ -1,0 +1,3216 @@
+   0.002 TouchProbe started
+   0.002 NSApp class: NSKVONotifying_QNSApplication
+   0.414 Hooked: QNSPanel.sendEvent:, QNSWindow.sendEvent:, QNSView.touchesBeganWithEvent:, QNSView.touchesMovedWithEvent:, QNSView.touchesEndedWithEvent:, QNSView.touchesCancelledWithEvent:, QNSView.scrollWheel:, QNSView.magnifyWithEvent:, QNSView.mouseDown:, QNSView.mouseDragged:, QNSView.mouseUp:
+   0.441 APP AppDefined loc=(0,0) flags=0x0
+   0.441 APP Gesture touching=1 types=[1] loc=(684,401) flags=0x0
+   0.458 APP AppKitDefined loc=(0,948) flags=0x0
+   0.458 APP AppKitDefined loc=(0,277) flags=0x0
+   0.458 APP AppKitDefined loc=(0,277) flags=0x0
+   0.458 APP MouseEntered loc=(100,19) flags=0x0
+   0.458 QNSWindow.sendEvent MouseEntered loc=(100,19) flags=0x0
+   0.458 APP CursorUpdate loc=(100,19) flags=0x8
+   0.461 QNSWindow.sendEvent CursorUpdate loc=(100,19) flags=0x8
+   0.461 APP MouseEntered loc=(100,19) flags=0x0
+   0.461 QNSWindow.sendEvent MouseEntered loc=(100,19) flags=0x0
+   0.488 APP AppKitDefined loc=(0,277) flags=0x0
+   0.553 APP AppKitDefined loc=(0,277) flags=0x0
+   0.553 QNSWindow.sendEvent AppKitDefined loc=(0,277) flags=0x0
+   7.534 APP Gesture touching=0 types=[] loc=(102,22) flags=0x0
+   7.534 QNSWindow.sendEvent Gesture touching=0 types=[] loc=(102,22) flags=0x0
+   7.553 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(102,22) flags=0x0
+   7.562 APP MouseMoved loc=(111,29) flags=0x0
+   7.562 QNSWindow.sendEvent MouseMoved loc=(111,29) flags=0x0
+   7.611 APP MouseExited loc=(437,263) flags=0x0
+   7.611 QNSWindow.sendEvent MouseExited loc=(437,263) flags=0x0
+   7.612 APP MouseExited loc=(437,263) flags=0x0
+   7.612 QNSWindow.sendEvent MouseExited loc=(437,263) flags=0x0
+   7.612 APP MouseEntered loc=(948,642) flags=0x0
+   7.612 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.612 APP MouseEntered loc=(948,642) flags=0x0
+   7.612 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.612 APP MouseEntered loc=(948,642) flags=0x0
+   7.612 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.612 APP MouseEntered loc=(948,642) flags=0x0
+   7.612 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.612 APP MouseEntered loc=(948,642) flags=0x0
+   7.612 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.612 APP MouseEntered loc=(948,642) flags=0x0
+   7.612 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.612 APP MouseEntered loc=(948,642) flags=0x0
+   7.612 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.612 APP MouseEntered loc=(948,642) flags=0x0
+   7.612 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.612 APP MouseEntered loc=(948,642) flags=0x0
+   7.612 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.612 APP MouseEntered loc=(948,642) flags=0x0
+   7.612 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.612 APP MouseEntered loc=(948,642) flags=0x0
+   7.612 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.612 APP MouseEntered loc=(948,642) flags=0x0
+   7.612 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.613 APP MouseEntered loc=(948,642) flags=0x0
+   7.613 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.613 APP MouseEntered loc=(948,642) flags=0x0
+   7.613 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.613 APP MouseEntered loc=(948,642) flags=0x0
+   7.613 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.613 APP MouseEntered loc=(948,642) flags=0x0
+   7.613 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.613 APP MouseEntered loc=(948,642) flags=0x0
+   7.613 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.613 APP MouseEntered loc=(948,642) flags=0x0
+   7.613 QNSWindow.sendEvent MouseEntered loc=(948,642) flags=0x0
+   7.620 QNSView.touchesBeganWithEvent Gesture touching=1 types=[1] loc=(989,671) flags=0x0
+   7.657 APP Gesture touching=1 types=[1] loc=(1284,837) flags=0x0
+   7.657 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1284,837) flags=0x0
+   7.674 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1353,860) flags=0x0
+   7.777 APP Gesture touching=1 types=[1] loc=(1365,861) flags=0x0
+   7.778 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1365,861) flags=0x0
+   7.801 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1365,860) flags=0x0
+   7.899 APP Gesture touching=1 types=[1] loc=(1424,668) flags=0x0
+   7.899 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1424,668) flags=0x0
+   7.923 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1424,649) flags=0x0
+   8.020 APP Gesture touching=1 types=[1] loc=(1399,681) flags=0x0
+   8.020 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1399,681) flags=0x0
+   8.045 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1392,699) flags=0x0
+   8.140 APP Gesture touching=1 types=[1] loc=(1381,744) flags=0x0
+   8.140 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1381,744) flags=0x0
+   8.165 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1380,746) flags=0x0
+   8.265 APP Gesture touching=1 types=[1] loc=(1367,750) flags=0x0
+   8.266 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1367,750) flags=0x0
+   8.290 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1365,751) flags=0x0
+   8.399 APP Gesture touching=1 types=[1] loc=(1363,751) flags=0x0
+   8.399 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1363,751) flags=0x0
+  26.510 APP MouseExited loc=(1363,751) flags=0x0
+  26.511 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.511 APP MouseExited loc=(1363,751) flags=0x0
+  26.511 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.511 APP MouseExited loc=(1363,751) flags=0x0
+  26.511 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.511 APP MouseExited loc=(1363,751) flags=0x0
+  26.511 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.511 APP MouseExited loc=(1363,751) flags=0x0
+  26.511 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.511 APP MouseExited loc=(1363,751) flags=0x0
+  26.511 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.511 APP MouseExited loc=(1363,751) flags=0x0
+  26.511 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.511 APP MouseExited loc=(1363,751) flags=0x0
+  26.511 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.511 APP MouseExited loc=(1363,751) flags=0x0
+  26.511 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.511 APP MouseExited loc=(1363,751) flags=0x0
+  26.511 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.511 APP MouseExited loc=(1363,751) flags=0x0
+  26.511 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.511 APP MouseExited loc=(1363,751) flags=0x0
+  26.511 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.511 APP MouseExited loc=(1363,751) flags=0x0
+  26.511 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.512 APP MouseExited loc=(1363,751) flags=0x0
+  26.512 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.512 APP MouseExited loc=(1363,751) flags=0x0
+  26.512 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.512 APP MouseExited loc=(1363,751) flags=0x0
+  26.512 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.512 APP MouseExited loc=(1363,751) flags=0x0
+  26.512 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.512 APP MouseExited loc=(1363,751) flags=0x0
+  26.512 QNSWindow.sendEvent MouseExited loc=(1363,751) flags=0x0
+  26.540 APP MouseEntered loc=(354,22) flags=0x0
+  26.540 QNSWindow.sendEvent MouseEntered loc=(354,22) flags=0x0
+  26.540 APP CursorUpdate loc=(354,22) flags=0x8
+  26.544 QNSWindow.sendEvent CursorUpdate loc=(354,22) flags=0x8
+  26.545 APP MouseEntered loc=(354,22) flags=0x0
+  26.545 QNSWindow.sendEvent MouseEntered loc=(354,22) flags=0x0
+  26.545 APP MouseMoved loc=(354,22) flags=0x0
+  26.545 QNSWindow.sendEvent MouseMoved loc=(354,22) flags=0x0
+  26.545 APP LMouseDown btn=0 clicks=1 subtype=0 loc=(354,22) flags=0x0
+  26.545 QNSWindow.sendEvent LMouseDown btn=0 clicks=1 subtype=0 loc=(354,22) flags=0x0
+  26.546 QNSView.mouseDown LMouseDown btn=0 clicks=1 subtype=0 loc=(354,22) flags=0x0
+  26.546 APP LMouseUp btn=0 clicks=1 subtype=0 loc=(354,22) flags=0x0
+  26.546 QNSWindow.sendEvent LMouseUp btn=0 clicks=1 subtype=0 loc=(354,22) flags=0x0
+  26.546 QNSView.mouseUp LMouseUp btn=0 clicks=1 subtype=0 loc=(354,22) flags=0x0
+  26.546 APP MouseExited loc=(852,372) flags=0x0
+  26.546 QNSWindow.sendEvent MouseExited loc=(852,372) flags=0x0
+  26.546 APP MouseExited loc=(852,372) flags=0x0
+  26.546 QNSWindow.sendEvent MouseExited loc=(852,372) flags=0x0
+  26.582 APP AppDefined loc=(0,0) flags=0x0
+  26.582 APP AppDefined loc=(0,0) flags=0x0
+  26.604 APP AppKitDefined loc=(0,993) flags=0x0
+  26.604 APP AppDefined loc=(0,0) flags=0x0
+  26.604 APP AppDefined loc=(0,0) flags=0x0
+  26.604 APP AppDefined loc=(0,0) flags=0x0
+  26.640 APP AppKitDefined loc=(0,948) flags=0x0
+  31.405 APP Gesture touching=0 types=[] loc=(1363,751) flags=0x0
+  31.405 QNSWindow.sendEvent Gesture touching=0 types=[] loc=(1363,751) flags=0x0
+  31.413 QNSView.touchesBeganWithEvent Gesture touching=1 types=[1] loc=(1363,751) flags=0x0
+  31.526 APP Gesture touching=1 types=[1] loc=(1363,751) flags=0x0
+  31.526 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1363,751) flags=0x0
+  31.526 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1363,751) flags=0x0
+  31.533 APP MouseEntered loc=(1363,751) flags=0x0
+  31.534 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.534 APP CursorUpdate loc=(1363,751) flags=0x8
+  31.534 QNSWindow.sendEvent CursorUpdate loc=(1363,751) flags=0x8
+  31.534 APP MouseEntered loc=(1363,751) flags=0x0
+  31.534 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.534 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.535 APP MouseEntered loc=(1363,751) flags=0x0
+  31.535 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.536 APP MouseEntered loc=(1363,751) flags=0x0
+  31.536 QNSWindow.sendEvent MouseEntered loc=(1363,751) flags=0x0
+  31.540 APP MouseMoved loc=(1364,751) flags=0x0
+  31.540 QNSWindow.sendEvent MouseMoved loc=(1364,751) flags=0x0
+  31.653 APP MouseExited loc=(1438,802) flags=0x0
+  31.653 QNSWindow.sendEvent MouseExited loc=(1438,802) flags=0x0
+  31.653 APP MouseExited loc=(1438,802) flags=0x0
+  31.653 QNSWindow.sendEvent MouseExited loc=(1438,802) flags=0x0
+  31.653 APP MouseExited loc=(1438,802) flags=0x0
+  31.653 QNSWindow.sendEvent MouseExited loc=(1438,802) flags=0x0
+  31.653 APP CursorUpdate loc=(1438,802) flags=0x9
+  31.654 QNSWindow.sendEvent CursorUpdate loc=(1438,802) flags=0x9
+  31.654 APP Gesture touching=1 types=[1] loc=(1438,802) flags=0x0
+  31.654 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1438,802) flags=0x0
+  31.654 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1438,802) flags=0x0
+  31.661 APP MouseMoved loc=(1441,809) flags=0x0
+  31.661 QNSWindow.sendEvent MouseMoved loc=(1441,809) flags=0x0
+  31.661 APP MouseExited loc=(1441,809) flags=0x0
+  31.661 QNSWindow.sendEvent MouseExited loc=(1441,809) flags=0x0
+  31.778 APP Gesture touching=1 types=[1] loc=(1441,884) flags=0x0
+  31.778 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1441,884) flags=0x0
+  31.778 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1441,884) flags=0x0
+  31.788 APP MouseMoved loc=(1441,883) flags=0x0
+  31.788 QNSWindow.sendEvent MouseMoved loc=(1441,883) flags=0x0
+  31.797 APP CursorUpdate loc=(1438,876) flags=0x8
+  31.798 QNSWindow.sendEvent CursorUpdate loc=(1438,876) flags=0x8
+  31.798 APP MouseEntered loc=(1438,876) flags=0x0
+  31.798 QNSWindow.sendEvent MouseEntered loc=(1438,876) flags=0x0
+  31.798 APP MouseEntered loc=(1438,876) flags=0x0
+  31.798 QNSWindow.sendEvent MouseEntered loc=(1438,876) flags=0x0
+  31.899 APP Gesture touching=1 types=[1] loc=(1387,830) flags=0x0
+  31.899 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1387,830) flags=0x0
+  31.899 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1387,830) flags=0x0
+  31.915 APP MouseMoved loc=(1382,828) flags=0x0
+  31.915 QNSWindow.sendEvent MouseMoved loc=(1382,828) flags=0x0
+  32.024 APP Gesture touching=1 types=[1] loc=(1366,818) flags=0x0
+  32.024 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1366,818) flags=0x0
+  32.024 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1366,818) flags=0x0
+  32.040 APP MouseMoved loc=(1364,817) flags=0x0
+  32.040 QNSWindow.sendEvent MouseMoved loc=(1364,817) flags=0x0
+  32.149 APP Gesture touching=1 types=[1] loc=(1350,809) flags=0x0
+  32.149 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1350,809) flags=0x0
+  32.149 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1350,809) flags=0x0
+  32.165 APP MouseMoved loc=(1345,805) flags=0x0
+  32.165 QNSWindow.sendEvent MouseMoved loc=(1345,805) flags=0x0
+  32.182 APP MouseExited loc=(1339,801) flags=0x0
+  32.182 QNSWindow.sendEvent MouseExited loc=(1339,801) flags=0x0
+  32.182 APP CursorUpdate loc=(1339,801) flags=0x9
+  32.184 QNSWindow.sendEvent CursorUpdate loc=(1339,801) flags=0x9
+  32.199 APP CursorUpdate loc=(1335,798) flags=0x8
+  32.201 QNSWindow.sendEvent CursorUpdate loc=(1335,798) flags=0x8
+  32.201 APP MouseEntered loc=(1335,798) flags=0x0
+  32.201 QNSWindow.sendEvent MouseEntered loc=(1335,798) flags=0x0
+  32.201 APP MouseEntered loc=(1335,798) flags=0x0
+  32.201 QNSWindow.sendEvent MouseEntered loc=(1335,798) flags=0x0
+  32.201 APP MouseEntered loc=(1335,798) flags=0x0
+  32.201 QNSWindow.sendEvent MouseEntered loc=(1335,798) flags=0x0
+  32.274 APP Gesture touching=1 types=[1] loc=(1331,793) flags=0x0
+  32.274 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1331,793) flags=0x0
+  32.274 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1331,793) flags=0x0
+  32.290 APP MouseMoved loc=(1331,793) flags=0x0
+  32.290 QNSWindow.sendEvent MouseMoved loc=(1331,793) flags=0x0
+  32.399 APP Gesture touching=1 types=[1] loc=(1331,793) flags=0x0
+  32.399 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1331,793) flags=0x0
+  32.410 APP Pressure loc=(1331,793) flags=0x0
+  32.410 QNSWindow.sendEvent Pressure loc=(1331,793) flags=0x0
+  32.415 APP SystemDefined loc=(1402,793) flags=0x0
+  32.415 APP LMouseDown btn=0 clicks=1 subtype=3 loc=(1331,793) flags=0x0
+  32.416 QNSWindow.sendEvent LMouseDown btn=0 clicks=1 subtype=3 loc=(1331,793) flags=0x0
+  32.417 QNSView.mouseDown LMouseDown btn=0 clicks=1 subtype=3 loc=(1331,793) flags=0x0
+  32.499 APP AppKitDefined loc=(0,948) flags=0x0
+  32.515 APP SystemDefined loc=(1402,793) flags=0x0
+  32.516 APP LMouseUp btn=0 clicks=1 subtype=3 loc=(1331,793) flags=0x0
+  32.516 QNSWindow.sendEvent LMouseUp btn=0 clicks=1 subtype=3 loc=(1331,793) flags=0x0
+  32.516 QNSView.mouseUp LMouseUp btn=0 clicks=1 subtype=3 loc=(1331,793) flags=0x0
+  32.525 APP Gesture touching=1 types=[1] loc=(1331,793) flags=0x0
+  32.525 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1331,793) flags=0x0
+  32.621 APP MouseMoved loc=(1331,792) flags=0x0
+  32.621 QNSWindow.sendEvent MouseMoved loc=(1331,792) flags=0x0
+  32.621 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1331,792) flags=0x0
+  32.652 APP Gesture touching=1 types=[1] loc=(1331,774) flags=0x0
+  32.652 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1331,774) flags=0x0
+  32.724 APP Pressure loc=(1328,756) flags=0x0
+  32.724 QNSWindow.sendEvent Pressure loc=(1328,756) flags=0x0
+  32.732 APP SystemDefined loc=(1399,756) flags=0x0
+  32.732 APP LMouseDown btn=0 clicks=1 subtype=3 loc=(1328,756) flags=0x0
+  32.732 QNSWindow.sendEvent LMouseDown btn=0 clicks=1 subtype=3 loc=(1328,756) flags=0x0
+  32.734 QNSView.mouseDown LMouseDown btn=0 clicks=1 subtype=3 loc=(1328,756) flags=0x0
+  32.749 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1328,756) flags=0x0
+  32.774 APP Gesture touching=1 types=[1] loc=(1328,756) flags=0x0
+  32.774 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1328,756) flags=0x0
+  32.799 APP AppKitDefined loc=(0,948) flags=0x0
+  32.807 APP SystemDefined loc=(1399,756) flags=0x0
+  32.807 APP LMouseUp btn=0 clicks=1 subtype=3 loc=(1328,756) flags=0x0
+  32.807 QNSWindow.sendEvent LMouseUp btn=0 clicks=1 subtype=3 loc=(1328,756) flags=0x0
+  32.807 QNSView.mouseUp LMouseUp btn=0 clicks=1 subtype=3 loc=(1328,756) flags=0x0
+  32.876 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1328,756) flags=0x0
+  32.899 APP Gesture touching=1 types=[1] loc=(1328,756) flags=0x0
+  32.899 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1328,756) flags=0x0
+  32.974 APP MouseMoved loc=(1328,756) flags=0x0
+  32.974 QNSWindow.sendEvent MouseMoved loc=(1328,756) flags=0x0
+  32.999 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1328,760) flags=0x0
+  33.024 APP Gesture touching=1 types=[1] loc=(1328,765) flags=0x0
+  33.024 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1328,765) flags=0x0
+  33.074 APP Pressure loc=(1328,773) flags=0x0
+  33.074 QNSWindow.sendEvent Pressure loc=(1328,773) flags=0x0
+  33.082 APP SystemDefined loc=(1399,773) flags=0x0
+  33.082 APP LMouseDown btn=0 clicks=1 subtype=3 loc=(1328,773) flags=0x0
+  33.082 QNSWindow.sendEvent LMouseDown btn=0 clicks=1 subtype=3 loc=(1328,773) flags=0x0
+  33.084 QNSView.mouseDown LMouseDown btn=0 clicks=1 subtype=3 loc=(1328,773) flags=0x0
+  33.085 APP LMouseDragged btn=0 clicks=1 subtype=3 loc=(1328,773) flags=0x0
+  33.085 QNSWindow.sendEvent LMouseDragged btn=0 clicks=1 subtype=3 loc=(1328,773) flags=0x0
+  33.085 QNSView.mouseDragged LMouseDragged btn=0 clicks=1 subtype=3 loc=(1328,773) flags=0x0
+  33.124 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1328,773) flags=0x0
+  33.149 APP AppKitDefined loc=(0,948) flags=0x0
+  33.157 APP Gesture touching=1 types=[1] loc=(1328,773) flags=0x0
+  33.157 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1328,773) flags=0x0
+  33.165 APP SystemDefined loc=(1399,773) flags=0x0
+  33.165 APP LMouseUp btn=0 clicks=1 subtype=3 loc=(1328,773) flags=0x0
+  33.165 QNSWindow.sendEvent LMouseUp btn=0 clicks=1 subtype=3 loc=(1328,773) flags=0x0
+  33.165 QNSView.mouseUp LMouseUp btn=0 clicks=1 subtype=3 loc=(1328,773) flags=0x0
+  33.716 APP Gesture touching=1 types=[1] loc=(1328,773) flags=0x0
+  33.716 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1328,773) flags=0x0
+  33.716 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1328,773) flags=0x0
+  33.717 QNSView.touchesEndedWithEvent Gesture touching=0 types=[] loc=(1328,773) flags=0x0
+  33.749 QNSView.touchesBeganWithEvent Gesture touching=1 types=[1] loc=(1328,773) flags=0x0
+  33.844 APP MouseMoved loc=(1328,773) flags=0x0
+  33.844 QNSWindow.sendEvent MouseMoved loc=(1328,773) flags=0x0
+  33.844 APP Gesture touching=1 types=[1] loc=(1328,773) flags=0x0
+  33.844 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1328,773) flags=0x0
+  33.844 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1328,773) flags=0x0
+  33.965 APP MouseMoved loc=(1212,736) flags=0x0
+  33.965 QNSWindow.sendEvent MouseMoved loc=(1212,736) flags=0x0
+  33.965 APP Gesture touching=1 types=[1] loc=(1212,736) flags=0x0
+  33.965 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1212,736) flags=0x0
+  33.965 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1212,736) flags=0x0
+  33.974 QNSView.touchesEndedWithEvent Gesture touching=0 types=[] loc=(1212,736) flags=0x0
+  38.201 APP MouseExited loc=(1212,736) flags=0x0
+  38.201 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.201 APP MouseExited loc=(1212,736) flags=0x0
+  38.201 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.201 APP MouseExited loc=(1212,736) flags=0x0
+  38.201 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.201 APP MouseExited loc=(1212,736) flags=0x0
+  38.201 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.201 APP MouseExited loc=(1212,736) flags=0x0
+  38.201 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.201 APP MouseExited loc=(1212,736) flags=0x0
+  38.201 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.202 APP MouseExited loc=(1212,736) flags=0x0
+  38.202 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.202 APP MouseExited loc=(1212,736) flags=0x0
+  38.202 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.202 APP MouseExited loc=(1212,736) flags=0x0
+  38.202 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.202 APP MouseExited loc=(1212,736) flags=0x0
+  38.202 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.202 APP MouseExited loc=(1212,736) flags=0x0
+  38.202 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.202 APP MouseExited loc=(1212,736) flags=0x0
+  38.202 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.202 APP MouseExited loc=(1212,736) flags=0x0
+  38.202 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.202 APP MouseExited loc=(1212,736) flags=0x0
+  38.202 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.202 APP MouseExited loc=(1212,736) flags=0x0
+  38.202 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.202 APP MouseExited loc=(1212,736) flags=0x0
+  38.202 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.202 APP MouseExited loc=(1212,736) flags=0x0
+  38.202 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.202 APP MouseExited loc=(1212,736) flags=0x0
+  38.202 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  38.253 APP AppKitDefined loc=(0,948) flags=0x0
+  38.398 APP MouseEntered loc=(926,524) flags=0x0
+  38.398 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.399 APP CursorUpdate loc=(926,524) flags=0x8
+  38.399 QNSWindow.sendEvent CursorUpdate loc=(926,524) flags=0x8
+  38.399 APP MouseEntered loc=(926,524) flags=0x0
+  38.399 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.399 APP MouseEntered loc=(926,524) flags=0x0
+  38.399 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.399 APP MouseEntered loc=(926,524) flags=0x0
+  38.399 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.399 APP MouseEntered loc=(926,524) flags=0x0
+  38.399 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.399 APP MouseEntered loc=(926,524) flags=0x0
+  38.399 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.399 APP MouseEntered loc=(926,524) flags=0x0
+  38.399 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.399 APP MouseEntered loc=(926,524) flags=0x0
+  38.399 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.400 APP MouseEntered loc=(926,524) flags=0x0
+  38.400 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.400 APP MouseEntered loc=(926,524) flags=0x0
+  38.400 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.400 APP MouseEntered loc=(926,524) flags=0x0
+  38.400 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.400 APP MouseEntered loc=(926,524) flags=0x0
+  38.400 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.400 APP MouseEntered loc=(926,524) flags=0x0
+  38.400 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.400 APP MouseEntered loc=(926,524) flags=0x0
+  38.400 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.400 APP MouseEntered loc=(926,524) flags=0x0
+  38.400 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.400 APP MouseEntered loc=(926,524) flags=0x0
+  38.400 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.400 APP MouseEntered loc=(926,524) flags=0x0
+  38.400 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.400 APP MouseEntered loc=(926,524) flags=0x0
+  38.400 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.400 APP MouseEntered loc=(926,524) flags=0x0
+  38.400 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.400 APP MouseEntered loc=(926,524) flags=0x0
+  38.400 QNSWindow.sendEvent MouseEntered loc=(926,524) flags=0x0
+  38.400 APP MouseMoved loc=(926,524) flags=0x0
+  38.400 QNSWindow.sendEvent MouseMoved loc=(926,524) flags=0x0
+  38.404 APP ScrollWheel phase=1 mom=0 precise=1 dx=2.00 dy=0.00 loc=(926,524) flags=0x0
+  38.528 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=0.00 loc=(926,524) flags=0x0
+  38.653 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=0.00 loc=(926,524) flags=0x0
+  38.778 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=0.00 loc=(926,524) flags=0x0
+  38.903 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=0.00 loc=(926,524) flags=0x0
+  39.028 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  39.153 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  39.278 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  39.403 APP ScrollWheel phase=4 mom=0 precise=1 dx=-1.00 dy=1.00 loc=(926,524) flags=0x0
+  39.528 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  39.653 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=1.00 loc=(926,524) flags=0x0
+  39.778 APP ScrollWheel phase=4 mom=0 precise=1 dx=-1.00 dy=1.00 loc=(926,524) flags=0x0
+  39.903 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  40.028 APP ScrollWheel phase=4 mom=0 precise=1 dx=-1.00 dy=0.00 loc=(926,524) flags=0x0
+  40.153 APP ScrollWheel phase=4 mom=0 precise=1 dx=-1.00 dy=-1.00 loc=(926,524) flags=0x0
+  40.278 APP ScrollWheel phase=4 mom=0 precise=1 dx=-2.00 dy=0.00 loc=(926,524) flags=0x0
+  40.403 APP ScrollWheel phase=4 mom=0 precise=1 dx=-2.00 dy=-1.00 loc=(926,524) flags=0x0
+  40.528 APP ScrollWheel phase=4 mom=0 precise=1 dx=-1.00 dy=-1.00 loc=(926,524) flags=0x0
+  40.653 APP ScrollWheel phase=4 mom=0 precise=1 dx=-1.00 dy=0.00 loc=(926,524) flags=0x0
+  40.778 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  40.903 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  41.028 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  41.153 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=-1.00 loc=(926,524) flags=0x0
+  41.278 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=-1.00 loc=(926,524) flags=0x0
+  41.403 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  41.528 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=0.00 loc=(926,524) flags=0x0
+  41.653 APP ScrollWheel phase=4 mom=0 precise=1 dx=2.00 dy=-1.00 loc=(926,524) flags=0x0
+  41.778 APP ScrollWheel phase=4 mom=0 precise=1 dx=2.00 dy=0.00 loc=(926,524) flags=0x0
+  41.903 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=0.00 loc=(926,524) flags=0x0
+  42.028 APP ScrollWheel phase=4 mom=0 precise=1 dx=2.00 dy=0.00 loc=(926,524) flags=0x0
+  42.153 APP ScrollWheel phase=4 mom=0 precise=1 dx=2.00 dy=0.00 loc=(926,524) flags=0x0
+  42.278 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=0.00 loc=(926,524) flags=0x0
+  42.403 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=0.00 loc=(926,524) flags=0x0
+  42.528 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=0.00 loc=(926,524) flags=0x0
+  42.653 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=1.00 loc=(926,524) flags=0x0
+  42.778 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=1.00 loc=(926,524) flags=0x0
+  42.903 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  43.028 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=1.00 loc=(926,524) flags=0x0
+  43.153 APP ScrollWheel phase=4 mom=0 precise=1 dx=-1.00 dy=1.00 loc=(926,524) flags=0x0
+  43.278 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  43.403 APP ScrollWheel phase=4 mom=0 precise=1 dx=-1.00 dy=1.00 loc=(926,524) flags=0x0
+  43.528 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  43.653 APP ScrollWheel phase=4 mom=0 precise=1 dx=-1.00 dy=1.00 loc=(926,524) flags=0x0
+  43.778 APP ScrollWheel phase=4 mom=0 precise=1 dx=-3.00 dy=0.00 loc=(926,524) flags=0x0
+  43.903 APP ScrollWheel phase=4 mom=0 precise=1 dx=-2.00 dy=0.00 loc=(926,524) flags=0x0
+  44.028 APP ScrollWheel phase=4 mom=0 precise=1 dx=-2.00 dy=0.00 loc=(926,524) flags=0x0
+  44.153 APP ScrollWheel phase=4 mom=0 precise=1 dx=-2.00 dy=-1.00 loc=(926,524) flags=0x0
+  44.278 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  44.403 APP ScrollWheel phase=4 mom=0 precise=1 dx=-1.00 dy=-1.00 loc=(926,524) flags=0x0
+  44.528 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=-1.00 loc=(926,524) flags=0x0
+  44.653 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  44.778 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=0.00 loc=(926,524) flags=0x0
+  44.903 APP ScrollWheel phase=4 mom=0 precise=1 dx=2.00 dy=0.00 loc=(926,524) flags=0x0
+  45.028 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=-1.00 loc=(926,524) flags=0x0
+  45.153 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=0.00 loc=(926,524) flags=0x0
+  45.278 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=0.00 loc=(926,524) flags=0x0
+  45.403 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=1.00 loc=(926,524) flags=0x0
+  45.528 APP ScrollWheel phase=4 mom=0 precise=1 dx=2.00 dy=1.00 loc=(926,524) flags=0x0
+  45.653 APP ScrollWheel phase=4 mom=0 precise=1 dx=1.00 dy=1.00 loc=(926,524) flags=0x0
+  45.778 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  45.903 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=1.00 loc=(926,524) flags=0x0
+  46.028 APP ScrollWheel phase=4 mom=0 precise=1 dx=0.00 dy=0.00 loc=(926,524) flags=0x0
+  46.045 APP MouseMoved loc=(1212,736) flags=0x0
+  46.045 QNSWindow.sendEvent MouseMoved loc=(1212,736) flags=0x0
+  46.045 APP MouseExited loc=(1212,736) flags=0x0
+  46.045 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.045 APP MouseExited loc=(1212,736) flags=0x0
+  46.045 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.045 APP MouseExited loc=(1212,736) flags=0x0
+  46.045 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.045 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  46.046 APP MouseExited loc=(1212,736) flags=0x0
+  46.046 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  49.204 APP Gesture touching=0 types=[] loc=(0,948) flags=0x0
+  49.204 QNSWindow.sendEvent Gesture touching=0 types=[] loc=(0,948) flags=0x0
+  50.027 APP Magnify phase=1 val=0.0075 touching=0 types=[] loc=(866,540) flags=0x0
+  50.041 APP Rotate phase=1 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.041 QNSWindow.sendEvent Rotate phase=1 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.041 APP 36 loc=(866,540) flags=0x0
+  50.041 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.042 APP 36 loc=(866,540) flags=0x0
+  50.042 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.049 APP 36 loc=(866,540) flags=0x0
+  50.049 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.057 APP 36 loc=(866,540) flags=0x0
+  50.057 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.075 APP 36 loc=(866,540) flags=0x0
+  50.076 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.093 APP 36 loc=(866,540) flags=0x0
+  50.093 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.102 APP 36 loc=(866,540) flags=0x0
+  50.102 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.108 APP 36 loc=(866,540) flags=0x0
+  50.108 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.118 APP 36 loc=(866,540) flags=0x0
+  50.118 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.124 APP 36 loc=(866,540) flags=0x0
+  50.124 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.132 APP 36 loc=(866,540) flags=0x0
+  50.132 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.141 APP 36 loc=(866,540) flags=0x0
+  50.141 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.149 APP Magnify phase=4 val=0.0126 touching=0 types=[] loc=(866,540) flags=0x0
+  50.149 APP 36 loc=(866,540) flags=0x0
+  50.149 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.157 APP 36 loc=(866,540) flags=0x0
+  50.157 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.168 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.168 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.168 APP 36 loc=(866,540) flags=0x0
+  50.168 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.174 APP 36 loc=(866,540) flags=0x0
+  50.174 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.182 APP 36 loc=(866,540) flags=0x0
+  50.182 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.199 APP 36 loc=(866,540) flags=0x0
+  50.199 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.207 APP 36 loc=(866,540) flags=0x0
+  50.207 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.217 APP 36 loc=(866,540) flags=0x0
+  50.217 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.224 APP 36 loc=(866,540) flags=0x0
+  50.224 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.232 APP 36 loc=(866,540) flags=0x0
+  50.232 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.240 APP 36 loc=(866,540) flags=0x0
+  50.241 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.249 APP 36 loc=(866,540) flags=0x0
+  50.249 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.257 APP 36 loc=(866,540) flags=0x0
+  50.257 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.266 APP 36 loc=(866,540) flags=0x0
+  50.266 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.274 APP 36 loc=(866,540) flags=0x0
+  50.274 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.282 APP Magnify phase=4 val=0.0022 touching=0 types=[] loc=(866,540) flags=0x0
+  50.282 APP 36 loc=(866,540) flags=0x0
+  50.282 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.299 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.299 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.299 APP 36 loc=(866,540) flags=0x0
+  50.299 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.307 APP 36 loc=(866,540) flags=0x0
+  50.307 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.317 APP 36 loc=(866,540) flags=0x0
+  50.317 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.324 APP 36 loc=(866,540) flags=0x0
+  50.324 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.332 APP 36 loc=(866,540) flags=0x0
+  50.332 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.340 APP 36 loc=(866,540) flags=0x0
+  50.340 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.349 APP 36 loc=(866,540) flags=0x0
+  50.349 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.366 APP 36 loc=(866,540) flags=0x0
+  50.366 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.374 APP 36 loc=(866,540) flags=0x0
+  50.374 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.382 APP 36 loc=(866,540) flags=0x0
+  50.382 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.399 APP 36 loc=(866,540) flags=0x0
+  50.399 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.407 APP Magnify phase=4 val=-0.0022 touching=0 types=[] loc=(866,540) flags=0x0
+  50.407 APP 36 loc=(866,540) flags=0x0
+  50.407 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.428 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.428 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.428 APP 36 loc=(866,540) flags=0x0
+  50.428 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.437 APP 36 loc=(866,540) flags=0x0
+  50.437 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.453 APP 36 loc=(866,540) flags=0x0
+  50.453 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.471 APP 36 loc=(866,540) flags=0x0
+  50.471 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.478 APP 36 loc=(866,540) flags=0x0
+  50.478 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.487 APP 36 loc=(866,540) flags=0x0
+  50.487 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.496 APP 36 loc=(866,540) flags=0x0
+  50.497 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.503 APP 36 loc=(866,540) flags=0x0
+  50.503 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.511 APP 36 loc=(866,540) flags=0x0
+  50.511 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.520 APP 36 loc=(866,540) flags=0x0
+  50.520 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.528 APP Magnify phase=4 val=0.0023 touching=0 types=[] loc=(866,540) flags=0x0
+  50.528 APP 36 loc=(866,540) flags=0x0
+  50.528 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.538 APP 36 loc=(866,540) flags=0x0
+  50.538 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.545 APP 36 loc=(866,540) flags=0x0
+  50.545 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.553 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.553 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.553 APP 36 loc=(866,540) flags=0x0
+  50.553 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.561 APP 36 loc=(866,540) flags=0x0
+  50.561 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.569 APP 36 loc=(866,540) flags=0x0
+  50.570 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.578 APP 36 loc=(866,540) flags=0x0
+  50.578 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.588 APP 36 loc=(866,540) flags=0x0
+  50.588 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.594 APP 36 loc=(866,540) flags=0x0
+  50.594 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.603 APP 36 loc=(866,540) flags=0x0
+  50.603 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.612 APP 36 loc=(866,540) flags=0x0
+  50.612 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.619 APP 36 loc=(866,540) flags=0x0
+  50.619 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.628 APP 36 loc=(866,540) flags=0x0
+  50.628 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.638 APP 36 loc=(866,540) flags=0x0
+  50.638 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.649 APP Magnify phase=4 val=-0.0022 touching=0 types=[] loc=(866,540) flags=0x0
+  50.649 APP 36 loc=(866,540) flags=0x0
+  50.649 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.657 APP 36 loc=(866,540) flags=0x0
+  50.657 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.667 APP 36 loc=(866,540) flags=0x0
+  50.667 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.674 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.674 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.674 APP 36 loc=(866,540) flags=0x0
+  50.674 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.682 APP 36 loc=(866,540) flags=0x0
+  50.682 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.691 APP 36 loc=(866,540) flags=0x0
+  50.691 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.699 APP 36 loc=(866,540) flags=0x0
+  50.699 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.707 APP 36 loc=(866,540) flags=0x0
+  50.707 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.717 APP 36 loc=(866,540) flags=0x0
+  50.717 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.724 APP 36 loc=(866,540) flags=0x0
+  50.724 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.732 APP 36 loc=(866,540) flags=0x0
+  50.732 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.741 APP 36 loc=(866,540) flags=0x0
+  50.741 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.749 APP 36 loc=(866,540) flags=0x0
+  50.749 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.757 APP 36 loc=(866,540) flags=0x0
+  50.757 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.767 APP 36 loc=(866,540) flags=0x0
+  50.767 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.774 APP Magnify phase=4 val=-0.0009 touching=0 types=[] loc=(866,540) flags=0x0
+  50.774 APP 36 loc=(866,540) flags=0x0
+  50.774 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.782 APP 36 loc=(866,540) flags=0x0
+  50.782 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.791 APP 36 loc=(866,540) flags=0x0
+  50.791 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.799 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.799 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.799 APP 36 loc=(866,540) flags=0x0
+  50.799 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.807 APP 36 loc=(866,540) flags=0x0
+  50.807 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.817 APP 36 loc=(866,540) flags=0x0
+  50.817 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.824 APP 36 loc=(866,540) flags=0x0
+  50.824 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.832 APP 36 loc=(866,540) flags=0x0
+  50.832 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.841 APP 36 loc=(866,540) flags=0x0
+  50.841 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.849 APP 36 loc=(866,540) flags=0x0
+  50.849 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.857 APP 36 loc=(866,540) flags=0x0
+  50.857 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.867 APP 36 loc=(866,540) flags=0x0
+  50.867 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.874 APP 36 loc=(866,540) flags=0x0
+  50.874 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.882 APP 36 loc=(866,540) flags=0x0
+  50.882 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.891 APP 36 loc=(866,540) flags=0x0
+  50.891 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.899 APP Magnify phase=4 val=-0.0033 touching=0 types=[] loc=(866,540) flags=0x0
+  50.899 APP 36 loc=(866,540) flags=0x0
+  50.899 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.907 APP 36 loc=(866,540) flags=0x0
+  50.907 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.917 APP 36 loc=(866,540) flags=0x0
+  50.917 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.924 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.924 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  50.924 APP 36 loc=(866,540) flags=0x0
+  50.924 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.940 APP 36 loc=(866,540) flags=0x0
+  50.940 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.949 APP 36 loc=(866,540) flags=0x0
+  50.949 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.958 APP 36 loc=(866,540) flags=0x0
+  50.958 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.967 APP 36 loc=(866,540) flags=0x0
+  50.967 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.974 APP 36 loc=(866,540) flags=0x0
+  50.974 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.982 APP 36 loc=(866,540) flags=0x0
+  50.982 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.990 APP 36 loc=(866,540) flags=0x0
+  50.990 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  50.999 APP 36 loc=(866,540) flags=0x0
+  50.999 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.007 APP 36 loc=(866,540) flags=0x0
+  51.007 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.017 APP 36 loc=(866,540) flags=0x0
+  51.017 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.024 APP Magnify phase=4 val=-0.0026 touching=0 types=[] loc=(866,540) flags=0x0
+  51.024 APP 36 loc=(866,540) flags=0x0
+  51.024 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.032 APP 36 loc=(866,540) flags=0x0
+  51.032 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.041 APP 36 loc=(866,540) flags=0x0
+  51.041 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.049 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  51.049 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  51.049 APP 36 loc=(866,540) flags=0x0
+  51.049 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.057 APP 36 loc=(866,540) flags=0x0
+  51.057 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.068 APP 36 loc=(866,540) flags=0x0
+  51.068 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.074 APP 36 loc=(866,540) flags=0x0
+  51.074 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.082 APP 36 loc=(866,540) flags=0x0
+  51.082 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.091 APP 36 loc=(866,540) flags=0x0
+  51.091 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.099 APP 36 loc=(866,540) flags=0x0
+  51.099 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.107 APP 36 loc=(866,540) flags=0x0
+  51.107 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.117 APP 36 loc=(866,540) flags=0x0
+  51.117 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.124 APP 36 loc=(866,540) flags=0x0
+  51.124 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.132 APP 36 loc=(866,540) flags=0x0
+  51.132 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.149 APP Magnify phase=4 val=-0.0032 touching=0 types=[] loc=(866,540) flags=0x0
+  51.149 APP 36 loc=(866,540) flags=0x0
+  51.149 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.170 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  51.170 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(866,540) flags=0x0
+  51.170 APP 36 loc=(866,540) flags=0x0
+  51.170 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  51.196 APP 36 loc=(866,540) flags=0x0
+  51.196 QNSWindow.sendEvent 36 loc=(866,540) flags=0x0
+  57.179 APP Magnify phase=1 val=0.0107 touching=0 types=[] loc=(575,312) flags=0x0
+  57.199 APP Rotate phase=1 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.199 QNSWindow.sendEvent Rotate phase=1 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.200 APP 36 loc=(575,312) flags=0x0
+  57.200 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.200 APP 36 loc=(575,312) flags=0x0
+  57.200 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.201 APP 36 loc=(575,312) flags=0x0
+  57.201 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.211 APP 36 loc=(575,312) flags=0x0
+  57.211 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.230 APP 36 loc=(575,312) flags=0x0
+  57.230 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.257 APP 36 loc=(575,312) flags=0x0
+  57.257 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.257 APP 36 loc=(575,312) flags=0x0
+  57.257 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.266 APP 36 loc=(575,312) flags=0x0
+  57.266 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.270 APP 36 loc=(575,312) flags=0x0
+  57.270 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.280 APP 36 loc=(575,312) flags=0x0
+  57.280 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.286 APP 36 loc=(575,312) flags=0x0
+  57.286 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.295 APP 36 loc=(575,312) flags=0x0
+  57.295 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.303 APP Magnify phase=4 val=0.0058 touching=0 types=[] loc=(575,312) flags=0x0
+  57.303 APP 36 loc=(575,312) flags=0x0
+  57.303 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.311 APP 36 loc=(575,312) flags=0x0
+  57.311 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.320 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.320 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.320 APP 36 loc=(575,312) flags=0x0
+  57.320 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.328 APP 36 loc=(575,312) flags=0x0
+  57.328 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.336 APP 36 loc=(575,312) flags=0x0
+  57.336 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.345 APP 36 loc=(575,312) flags=0x0
+  57.345 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.353 APP 36 loc=(575,312) flags=0x0
+  57.353 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.361 APP 36 loc=(575,312) flags=0x0
+  57.361 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.370 APP 36 loc=(575,312) flags=0x0
+  57.370 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.378 APP 36 loc=(575,312) flags=0x0
+  57.378 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.386 APP 36 loc=(575,312) flags=0x0
+  57.386 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.395 APP 36 loc=(575,312) flags=0x0
+  57.395 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.403 APP 36 loc=(575,312) flags=0x0
+  57.403 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.411 APP 36 loc=(575,312) flags=0x0
+  57.411 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.420 APP 36 loc=(575,312) flags=0x0
+  57.420 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.428 APP Magnify phase=4 val=-0.0044 touching=0 types=[] loc=(575,312) flags=0x0
+  57.428 APP 36 loc=(575,312) flags=0x0
+  57.428 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.436 APP 36 loc=(575,312) flags=0x0
+  57.436 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.445 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.445 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.445 APP 36 loc=(575,312) flags=0x0
+  57.445 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.453 APP 36 loc=(575,312) flags=0x0
+  57.453 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.461 APP 36 loc=(575,312) flags=0x0
+  57.461 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.471 APP 36 loc=(575,312) flags=0x0
+  57.471 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.478 APP 36 loc=(575,312) flags=0x0
+  57.478 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.486 APP 36 loc=(575,312) flags=0x0
+  57.486 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.495 APP 36 loc=(575,312) flags=0x0
+  57.495 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.503 APP 36 loc=(575,312) flags=0x0
+  57.503 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.511 APP 36 loc=(575,312) flags=0x0
+  57.511 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.520 APP 36 loc=(575,312) flags=0x0
+  57.520 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.528 APP 36 loc=(575,312) flags=0x0
+  57.528 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.536 APP 36 loc=(575,312) flags=0x0
+  57.536 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.545 APP 36 loc=(575,312) flags=0x0
+  57.545 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.553 APP Magnify phase=4 val=0.0014 touching=0 types=[] loc=(575,312) flags=0x0
+  57.553 APP 36 loc=(575,312) flags=0x0
+  57.553 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.561 APP 36 loc=(575,312) flags=0x0
+  57.561 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.570 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.571 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.571 APP 36 loc=(575,312) flags=0x0
+  57.571 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.578 APP 36 loc=(575,312) flags=0x0
+  57.578 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.586 APP 36 loc=(575,312) flags=0x0
+  57.586 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.595 APP 36 loc=(575,312) flags=0x0
+  57.595 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.603 APP 36 loc=(575,312) flags=0x0
+  57.603 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.611 APP 36 loc=(575,312) flags=0x0
+  57.611 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.620 APP 36 loc=(575,312) flags=0x0
+  57.620 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.628 APP 36 loc=(575,312) flags=0x0
+  57.628 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.636 APP 36 loc=(575,312) flags=0x0
+  57.636 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.645 APP 36 loc=(575,312) flags=0x0
+  57.645 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.656 APP 36 loc=(575,312) flags=0x0
+  57.656 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.670 APP 36 loc=(575,312) flags=0x0
+  57.670 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.678 APP Magnify phase=4 val=-0.0029 touching=0 types=[] loc=(575,312) flags=0x0
+  57.678 APP 36 loc=(575,312) flags=0x0
+  57.678 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.686 APP 36 loc=(575,312) flags=0x0
+  57.686 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.695 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.695 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.695 APP 36 loc=(575,312) flags=0x0
+  57.695 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.711 APP 36 loc=(575,312) flags=0x0
+  57.711 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.720 APP 36 loc=(575,312) flags=0x0
+  57.720 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.728 APP 36 loc=(575,312) flags=0x0
+  57.728 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.736 APP 36 loc=(575,312) flags=0x0
+  57.736 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.745 APP 36 loc=(575,312) flags=0x0
+  57.745 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.753 APP 36 loc=(575,312) flags=0x0
+  57.753 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.761 APP 36 loc=(575,312) flags=0x0
+  57.761 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.778 APP 36 loc=(575,312) flags=0x0
+  57.778 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.786 APP 36 loc=(575,312) flags=0x0
+  57.786 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.803 APP Magnify phase=4 val=-0.0044 touching=0 types=[] loc=(575,312) flags=0x0
+  57.803 APP 36 loc=(575,312) flags=0x0
+  57.803 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.811 APP 36 loc=(575,312) flags=0x0
+  57.811 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.820 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.820 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.820 APP 36 loc=(575,312) flags=0x0
+  57.820 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.828 APP 36 loc=(575,312) flags=0x0
+  57.828 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.836 APP 36 loc=(575,312) flags=0x0
+  57.836 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.845 APP 36 loc=(575,312) flags=0x0
+  57.845 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.853 APP 36 loc=(575,312) flags=0x0
+  57.853 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.861 APP 36 loc=(575,312) flags=0x0
+  57.861 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.870 APP 36 loc=(575,312) flags=0x0
+  57.870 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.878 APP 36 loc=(575,312) flags=0x0
+  57.878 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.886 APP 36 loc=(575,312) flags=0x0
+  57.886 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.895 APP 36 loc=(575,312) flags=0x0
+  57.895 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.903 APP 36 loc=(575,312) flags=0x0
+  57.903 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.911 APP 36 loc=(575,312) flags=0x0
+  57.911 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.921 APP 36 loc=(575,312) flags=0x0
+  57.921 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.936 APP Magnify phase=4 val=-0.0044 touching=0 types=[] loc=(575,312) flags=0x0
+  57.936 APP 36 loc=(575,312) flags=0x0
+  57.936 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.945 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.945 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(575,312) flags=0x0
+  57.945 APP 36 loc=(575,312) flags=0x0
+  57.945 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.953 APP 36 loc=(575,312) flags=0x0
+  57.953 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.961 APP 36 loc=(575,312) flags=0x0
+  57.961 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.978 APP 36 loc=(575,312) flags=0x0
+  57.978 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.986 APP 36 loc=(575,312) flags=0x0
+  57.986 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  57.995 APP 36 loc=(575,312) flags=0x0
+  57.995 QNSWindow.sendEvent 36 loc=(575,312) flags=0x0
+  62.142 APP Gesture touching=0 types=[] loc=(0,948) flags=0x0
+  62.142 QNSWindow.sendEvent Gesture touching=0 types=[] loc=(0,948) flags=0x0
+  62.208 APP Magnify phase=1 val=0.0018 touching=0 types=[] loc=(763,444) flags=0x0
+  62.219 APP Rotate phase=1 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.219 QNSWindow.sendEvent Rotate phase=1 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.219 APP 36 loc=(763,444) flags=0x0
+  62.219 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.224 APP 36 loc=(763,444) flags=0x0
+  62.224 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.233 APP 36 loc=(763,444) flags=0x0
+  62.233 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.250 APP 36 loc=(763,444) flags=0x0
+  62.250 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.269 APP 36 loc=(763,444) flags=0x0
+  62.269 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.278 APP 36 loc=(763,444) flags=0x0
+  62.278 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.283 APP 36 loc=(763,444) flags=0x0
+  62.283 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.307 APP 36 loc=(763,444) flags=0x0
+  62.307 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.333 APP Magnify phase=4 val=0.0069 touching=0 types=[] loc=(763,444) flags=0x0
+  62.333 APP 36 loc=(763,444) flags=0x0
+  62.333 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.349 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.349 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.349 APP 36 loc=(763,444) flags=0x0
+  62.349 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.357 APP 36 loc=(763,444) flags=0x0
+  62.357 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.366 APP 36 loc=(763,444) flags=0x0
+  62.366 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.374 APP 36 loc=(763,444) flags=0x0
+  62.374 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.383 APP 36 loc=(763,444) flags=0x0
+  62.383 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.391 APP 36 loc=(763,444) flags=0x0
+  62.391 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.399 APP 36 loc=(763,444) flags=0x0
+  62.399 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.407 APP 36 loc=(763,444) flags=0x0
+  62.407 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.416 APP 36 loc=(763,444) flags=0x0
+  62.416 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.424 APP 36 loc=(763,444) flags=0x0
+  62.424 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.441 APP 36 loc=(763,444) flags=0x0
+  62.441 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.449 APP 36 loc=(763,444) flags=0x0
+  62.449 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.457 APP Magnify phase=4 val=0.0020 touching=0 types=[] loc=(763,444) flags=0x0
+  62.457 APP 36 loc=(763,444) flags=0x0
+  62.457 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.474 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.474 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.474 APP 36 loc=(763,444) flags=0x0
+  62.474 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.483 APP 36 loc=(763,444) flags=0x0
+  62.483 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.491 APP 36 loc=(763,444) flags=0x0
+  62.491 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.499 APP 36 loc=(763,444) flags=0x0
+  62.499 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.524 APP 36 loc=(763,444) flags=0x0
+  62.524 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.532 APP 36 loc=(763,444) flags=0x0
+  62.532 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.543 APP 36 loc=(763,444) flags=0x0
+  62.543 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.557 APP 36 loc=(763,444) flags=0x0
+  62.557 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.566 APP 36 loc=(763,444) flags=0x0
+  62.566 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.574 APP 36 loc=(763,444) flags=0x0
+  62.574 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.582 APP Magnify phase=4 val=0.0072 touching=0 types=[] loc=(763,444) flags=0x0
+  62.583 APP 36 loc=(763,444) flags=0x0
+  62.583 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.591 APP 36 loc=(763,444) flags=0x0
+  62.591 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.599 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.599 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.599 APP 36 loc=(763,444) flags=0x0
+  62.599 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.616 APP 36 loc=(763,444) flags=0x0
+  62.616 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.624 APP 36 loc=(763,444) flags=0x0
+  62.624 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.633 APP 36 loc=(763,444) flags=0x0
+  62.633 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.640 APP 36 loc=(763,444) flags=0x0
+  62.640 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.649 APP 36 loc=(763,444) flags=0x0
+  62.649 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.657 APP 36 loc=(763,444) flags=0x0
+  62.657 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.666 APP 36 loc=(763,444) flags=0x0
+  62.666 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.674 APP 36 loc=(763,444) flags=0x0
+  62.674 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.683 APP 36 loc=(763,444) flags=0x0
+  62.683 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.691 APP 36 loc=(763,444) flags=0x0
+  62.691 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.699 APP 36 loc=(763,444) flags=0x0
+  62.699 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.707 APP Magnify phase=4 val=0.0103 touching=0 types=[] loc=(763,444) flags=0x0
+  62.707 APP 36 loc=(763,444) flags=0x0
+  62.707 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.716 APP 36 loc=(763,444) flags=0x0
+  62.716 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.724 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.724 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.724 APP 36 loc=(763,444) flags=0x0
+  62.724 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.732 APP 36 loc=(763,444) flags=0x0
+  62.732 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.740 APP 36 loc=(763,444) flags=0x0
+  62.741 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.757 APP 36 loc=(763,444) flags=0x0
+  62.757 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.766 APP 36 loc=(763,444) flags=0x0
+  62.766 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.774 APP 36 loc=(763,444) flags=0x0
+  62.774 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.782 APP 36 loc=(763,444) flags=0x0
+  62.782 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.791 APP 36 loc=(763,444) flags=0x0
+  62.791 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.799 APP 36 loc=(763,444) flags=0x0
+  62.799 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.807 APP 36 loc=(763,444) flags=0x0
+  62.807 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.824 APP 36 loc=(763,444) flags=0x0
+  62.824 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.832 APP Magnify phase=4 val=0.0104 touching=0 types=[] loc=(763,444) flags=0x0
+  62.833 APP 36 loc=(763,444) flags=0x0
+  62.833 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.842 APP 36 loc=(763,444) flags=0x0
+  62.842 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.857 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.857 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.857 APP 36 loc=(763,444) flags=0x0
+  62.857 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.866 APP 36 loc=(763,444) flags=0x0
+  62.866 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.874 APP 36 loc=(763,444) flags=0x0
+  62.874 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.882 APP 36 loc=(763,444) flags=0x0
+  62.882 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.892 APP 36 loc=(763,444) flags=0x0
+  62.893 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.899 APP 36 loc=(763,444) flags=0x0
+  62.899 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.907 APP 36 loc=(763,444) flags=0x0
+  62.907 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.916 APP 36 loc=(763,444) flags=0x0
+  62.916 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.924 APP 36 loc=(763,444) flags=0x0
+  62.924 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.933 APP 36 loc=(763,444) flags=0x0
+  62.933 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.941 APP 36 loc=(763,444) flags=0x0
+  62.941 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.949 APP 36 loc=(763,444) flags=0x0
+  62.949 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.957 APP Magnify phase=4 val=0.0052 touching=0 types=[] loc=(763,444) flags=0x0
+  62.957 APP 36 loc=(763,444) flags=0x0
+  62.957 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.966 APP 36 loc=(763,444) flags=0x0
+  62.966 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.974 APP 36 loc=(763,444) flags=0x0
+  62.974 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.983 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.983 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  62.983 APP 36 loc=(763,444) flags=0x0
+  62.983 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.992 APP 36 loc=(763,444) flags=0x0
+  62.992 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  62.999 APP 36 loc=(763,444) flags=0x0
+  62.999 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.007 APP 36 loc=(763,444) flags=0x0
+  63.007 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.016 APP 36 loc=(763,444) flags=0x0
+  63.016 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.024 APP 36 loc=(763,444) flags=0x0
+  63.024 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.033 APP 36 loc=(763,444) flags=0x0
+  63.033 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.041 APP 36 loc=(763,444) flags=0x0
+  63.041 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.049 APP 36 loc=(763,444) flags=0x0
+  63.049 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.057 APP 36 loc=(763,444) flags=0x0
+  63.057 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.066 APP 36 loc=(763,444) flags=0x0
+  63.066 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.074 APP 36 loc=(763,444) flags=0x0
+  63.074 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.082 APP Magnify phase=4 val=0.0061 touching=0 types=[] loc=(763,444) flags=0x0
+  63.083 APP 36 loc=(763,444) flags=0x0
+  63.083 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.091 APP 36 loc=(763,444) flags=0x0
+  63.091 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.099 APP 36 loc=(763,444) flags=0x0
+  63.099 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.107 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.107 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.107 APP 36 loc=(763,444) flags=0x0
+  63.107 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.116 APP 36 loc=(763,444) flags=0x0
+  63.116 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.124 APP 36 loc=(763,444) flags=0x0
+  63.124 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.133 APP 36 loc=(763,444) flags=0x0
+  63.133 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.142 APP 36 loc=(763,444) flags=0x0
+  63.142 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.149 APP 36 loc=(763,444) flags=0x0
+  63.149 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.157 APP 36 loc=(763,444) flags=0x0
+  63.157 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.166 APP 36 loc=(763,444) flags=0x0
+  63.166 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.174 APP 36 loc=(763,444) flags=0x0
+  63.174 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.183 APP 36 loc=(763,444) flags=0x0
+  63.183 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.191 APP 36 loc=(763,444) flags=0x0
+  63.191 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.199 APP 36 loc=(763,444) flags=0x0
+  63.199 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.207 APP Magnify phase=4 val=0.0093 touching=0 types=[] loc=(763,444) flags=0x0
+  63.207 APP 36 loc=(763,444) flags=0x0
+  63.207 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.216 APP 36 loc=(763,444) flags=0x0
+  63.216 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.224 APP 36 loc=(763,444) flags=0x0
+  63.224 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.232 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.232 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.233 APP 36 loc=(763,444) flags=0x0
+  63.233 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.240 APP 36 loc=(763,444) flags=0x0
+  63.240 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.249 APP 36 loc=(763,444) flags=0x0
+  63.249 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.257 APP 36 loc=(763,444) flags=0x0
+  63.257 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.266 APP 36 loc=(763,444) flags=0x0
+  63.266 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.274 APP 36 loc=(763,444) flags=0x0
+  63.274 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.283 APP 36 loc=(763,444) flags=0x0
+  63.283 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.299 APP 36 loc=(763,444) flags=0x0
+  63.299 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.307 APP 36 loc=(763,444) flags=0x0
+  63.307 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.316 APP 36 loc=(763,444) flags=0x0
+  63.316 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.324 APP 36 loc=(763,444) flags=0x0
+  63.324 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.332 APP Magnify phase=4 val=0.0082 touching=0 types=[] loc=(763,444) flags=0x0
+  63.333 APP 36 loc=(763,444) flags=0x0
+  63.333 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.341 APP 36 loc=(763,444) flags=0x0
+  63.341 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.349 APP 36 loc=(763,444) flags=0x0
+  63.349 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.357 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.357 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.357 APP 36 loc=(763,444) flags=0x0
+  63.357 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.366 APP 36 loc=(763,444) flags=0x0
+  63.366 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.374 APP 36 loc=(763,444) flags=0x0
+  63.374 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.382 APP 36 loc=(763,444) flags=0x0
+  63.382 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.391 APP 36 loc=(763,444) flags=0x0
+  63.391 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.399 APP 36 loc=(763,444) flags=0x0
+  63.399 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.407 APP 36 loc=(763,444) flags=0x0
+  63.407 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.416 APP 36 loc=(763,444) flags=0x0
+  63.416 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.424 APP 36 loc=(763,444) flags=0x0
+  63.424 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.432 APP 36 loc=(763,444) flags=0x0
+  63.433 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.449 APP 36 loc=(763,444) flags=0x0
+  63.449 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.457 APP Magnify phase=4 val=0.0031 touching=0 types=[] loc=(763,444) flags=0x0
+  63.457 APP 36 loc=(763,444) flags=0x0
+  63.457 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.466 APP 36 loc=(763,444) flags=0x0
+  63.466 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.474 APP 36 loc=(763,444) flags=0x0
+  63.474 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.499 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.499 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.499 APP 36 loc=(763,444) flags=0x0
+  63.499 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.591 APP Magnify phase=4 val=0.0020 touching=0 types=[] loc=(763,444) flags=0x0
+  63.591 APP 36 loc=(763,444) flags=0x0
+  63.591 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.608 APP 36 loc=(763,444) flags=0x0
+  63.608 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.645 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.646 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.646 APP 36 loc=(763,444) flags=0x0
+  63.646 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.662 APP 36 loc=(763,444) flags=0x0
+  63.662 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.666 APP 36 loc=(763,444) flags=0x0
+  63.666 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.674 APP 36 loc=(763,444) flags=0x0
+  63.674 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.683 APP 36 loc=(763,444) flags=0x0
+  63.683 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.691 APP 36 loc=(763,444) flags=0x0
+  63.691 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.699 APP 36 loc=(763,444) flags=0x0
+  63.699 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.707 APP 36 loc=(763,444) flags=0x0
+  63.707 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.715 APP Magnify phase=4 val=-0.0176 touching=0 types=[] loc=(763,444) flags=0x0
+  63.716 APP 36 loc=(763,444) flags=0x0
+  63.716 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.724 APP 36 loc=(763,444) flags=0x0
+  63.724 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.733 APP 36 loc=(763,444) flags=0x0
+  63.733 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.742 APP 36 loc=(763,444) flags=0x0
+  63.742 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.749 APP 36 loc=(763,444) flags=0x0
+  63.749 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.757 APP 36 loc=(763,444) flags=0x0
+  63.757 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.766 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.766 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.766 APP 36 loc=(763,444) flags=0x0
+  63.766 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.774 APP 36 loc=(763,444) flags=0x0
+  63.774 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.783 APP 36 loc=(763,444) flags=0x0
+  63.783 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.791 APP 36 loc=(763,444) flags=0x0
+  63.791 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.799 APP 36 loc=(763,444) flags=0x0
+  63.799 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.807 APP 36 loc=(763,444) flags=0x0
+  63.807 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.816 APP 36 loc=(763,444) flags=0x0
+  63.816 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.824 APP 36 loc=(763,444) flags=0x0
+  63.824 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.833 APP 36 loc=(763,444) flags=0x0
+  63.833 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.840 APP Magnify phase=4 val=-0.0082 touching=0 types=[] loc=(763,444) flags=0x0
+  63.841 APP 36 loc=(763,444) flags=0x0
+  63.841 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.849 APP 36 loc=(763,444) flags=0x0
+  63.849 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.857 APP 36 loc=(763,444) flags=0x0
+  63.857 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.866 APP 36 loc=(763,444) flags=0x0
+  63.866 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.874 APP 36 loc=(763,444) flags=0x0
+  63.874 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.883 APP 36 loc=(763,444) flags=0x0
+  63.883 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.890 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.890 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  63.891 APP 36 loc=(763,444) flags=0x0
+  63.891 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.899 APP 36 loc=(763,444) flags=0x0
+  63.899 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.907 APP 36 loc=(763,444) flags=0x0
+  63.907 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.916 APP 36 loc=(763,444) flags=0x0
+  63.916 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.924 APP 36 loc=(763,444) flags=0x0
+  63.924 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.932 APP 36 loc=(763,444) flags=0x0
+  63.932 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.942 APP 36 loc=(763,444) flags=0x0
+  63.942 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.949 APP 36 loc=(763,444) flags=0x0
+  63.949 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.957 APP 36 loc=(763,444) flags=0x0
+  63.957 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.965 APP Magnify phase=4 val=-0.0082 touching=0 types=[] loc=(763,444) flags=0x0
+  63.966 APP 36 loc=(763,444) flags=0x0
+  63.966 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.974 APP 36 loc=(763,444) flags=0x0
+  63.974 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.983 APP 36 loc=(763,444) flags=0x0
+  63.983 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.991 APP 36 loc=(763,444) flags=0x0
+  63.991 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  63.999 APP 36 loc=(763,444) flags=0x0
+  63.999 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.007 APP 36 loc=(763,444) flags=0x0
+  64.007 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.016 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.016 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.016 APP 36 loc=(763,444) flags=0x0
+  64.016 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.024 APP 36 loc=(763,444) flags=0x0
+  64.024 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.033 APP 36 loc=(763,444) flags=0x0
+  64.033 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.041 APP 36 loc=(763,444) flags=0x0
+  64.041 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.049 APP 36 loc=(763,444) flags=0x0
+  64.049 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.057 APP 36 loc=(763,444) flags=0x0
+  64.057 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.066 APP 36 loc=(763,444) flags=0x0
+  64.066 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.074 APP 36 loc=(763,444) flags=0x0
+  64.074 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.082 APP 36 loc=(763,444) flags=0x0
+  64.082 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.091 APP Magnify phase=4 val=-0.0102 touching=0 types=[] loc=(763,444) flags=0x0
+  64.116 APP 36 loc=(763,444) flags=0x0
+  64.116 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.141 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.141 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.149 APP 36 loc=(763,444) flags=0x0
+  64.149 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.157 APP 36 loc=(763,444) flags=0x0
+  64.157 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.166 APP 36 loc=(763,444) flags=0x0
+  64.166 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.174 APP 36 loc=(763,444) flags=0x0
+  64.174 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.183 APP 36 loc=(763,444) flags=0x0
+  64.183 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.193 APP 36 loc=(763,444) flags=0x0
+  64.193 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.199 APP 36 loc=(763,444) flags=0x0
+  64.199 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.207 APP 36 loc=(763,444) flags=0x0
+  64.207 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.215 APP Magnify phase=4 val=-0.0031 touching=0 types=[] loc=(763,444) flags=0x0
+  64.216 APP 36 loc=(763,444) flags=0x0
+  64.216 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.224 APP 36 loc=(763,444) flags=0x0
+  64.224 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.233 APP 36 loc=(763,444) flags=0x0
+  64.233 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.242 APP 36 loc=(763,444) flags=0x0
+  64.242 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.249 APP 36 loc=(763,444) flags=0x0
+  64.249 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.257 APP 36 loc=(763,444) flags=0x0
+  64.257 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.266 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.266 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.266 APP 36 loc=(763,444) flags=0x0
+  64.266 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.274 APP 36 loc=(763,444) flags=0x0
+  64.274 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.282 APP 36 loc=(763,444) flags=0x0
+  64.282 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.291 APP 36 loc=(763,444) flags=0x0
+  64.291 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.299 APP 36 loc=(763,444) flags=0x0
+  64.299 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.307 APP 36 loc=(763,444) flags=0x0
+  64.307 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.316 APP 36 loc=(763,444) flags=0x0
+  64.316 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.324 APP 36 loc=(763,444) flags=0x0
+  64.324 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.333 APP 36 loc=(763,444) flags=0x0
+  64.333 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.340 APP Magnify phase=4 val=-0.0032 touching=0 types=[] loc=(763,444) flags=0x0
+  64.341 APP 36 loc=(763,444) flags=0x0
+  64.341 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.349 APP 36 loc=(763,444) flags=0x0
+  64.349 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.366 APP 36 loc=(763,444) flags=0x0
+  64.366 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.383 APP 36 loc=(763,444) flags=0x0
+  64.383 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.392 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.392 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.393 APP 36 loc=(763,444) flags=0x0
+  64.393 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.407 APP 36 loc=(763,444) flags=0x0
+  64.407 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.416 APP 36 loc=(763,444) flags=0x0
+  64.416 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.424 APP 36 loc=(763,444) flags=0x0
+  64.424 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.432 APP 36 loc=(763,444) flags=0x0
+  64.432 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.441 APP 36 loc=(763,444) flags=0x0
+  64.441 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.449 APP 36 loc=(763,444) flags=0x0
+  64.449 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.457 APP 36 loc=(763,444) flags=0x0
+  64.457 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.465 APP Magnify phase=4 val=-0.0032 touching=0 types=[] loc=(763,444) flags=0x0
+  64.466 APP 36 loc=(763,444) flags=0x0
+  64.466 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.474 APP 36 loc=(763,444) flags=0x0
+  64.474 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.483 APP 36 loc=(763,444) flags=0x0
+  64.483 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.491 APP 36 loc=(763,444) flags=0x0
+  64.491 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.499 APP 36 loc=(763,444) flags=0x0
+  64.499 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.507 APP 36 loc=(763,444) flags=0x0
+  64.507 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.516 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.516 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.516 APP 36 loc=(763,444) flags=0x0
+  64.516 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.524 APP 36 loc=(763,444) flags=0x0
+  64.524 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.533 APP 36 loc=(763,444) flags=0x0
+  64.533 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.543 APP 36 loc=(763,444) flags=0x0
+  64.543 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.549 APP 36 loc=(763,444) flags=0x0
+  64.549 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.557 APP 36 loc=(763,444) flags=0x0
+  64.557 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.566 APP 36 loc=(763,444) flags=0x0
+  64.566 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.574 APP 36 loc=(763,444) flags=0x0
+  64.574 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.583 APP 36 loc=(763,444) flags=0x0
+  64.583 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.592 APP Magnify phase=4 val=-0.0100 touching=0 types=[] loc=(763,444) flags=0x0
+  64.592 APP 36 loc=(763,444) flags=0x0
+  64.592 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.599 APP 36 loc=(763,444) flags=0x0
+  64.599 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.607 APP 36 loc=(763,444) flags=0x0
+  64.607 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.616 APP 36 loc=(763,444) flags=0x0
+  64.616 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.624 APP 36 loc=(763,444) flags=0x0
+  64.624 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.633 APP 36 loc=(763,444) flags=0x0
+  64.633 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.641 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.641 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.641 APP 36 loc=(763,444) flags=0x0
+  64.641 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.649 APP 36 loc=(763,444) flags=0x0
+  64.649 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.657 APP 36 loc=(763,444) flags=0x0
+  64.657 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.666 APP 36 loc=(763,444) flags=0x0
+  64.666 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.674 APP 36 loc=(763,444) flags=0x0
+  64.674 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.683 APP 36 loc=(763,444) flags=0x0
+  64.683 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.692 APP 36 loc=(763,444) flags=0x0
+  64.693 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.699 APP 36 loc=(763,444) flags=0x0
+  64.699 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.707 APP 36 loc=(763,444) flags=0x0
+  64.707 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.715 APP Magnify phase=4 val=-0.0049 touching=0 types=[] loc=(763,444) flags=0x0
+  64.716 APP 36 loc=(763,444) flags=0x0
+  64.716 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.724 APP 36 loc=(763,444) flags=0x0
+  64.724 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.732 APP 36 loc=(763,444) flags=0x0
+  64.732 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.741 APP 36 loc=(763,444) flags=0x0
+  64.741 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.749 APP 36 loc=(763,444) flags=0x0
+  64.749 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.757 APP 36 loc=(763,444) flags=0x0
+  64.757 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.766 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.766 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(763,444) flags=0x0
+  64.766 APP 36 loc=(763,444) flags=0x0
+  64.766 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.791 APP 36 loc=(763,444) flags=0x0
+  64.791 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.799 APP 36 loc=(763,444) flags=0x0
+  64.799 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  64.807 APP 36 loc=(763,444) flags=0x0
+  64.807 QNSWindow.sendEvent 36 loc=(763,444) flags=0x0
+  66.076 APP Magnify phase=1 val=0.1290 touching=0 types=[] loc=(772,444) flags=0x0
+  66.088 APP Rotate phase=1 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.088 QNSWindow.sendEvent Rotate phase=1 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.088 APP 36 loc=(772,444) flags=0x0
+  66.088 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.088 APP 36 loc=(772,444) flags=0x0
+  66.088 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.101 APP 36 loc=(772,444) flags=0x0
+  66.101 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.125 APP 36 loc=(772,444) flags=0x0
+  66.125 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.132 APP 36 loc=(772,444) flags=0x0
+  66.132 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.141 APP 36 loc=(772,444) flags=0x0
+  66.141 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.150 APP 36 loc=(772,444) flags=0x0
+  66.150 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.158 APP 36 loc=(772,444) flags=0x0
+  66.158 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.166 APP 36 loc=(772,444) flags=0x0
+  66.166 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.174 APP 36 loc=(772,444) flags=0x0
+  66.174 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.182 APP 36 loc=(772,444) flags=0x0
+  66.182 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.191 APP 36 loc=(772,444) flags=0x0
+  66.191 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.199 APP 36 loc=(772,444) flags=0x0
+  66.199 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.200 APP Magnify phase=4 val=0.0281 touching=0 types=[] loc=(772,444) flags=0x0
+  66.209 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.209 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.209 APP 36 loc=(772,444) flags=0x0
+  66.209 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.216 APP 36 loc=(772,444) flags=0x0
+  66.216 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.224 APP 36 loc=(772,444) flags=0x0
+  66.224 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.232 APP 36 loc=(772,444) flags=0x0
+  66.232 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.240 APP 36 loc=(772,444) flags=0x0
+  66.240 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.250 APP 36 loc=(772,444) flags=0x0
+  66.250 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.257 APP 36 loc=(772,444) flags=0x0
+  66.257 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.266 APP 36 loc=(772,444) flags=0x0
+  66.266 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.274 APP 36 loc=(772,444) flags=0x0
+  66.274 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.282 APP 36 loc=(772,444) flags=0x0
+  66.282 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.290 APP 36 loc=(772,444) flags=0x0
+  66.290 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.300 APP 36 loc=(772,444) flags=0x0
+  66.300 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.307 APP 36 loc=(772,444) flags=0x0
+  66.307 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.323 APP Magnify phase=4 val=0.0050 touching=0 types=[] loc=(772,444) flags=0x0
+  66.324 APP 36 loc=(772,444) flags=0x0
+  66.324 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.332 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.332 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.340 APP 36 loc=(772,444) flags=0x0
+  66.341 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.350 APP 36 loc=(772,444) flags=0x0
+  66.350 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.366 APP 36 loc=(772,444) flags=0x0
+  66.366 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.374 APP 36 loc=(772,444) flags=0x0
+  66.374 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.382 APP 36 loc=(772,444) flags=0x0
+  66.382 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.390 APP 36 loc=(772,444) flags=0x0
+  66.390 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.400 APP 36 loc=(772,444) flags=0x0
+  66.400 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.407 APP 36 loc=(772,444) flags=0x0
+  66.407 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.424 APP 36 loc=(772,444) flags=0x0
+  66.424 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.432 APP 36 loc=(772,444) flags=0x0
+  66.432 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.440 APP 36 loc=(772,444) flags=0x0
+  66.440 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.450 APP Magnify phase=4 val=0.0100 touching=0 types=[] loc=(772,444) flags=0x0
+  66.459 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.459 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.459 APP 36 loc=(772,444) flags=0x0
+  66.459 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.474 APP 36 loc=(772,444) flags=0x0
+  66.474 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.482 APP 36 loc=(772,444) flags=0x0
+  66.482 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.490 APP 36 loc=(772,444) flags=0x0
+  66.490 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.500 APP 36 loc=(772,444) flags=0x0
+  66.500 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.516 APP 36 loc=(772,444) flags=0x0
+  66.516 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.524 APP 36 loc=(772,444) flags=0x0
+  66.524 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.532 APP 36 loc=(772,444) flags=0x0
+  66.532 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.541 APP 36 loc=(772,444) flags=0x0
+  66.541 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.550 APP 36 loc=(772,444) flags=0x0
+  66.550 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.557 APP 36 loc=(772,444) flags=0x0
+  66.557 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.565 APP 36 loc=(772,444) flags=0x0
+  66.565 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.574 APP Magnify phase=4 val=0.0030 touching=0 types=[] loc=(772,444) flags=0x0
+  66.574 APP 36 loc=(772,444) flags=0x0
+  66.574 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.582 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.582 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.582 APP 36 loc=(772,444) flags=0x0
+  66.582 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.590 APP 36 loc=(772,444) flags=0x0
+  66.590 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.599 APP 36 loc=(772,444) flags=0x0
+  66.599 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.616 APP 36 loc=(772,444) flags=0x0
+  66.616 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.624 APP 36 loc=(772,444) flags=0x0
+  66.624 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.632 APP 36 loc=(772,444) flags=0x0
+  66.632 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.640 APP 36 loc=(772,444) flags=0x0
+  66.640 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.650 APP 36 loc=(772,444) flags=0x0
+  66.650 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.659 APP 36 loc=(772,444) flags=0x0
+  66.659 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.666 APP 36 loc=(772,444) flags=0x0
+  66.666 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.674 APP 36 loc=(772,444) flags=0x0
+  66.674 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.682 APP 36 loc=(772,444) flags=0x0
+  66.682 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.691 APP 36 loc=(772,444) flags=0x0
+  66.691 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.699 APP Magnify phase=4 val=0.0072 touching=0 types=[] loc=(772,444) flags=0x0
+  66.700 APP 36 loc=(772,444) flags=0x0
+  66.700 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.709 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.709 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.709 APP 36 loc=(772,444) flags=0x0
+  66.709 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.715 APP 36 loc=(772,444) flags=0x0
+  66.715 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.724 APP 36 loc=(772,444) flags=0x0
+  66.724 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.732 APP 36 loc=(772,444) flags=0x0
+  66.732 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.741 APP 36 loc=(772,444) flags=0x0
+  66.741 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.749 APP 36 loc=(772,444) flags=0x0
+  66.749 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.757 APP 36 loc=(772,444) flags=0x0
+  66.757 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.766 APP 36 loc=(772,444) flags=0x0
+  66.766 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.774 APP 36 loc=(772,444) flags=0x0
+  66.774 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.782 APP 36 loc=(772,444) flags=0x0
+  66.782 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.790 APP 36 loc=(772,444) flags=0x0
+  66.790 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.801 APP 36 loc=(772,444) flags=0x0
+  66.801 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.807 APP 36 loc=(772,444) flags=0x0
+  66.807 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.815 APP 36 loc=(772,444) flags=0x0
+  66.815 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.824 APP Magnify phase=4 val=0.0101 touching=0 types=[] loc=(772,444) flags=0x0
+  66.824 APP 36 loc=(772,444) flags=0x0
+  66.824 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.832 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.832 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  66.832 APP 36 loc=(772,444) flags=0x0
+  66.832 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.841 APP 36 loc=(772,444) flags=0x0
+  66.841 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.859 APP 36 loc=(772,444) flags=0x0
+  66.859 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.866 APP 36 loc=(772,444) flags=0x0
+  66.866 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.874 APP 36 loc=(772,444) flags=0x0
+  66.874 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.882 APP 36 loc=(772,444) flags=0x0
+  66.882 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.899 APP 36 loc=(772,444) flags=0x0
+  66.899 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.909 APP 36 loc=(772,444) flags=0x0
+  66.909 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.916 APP 36 loc=(772,444) flags=0x0
+  66.916 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.924 APP 36 loc=(772,444) flags=0x0
+  66.924 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  66.932 APP 36 loc=(772,444) flags=0x0
+  66.932 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.108 APP Magnify phase=4 val=-0.0029 touching=0 types=[] loc=(772,444) flags=0x0
+  67.108 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.108 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.109 APP 36 loc=(772,444) flags=0x0
+  67.109 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.116 APP 36 loc=(772,444) flags=0x0
+  67.116 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.131 APP 36 loc=(772,444) flags=0x0
+  67.131 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.147 APP 36 loc=(772,444) flags=0x0
+  67.147 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.157 APP 36 loc=(772,444) flags=0x0
+  67.157 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.170 APP 36 loc=(772,444) flags=0x0
+  67.170 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.181 APP 36 loc=(772,444) flags=0x0
+  67.181 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.195 APP 36 loc=(772,444) flags=0x0
+  67.195 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.203 APP 36 loc=(772,444) flags=0x0
+  67.203 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.211 APP 36 loc=(772,444) flags=0x0
+  67.212 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.220 APP 36 loc=(772,444) flags=0x0
+  67.220 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.230 APP Magnify phase=4 val=-0.0124 touching=0 types=[] loc=(772,444) flags=0x0
+  67.230 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.230 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.230 APP 36 loc=(772,444) flags=0x0
+  67.230 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.236 APP 36 loc=(772,444) flags=0x0
+  67.236 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.245 APP 36 loc=(772,444) flags=0x0
+  67.245 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.253 APP 36 loc=(772,444) flags=0x0
+  67.253 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.261 APP 36 loc=(772,444) flags=0x0
+  67.261 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.270 APP 36 loc=(772,444) flags=0x0
+  67.270 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.280 APP 36 loc=(772,444) flags=0x0
+  67.280 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.286 APP 36 loc=(772,444) flags=0x0
+  67.286 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.295 APP 36 loc=(772,444) flags=0x0
+  67.295 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.303 APP 36 loc=(772,444) flags=0x0
+  67.303 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.311 APP 36 loc=(772,444) flags=0x0
+  67.311 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.320 APP 36 loc=(772,444) flags=0x0
+  67.320 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.330 APP 36 loc=(772,444) flags=0x0
+  67.330 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.336 APP 36 loc=(772,444) flags=0x0
+  67.336 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.345 APP 36 loc=(772,444) flags=0x0
+  67.345 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.353 APP Magnify phase=4 val=-0.0260 touching=0 types=[] loc=(772,444) flags=0x0
+  67.353 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.353 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.353 APP 36 loc=(772,444) flags=0x0
+  67.353 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.361 APP 36 loc=(772,444) flags=0x0
+  67.361 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.370 APP 36 loc=(772,444) flags=0x0
+  67.370 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.380 APP 36 loc=(772,444) flags=0x0
+  67.380 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.386 APP 36 loc=(772,444) flags=0x0
+  67.386 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.395 APP 36 loc=(772,444) flags=0x0
+  67.395 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.403 APP 36 loc=(772,444) flags=0x0
+  67.403 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.411 APP 36 loc=(772,444) flags=0x0
+  67.412 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.420 APP 36 loc=(772,444) flags=0x0
+  67.420 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.430 APP 36 loc=(772,444) flags=0x0
+  67.430 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.436 APP 36 loc=(772,444) flags=0x0
+  67.436 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.445 APP 36 loc=(772,444) flags=0x0
+  67.445 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.453 APP 36 loc=(772,444) flags=0x0
+  67.453 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.462 APP 36 loc=(772,444) flags=0x0
+  67.462 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.470 APP 36 loc=(772,444) flags=0x0
+  67.470 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.480 APP Magnify phase=4 val=-0.0130 touching=0 types=[] loc=(772,444) flags=0x0
+  67.480 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.480 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.480 APP 36 loc=(772,444) flags=0x0
+  67.480 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.486 APP 36 loc=(772,444) flags=0x0
+  67.486 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.495 APP 36 loc=(772,444) flags=0x0
+  67.495 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.503 APP 36 loc=(772,444) flags=0x0
+  67.503 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.511 APP 36 loc=(772,444) flags=0x0
+  67.511 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.520 APP 36 loc=(772,444) flags=0x0
+  67.520 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.530 APP 36 loc=(772,444) flags=0x0
+  67.530 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.536 APP 36 loc=(772,444) flags=0x0
+  67.536 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.545 APP 36 loc=(772,444) flags=0x0
+  67.545 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.553 APP 36 loc=(772,444) flags=0x0
+  67.553 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.561 APP 36 loc=(772,444) flags=0x0
+  67.561 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.570 APP 36 loc=(772,444) flags=0x0
+  67.570 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.579 APP 36 loc=(772,444) flags=0x0
+  67.579 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.586 APP 36 loc=(772,444) flags=0x0
+  67.586 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.595 APP 36 loc=(772,444) flags=0x0
+  67.595 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.603 APP Magnify phase=4 val=-0.0109 touching=0 types=[] loc=(772,444) flags=0x0
+  67.603 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.603 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.603 APP 36 loc=(772,444) flags=0x0
+  67.603 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.611 APP 36 loc=(772,444) flags=0x0
+  67.611 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.620 APP 36 loc=(772,444) flags=0x0
+  67.620 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.630 APP 36 loc=(772,444) flags=0x0
+  67.630 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.636 APP 36 loc=(772,444) flags=0x0
+  67.636 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.645 APP 36 loc=(772,444) flags=0x0
+  67.645 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.653 APP 36 loc=(772,444) flags=0x0
+  67.653 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.662 APP 36 loc=(772,444) flags=0x0
+  67.662 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.670 APP 36 loc=(772,444) flags=0x0
+  67.670 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.679 APP 36 loc=(772,444) flags=0x0
+  67.679 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.686 APP 36 loc=(772,444) flags=0x0
+  67.686 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.695 APP 36 loc=(772,444) flags=0x0
+  67.695 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.703 APP 36 loc=(772,444) flags=0x0
+  67.703 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.728 APP Magnify phase=4 val=-0.0051 touching=0 types=[] loc=(772,444) flags=0x0
+  67.728 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.728 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.728 APP 36 loc=(772,444) flags=0x0
+  67.728 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.736 APP 36 loc=(772,444) flags=0x0
+  67.736 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.745 APP 36 loc=(772,444) flags=0x0
+  67.745 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.761 APP 36 loc=(772,444) flags=0x0
+  67.761 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.770 APP 36 loc=(772,444) flags=0x0
+  67.770 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.795 APP 36 loc=(772,444) flags=0x0
+  67.795 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.803 APP 36 loc=(772,444) flags=0x0
+  67.803 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.811 APP 36 loc=(772,444) flags=0x0
+  67.811 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.820 APP 36 loc=(772,444) flags=0x0
+  67.820 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.829 APP 36 loc=(772,444) flags=0x0
+  67.829 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.836 APP 36 loc=(772,444) flags=0x0
+  67.836 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.845 APP 36 loc=(772,444) flags=0x0
+  67.845 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.853 APP Magnify phase=4 val=-0.0050 touching=0 types=[] loc=(772,444) flags=0x0
+  67.853 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.853 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.853 APP 36 loc=(772,444) flags=0x0
+  67.853 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.862 APP 36 loc=(772,444) flags=0x0
+  67.862 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.870 APP 36 loc=(772,444) flags=0x0
+  67.870 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.879 APP 36 loc=(772,444) flags=0x0
+  67.879 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.886 APP 36 loc=(772,444) flags=0x0
+  67.886 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.895 APP 36 loc=(772,444) flags=0x0
+  67.895 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.903 APP 36 loc=(772,444) flags=0x0
+  67.903 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.911 APP 36 loc=(772,444) flags=0x0
+  67.912 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.920 APP 36 loc=(772,444) flags=0x0
+  67.920 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.930 APP 36 loc=(772,444) flags=0x0
+  67.930 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.936 APP 36 loc=(772,444) flags=0x0
+  67.936 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.945 APP 36 loc=(772,444) flags=0x0
+  67.945 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.953 APP 36 loc=(772,444) flags=0x0
+  67.953 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.962 APP 36 loc=(772,444) flags=0x0
+  67.962 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.970 APP 36 loc=(772,444) flags=0x0
+  67.970 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.980 APP Magnify phase=4 val=-0.0070 touching=0 types=[] loc=(772,444) flags=0x0
+  67.980 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.980 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  67.980 APP 36 loc=(772,444) flags=0x0
+  67.980 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.986 APP 36 loc=(772,444) flags=0x0
+  67.986 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  67.995 APP 36 loc=(772,444) flags=0x0
+  67.995 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  68.003 APP 36 loc=(772,444) flags=0x0
+  68.003 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  68.012 APP 36 loc=(772,444) flags=0x0
+  68.012 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  68.020 APP 36 loc=(772,444) flags=0x0
+  68.020 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  68.030 APP 36 loc=(772,444) flags=0x0
+  68.030 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  68.036 APP 36 loc=(772,444) flags=0x0
+  68.036 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  68.053 APP 36 loc=(772,444) flags=0x0
+  68.053 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  68.062 APP 36 loc=(772,444) flags=0x0
+  68.062 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  68.112 APP Magnify phase=8 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  68.112 APP Rotate phase=8 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  68.112 QNSWindow.sendEvent Rotate phase=8 val=0.0000 touching=0 types=[] loc=(772,444) flags=0x0
+  68.112 APP 36 loc=(772,444) flags=0x0
+  68.112 QNSWindow.sendEvent 36 loc=(772,444) flags=0x0
+  69.708 APP Gesture touching=0 types=[] loc=(0,948) flags=0x0
+  69.708 QNSWindow.sendEvent Gesture touching=0 types=[] loc=(0,948) flags=0x0
+  69.734 APP Magnify phase=1 val=0.0270 touching=0 types=[] loc=(885,383) flags=0x0
+  69.750 APP Rotate phase=1 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  69.750 QNSWindow.sendEvent Rotate phase=1 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  69.751 APP 36 loc=(885,383) flags=0x0
+  69.751 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.751 APP 36 loc=(885,383) flags=0x0
+  69.751 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.763 APP 36 loc=(885,383) flags=0x0
+  69.763 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.783 APP 36 loc=(885,383) flags=0x0
+  69.783 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.791 APP 36 loc=(885,383) flags=0x0
+  69.791 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.799 APP 36 loc=(885,383) flags=0x0
+  69.799 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.807 APP 36 loc=(885,383) flags=0x0
+  69.807 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.817 APP 36 loc=(885,383) flags=0x0
+  69.817 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.824 APP 36 loc=(885,383) flags=0x0
+  69.824 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.832 APP 36 loc=(885,383) flags=0x0
+  69.832 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.841 APP 36 loc=(885,383) flags=0x0
+  69.841 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.849 APP 36 loc=(885,383) flags=0x0
+  69.849 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.857 APP Magnify phase=4 val=0.0113 touching=0 types=[] loc=(885,383) flags=0x0
+  69.858 APP 36 loc=(885,383) flags=0x0
+  69.858 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.867 APP 36 loc=(885,383) flags=0x0
+  69.867 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.874 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  69.874 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  69.874 APP 36 loc=(885,383) flags=0x0
+  69.874 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.882 APP 36 loc=(885,383) flags=0x0
+  69.882 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.891 APP 36 loc=(885,383) flags=0x0
+  69.891 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.899 APP 36 loc=(885,383) flags=0x0
+  69.899 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.907 APP 36 loc=(885,383) flags=0x0
+  69.907 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.917 APP 36 loc=(885,383) flags=0x0
+  69.918 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.924 APP 36 loc=(885,383) flags=0x0
+  69.924 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.932 APP 36 loc=(885,383) flags=0x0
+  69.932 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.940 APP 36 loc=(885,383) flags=0x0
+  69.940 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.949 APP 36 loc=(885,383) flags=0x0
+  69.949 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.958 APP 36 loc=(885,383) flags=0x0
+  69.958 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.967 APP 36 loc=(885,383) flags=0x0
+  69.967 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.974 APP 36 loc=(885,383) flags=0x0
+  69.974 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.982 APP Magnify phase=4 val=0.0030 touching=0 types=[] loc=(885,383) flags=0x0
+  69.982 APP 36 loc=(885,383) flags=0x0
+  69.982 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  69.991 APP 36 loc=(885,383) flags=0x0
+  69.991 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.007 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.007 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.007 APP 36 loc=(885,383) flags=0x0
+  70.007 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.017 APP 36 loc=(885,383) flags=0x0
+  70.017 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.033 APP 36 loc=(885,383) flags=0x0
+  70.033 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.036 APP 36 loc=(885,383) flags=0x0
+  70.036 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.047 APP 36 loc=(885,383) flags=0x0
+  70.047 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.053 APP 36 loc=(885,383) flags=0x0
+  70.053 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.070 APP 36 loc=(885,383) flags=0x0
+  70.070 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.078 APP 36 loc=(885,383) flags=0x0
+  70.078 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.087 APP 36 loc=(885,383) flags=0x0
+  70.087 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.103 APP Magnify phase=4 val=0.0103 touching=0 types=[] loc=(885,383) flags=0x0
+  70.103 APP 36 loc=(885,383) flags=0x0
+  70.103 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.111 APP 36 loc=(885,383) flags=0x0
+  70.112 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.120 APP 36 loc=(885,383) flags=0x0
+  70.120 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.128 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.128 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.128 APP 36 loc=(885,383) flags=0x0
+  70.128 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.136 APP 36 loc=(885,383) flags=0x0
+  70.136 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.147 APP 36 loc=(885,383) flags=0x0
+  70.147 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.153 APP 36 loc=(885,383) flags=0x0
+  70.153 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.161 APP 36 loc=(885,383) flags=0x0
+  70.162 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.170 APP 36 loc=(885,383) flags=0x0
+  70.170 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.187 APP 36 loc=(885,383) flags=0x0
+  70.187 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.203 APP 36 loc=(885,383) flags=0x0
+  70.203 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.211 APP 36 loc=(885,383) flags=0x0
+  70.211 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.228 APP Magnify phase=4 val=0.0052 touching=0 types=[] loc=(885,383) flags=0x0
+  70.228 APP 36 loc=(885,383) flags=0x0
+  70.228 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.253 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.253 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.253 APP 36 loc=(885,383) flags=0x0
+  70.253 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.270 APP 36 loc=(885,383) flags=0x0
+  70.270 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.278 APP 36 loc=(885,383) flags=0x0
+  70.278 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.295 APP 36 loc=(885,383) flags=0x0
+  70.295 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.303 APP 36 loc=(885,383) flags=0x0
+  70.303 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.320 APP 36 loc=(885,383) flags=0x0
+  70.320 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.328 APP 36 loc=(885,383) flags=0x0
+  70.328 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.345 APP 36 loc=(885,383) flags=0x0
+  70.345 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.361 APP Magnify phase=4 val=0.0030 touching=0 types=[] loc=(885,383) flags=0x0
+  70.361 APP 36 loc=(885,383) flags=0x0
+  70.361 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.370 APP 36 loc=(885,383) flags=0x0
+  70.370 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.399 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.399 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.399 APP 36 loc=(885,383) flags=0x0
+  70.399 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.430 APP 36 loc=(885,383) flags=0x0
+  70.430 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.482 APP Magnify phase=4 val=-0.0030 touching=0 types=[] loc=(885,383) flags=0x0
+  70.483 APP 36 loc=(885,383) flags=0x0
+  70.483 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.486 APP 36 loc=(885,383) flags=0x0
+  70.486 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.499 APP 36 loc=(885,383) flags=0x0
+  70.499 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.503 APP 36 loc=(885,383) flags=0x0
+  70.503 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.515 APP 36 loc=(885,383) flags=0x0
+  70.515 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.520 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.520 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.520 APP 36 loc=(885,383) flags=0x0
+  70.520 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.528 APP 36 loc=(885,383) flags=0x0
+  70.528 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.536 APP 36 loc=(885,383) flags=0x0
+  70.536 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.547 APP 36 loc=(885,383) flags=0x0
+  70.547 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.553 APP 36 loc=(885,383) flags=0x0
+  70.553 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.561 APP 36 loc=(885,383) flags=0x0
+  70.562 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.570 APP 36 loc=(885,383) flags=0x0
+  70.570 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.578 APP 36 loc=(885,383) flags=0x0
+  70.578 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.587 APP 36 loc=(885,383) flags=0x0
+  70.587 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.597 APP 36 loc=(885,383) flags=0x0
+  70.597 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.603 APP Magnify phase=4 val=-0.0155 touching=0 types=[] loc=(885,383) flags=0x0
+  70.603 APP 36 loc=(885,383) flags=0x0
+  70.603 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.612 APP 36 loc=(885,383) flags=0x0
+  70.612 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.620 APP 36 loc=(885,383) flags=0x0
+  70.620 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.628 APP 36 loc=(885,383) flags=0x0
+  70.628 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.636 APP 36 loc=(885,383) flags=0x0
+  70.636 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.647 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.647 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.647 APP 36 loc=(885,383) flags=0x0
+  70.647 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.653 APP 36 loc=(885,383) flags=0x0
+  70.653 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.661 APP 36 loc=(885,383) flags=0x0
+  70.662 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.670 APP 36 loc=(885,383) flags=0x0
+  70.670 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.678 APP 36 loc=(885,383) flags=0x0
+  70.678 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.687 APP 36 loc=(885,383) flags=0x0
+  70.687 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.696 APP 36 loc=(885,383) flags=0x0
+  70.696 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.703 APP 36 loc=(885,383) flags=0x0
+  70.703 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.711 APP 36 loc=(885,383) flags=0x0
+  70.712 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.720 APP 36 loc=(885,383) flags=0x0
+  70.720 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.728 APP Magnify phase=4 val=-0.0154 touching=0 types=[] loc=(885,383) flags=0x0
+  70.728 APP 36 loc=(885,383) flags=0x0
+  70.728 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.737 APP 36 loc=(885,383) flags=0x0
+  70.737 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.746 APP 36 loc=(885,383) flags=0x0
+  70.746 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.753 APP 36 loc=(885,383) flags=0x0
+  70.753 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.761 APP 36 loc=(885,383) flags=0x0
+  70.761 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.770 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.770 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.770 APP 36 loc=(885,383) flags=0x0
+  70.770 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.778 APP 36 loc=(885,383) flags=0x0
+  70.778 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.787 APP 36 loc=(885,383) flags=0x0
+  70.787 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.796 APP 36 loc=(885,383) flags=0x0
+  70.796 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.803 APP 36 loc=(885,383) flags=0x0
+  70.803 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.811 APP 36 loc=(885,383) flags=0x0
+  70.812 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.820 APP 36 loc=(885,383) flags=0x0
+  70.820 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.828 APP 36 loc=(885,383) flags=0x0
+  70.828 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.837 APP 36 loc=(885,383) flags=0x0
+  70.837 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.847 APP 36 loc=(885,383) flags=0x0
+  70.847 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.853 APP Magnify phase=4 val=-0.0031 touching=0 types=[] loc=(885,383) flags=0x0
+  70.853 APP 36 loc=(885,383) flags=0x0
+  70.853 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.861 APP 36 loc=(885,383) flags=0x0
+  70.861 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.870 APP 36 loc=(885,383) flags=0x0
+  70.870 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.878 APP 36 loc=(885,383) flags=0x0
+  70.878 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.895 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.895 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  70.895 APP 36 loc=(885,383) flags=0x0
+  70.895 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.903 APP 36 loc=(885,383) flags=0x0
+  70.903 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.928 APP 36 loc=(885,383) flags=0x0
+  70.928 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.936 APP 36 loc=(885,383) flags=0x0
+  70.936 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.953 APP 36 loc=(885,383) flags=0x0
+  70.953 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.963 APP 36 loc=(885,383) flags=0x0
+  70.963 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.978 APP Magnify phase=4 val=-0.0020 touching=0 types=[] loc=(885,383) flags=0x0
+  70.978 APP 36 loc=(885,383) flags=0x0
+  70.978 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  70.986 APP 36 loc=(885,383) flags=0x0
+  70.986 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  71.003 APP 36 loc=(885,383) flags=0x0
+  71.003 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  71.032 APP Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  71.032 QNSWindow.sendEvent Rotate phase=4 val=0.0000 touching=0 types=[] loc=(885,383) flags=0x0
+  71.032 APP 36 loc=(885,383) flags=0x0
+  71.032 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  71.049 APP 36 loc=(885,383) flags=0x0
+  71.049 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  71.057 APP 36 loc=(885,383) flags=0x0
+  71.057 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  71.074 APP 36 loc=(885,383) flags=0x0
+  71.074 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  71.083 APP 36 loc=(885,383) flags=0x0
+  71.083 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  71.091 APP 36 loc=(885,383) flags=0x0
+  71.091 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  71.099 APP Magnify phase=4 val=-0.0019 touching=0 types=[] loc=(885,383) flags=0x0
+  71.099 APP 36 loc=(885,383) flags=0x0
+  71.099 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  71.124 APP 36 loc=(885,383) flags=0x0
+  71.124 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  71.132 APP 36 loc=(885,383) flags=0x0
+  71.132 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  71.141 APP 36 loc=(885,383) flags=0x0
+  71.141 QNSWindow.sendEvent 36 loc=(885,383) flags=0x0
+  75.127 APP MouseEntered loc=(1100,280) flags=0x0
+  75.128 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.128 APP CursorUpdate loc=(1100,280) flags=0x8
+  75.128 QNSWindow.sendEvent CursorUpdate loc=(1100,280) flags=0x8
+  75.128 APP MouseEntered loc=(1100,280) flags=0x0
+  75.128 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.128 APP MouseEntered loc=(1100,280) flags=0x0
+  75.128 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.128 APP MouseEntered loc=(1100,280) flags=0x0
+  75.128 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.128 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.129 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.129 APP MouseEntered loc=(1100,280) flags=0x0
+  75.130 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.130 APP MouseEntered loc=(1100,280) flags=0x0
+  75.130 QNSWindow.sendEvent MouseEntered loc=(1100,280) flags=0x0
+  75.130 APP MouseMoved loc=(1100,280) flags=0x0
+  75.130 QNSWindow.sendEvent MouseMoved loc=(1100,280) flags=0x0
+  75.130 APP LMouseDown btn=0 clicks=1 subtype=0 loc=(1100,280) flags=0x0
+  75.130 QNSWindow.sendEvent LMouseDown btn=0 clicks=1 subtype=0 loc=(1100,280) flags=0x0
+  75.130 QNSView.mouseDown LMouseDown btn=0 clicks=1 subtype=0 loc=(1100,280) flags=0x0
+  75.130 APP LMouseUp btn=0 clicks=1 subtype=0 loc=(1100,280) flags=0x0
+  75.130 QNSWindow.sendEvent LMouseUp btn=0 clicks=1 subtype=0 loc=(1100,280) flags=0x0
+  75.130 QNSView.mouseUp LMouseUp btn=0 clicks=1 subtype=0 loc=(1100,280) flags=0x0
+  75.131 APP MouseExited loc=(1212,736) flags=0x0
+  75.131 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.131 APP MouseExited loc=(1212,736) flags=0x0
+  75.131 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.131 APP MouseExited loc=(1212,736) flags=0x0
+  75.131 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.131 APP MouseExited loc=(1212,736) flags=0x0
+  75.131 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.131 APP MouseExited loc=(1212,736) flags=0x0
+  75.131 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.131 APP MouseExited loc=(1212,736) flags=0x0
+  75.131 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.131 APP MouseExited loc=(1212,736) flags=0x0
+  75.131 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.131 APP MouseExited loc=(1212,736) flags=0x0
+  75.131 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.131 APP MouseExited loc=(1212,736) flags=0x0
+  75.131 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.131 APP MouseExited loc=(1212,736) flags=0x0
+  75.131 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.131 APP MouseExited loc=(1212,736) flags=0x0
+  75.131 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.131 APP MouseExited loc=(1212,736) flags=0x0
+  75.131 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.131 APP MouseExited loc=(1212,736) flags=0x0
+  75.131 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.132 APP MouseExited loc=(1212,736) flags=0x0
+  75.132 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.132 APP MouseExited loc=(1212,736) flags=0x0
+  75.132 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.132 APP MouseExited loc=(1212,736) flags=0x0
+  75.132 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.132 APP MouseExited loc=(1212,736) flags=0x0
+  75.132 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.132 APP MouseExited loc=(1212,736) flags=0x0
+  75.132 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.132 APP MouseExited loc=(1212,736) flags=0x0
+  75.132 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.132 APP MouseExited loc=(1212,736) flags=0x0
+  75.132 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  75.257 APP AppKitDefined loc=(0,948) flags=0x0
+  77.368 APP AppKitDefined loc=(0,948) flags=0x0
+  77.379 APP MouseEntered loc=(1120,228) flags=0x0
+  77.379 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.379 APP CursorUpdate loc=(1120,228) flags=0x8
+  77.379 QNSWindow.sendEvent CursorUpdate loc=(1120,228) flags=0x8
+  77.379 APP MouseEntered loc=(1120,228) flags=0x0
+  77.379 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.379 APP MouseEntered loc=(1120,228) flags=0x0
+  77.379 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.379 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.380 APP MouseEntered loc=(1120,228) flags=0x0
+  77.380 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.381 APP MouseEntered loc=(1120,228) flags=0x0
+  77.381 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.381 APP MouseEntered loc=(1120,228) flags=0x0
+  77.381 QNSWindow.sendEvent MouseEntered loc=(1120,228) flags=0x0
+  77.381 APP MouseMoved loc=(1120,228) flags=0x0
+  77.381 QNSWindow.sendEvent MouseMoved loc=(1120,228) flags=0x0
+  77.381 APP LMouseDown btn=0 clicks=1 subtype=0 loc=(1120,228) flags=0x0
+  77.381 QNSWindow.sendEvent LMouseDown btn=0 clicks=1 subtype=0 loc=(1120,228) flags=0x0
+  77.381 QNSView.mouseDown LMouseDown btn=0 clicks=1 subtype=0 loc=(1120,228) flags=0x0
+  77.381 APP LMouseUp btn=0 clicks=1 subtype=0 loc=(1120,228) flags=0x0
+  77.381 QNSWindow.sendEvent LMouseUp btn=0 clicks=1 subtype=0 loc=(1120,228) flags=0x0
+  77.381 QNSView.mouseUp LMouseUp btn=0 clicks=1 subtype=0 loc=(1120,228) flags=0x0
+  77.382 APP MouseExited loc=(1212,736) flags=0x0
+  77.382 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.382 APP MouseExited loc=(1212,736) flags=0x0
+  77.382 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.382 APP MouseExited loc=(1212,736) flags=0x0
+  77.382 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.382 APP MouseExited loc=(1212,736) flags=0x0
+  77.382 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.382 APP MouseExited loc=(1212,736) flags=0x0
+  77.382 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.382 APP MouseExited loc=(1212,736) flags=0x0
+  77.382 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.382 APP MouseExited loc=(1212,736) flags=0x0
+  77.382 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.382 APP MouseExited loc=(1212,736) flags=0x0
+  77.382 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.382 APP MouseExited loc=(1212,736) flags=0x0
+  77.382 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.382 APP MouseExited loc=(1212,736) flags=0x0
+  77.382 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.382 APP MouseExited loc=(1212,736) flags=0x0
+  77.382 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.382 APP MouseExited loc=(1212,736) flags=0x0
+  77.382 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.383 APP MouseExited loc=(1212,736) flags=0x0
+  77.383 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.383 APP MouseExited loc=(1212,736) flags=0x0
+  77.383 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.383 APP MouseExited loc=(1212,736) flags=0x0
+  77.383 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.383 APP MouseExited loc=(1212,736) flags=0x0
+  77.383 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.383 APP MouseExited loc=(1212,736) flags=0x0
+  77.383 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.383 APP MouseExited loc=(1212,736) flags=0x0
+  77.383 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.383 APP MouseExited loc=(1212,736) flags=0x0
+  77.383 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.383 APP MouseExited loc=(1212,736) flags=0x0
+  77.383 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  77.478 APP AppKitDefined loc=(0,948) flags=0x0
+  79.636 APP AppKitDefined loc=(0,948) flags=0x0
+  79.652 APP MouseEntered loc=(980,181) flags=0x0
+  79.652 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.652 APP CursorUpdate loc=(980,181) flags=0x8
+  79.652 QNSWindow.sendEvent CursorUpdate loc=(980,181) flags=0x8
+  79.652 APP MouseEntered loc=(980,181) flags=0x0
+  79.652 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.652 APP MouseEntered loc=(980,181) flags=0x0
+  79.652 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.652 APP MouseEntered loc=(980,181) flags=0x0
+  79.652 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.652 APP MouseEntered loc=(980,181) flags=0x0
+  79.652 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.652 APP MouseEntered loc=(980,181) flags=0x0
+  79.652 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.652 APP MouseEntered loc=(980,181) flags=0x0
+  79.652 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.652 APP MouseEntered loc=(980,181) flags=0x0
+  79.652 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.652 APP MouseEntered loc=(980,181) flags=0x0
+  79.652 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.653 APP MouseEntered loc=(980,181) flags=0x0
+  79.653 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.653 APP MouseEntered loc=(980,181) flags=0x0
+  79.653 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.653 APP MouseEntered loc=(980,181) flags=0x0
+  79.653 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.653 APP MouseEntered loc=(980,181) flags=0x0
+  79.653 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.653 APP MouseEntered loc=(980,181) flags=0x0
+  79.653 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.653 APP MouseEntered loc=(980,181) flags=0x0
+  79.653 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.653 APP MouseEntered loc=(980,181) flags=0x0
+  79.653 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.653 APP MouseEntered loc=(980,181) flags=0x0
+  79.653 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.653 APP MouseEntered loc=(980,181) flags=0x0
+  79.653 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.653 APP MouseEntered loc=(980,181) flags=0x0
+  79.653 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.653 APP MouseEntered loc=(980,181) flags=0x0
+  79.653 QNSWindow.sendEvent MouseEntered loc=(980,181) flags=0x0
+  79.653 APP MouseMoved loc=(980,181) flags=0x0
+  79.653 QNSWindow.sendEvent MouseMoved loc=(980,181) flags=0x0
+  79.653 APP LMouseDown btn=0 clicks=1 subtype=0 loc=(980,181) flags=0x0
+  79.653 QNSWindow.sendEvent LMouseDown btn=0 clicks=1 subtype=0 loc=(980,181) flags=0x0
+  79.653 QNSView.mouseDown LMouseDown btn=0 clicks=1 subtype=0 loc=(980,181) flags=0x0
+  79.654 APP LMouseUp btn=0 clicks=1 subtype=0 loc=(980,181) flags=0x0
+  79.654 QNSWindow.sendEvent LMouseUp btn=0 clicks=1 subtype=0 loc=(980,181) flags=0x0
+  79.654 QNSView.mouseUp LMouseUp btn=0 clicks=1 subtype=0 loc=(980,181) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.654 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.654 APP MouseExited loc=(1212,736) flags=0x0
+  79.655 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.655 APP MouseExited loc=(1212,736) flags=0x0
+  79.655 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.655 APP MouseExited loc=(1212,736) flags=0x0
+  79.655 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.655 APP MouseExited loc=(1212,736) flags=0x0
+  79.655 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.655 APP MouseExited loc=(1212,736) flags=0x0
+  79.655 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.655 APP MouseExited loc=(1212,736) flags=0x0
+  79.655 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  79.746 APP AppKitDefined loc=(0,948) flags=0x0
+  81.380 APP AppKitDefined loc=(0,948) flags=0x0
+  81.391 APP MouseEntered loc=(982,174) flags=0x0
+  81.391 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.392 APP CursorUpdate loc=(982,174) flags=0x8
+  81.392 QNSWindow.sendEvent CursorUpdate loc=(982,174) flags=0x8
+  81.392 APP MouseEntered loc=(982,174) flags=0x0
+  81.392 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.392 APP MouseEntered loc=(982,174) flags=0x0
+  81.392 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.392 APP MouseEntered loc=(982,174) flags=0x0
+  81.392 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.392 APP MouseEntered loc=(982,174) flags=0x0
+  81.392 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.392 APP MouseEntered loc=(982,174) flags=0x0
+  81.392 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.392 APP MouseEntered loc=(982,174) flags=0x0
+  81.392 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.392 APP MouseEntered loc=(982,174) flags=0x0
+  81.392 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.392 APP MouseEntered loc=(982,174) flags=0x0
+  81.392 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.392 APP MouseEntered loc=(982,174) flags=0x0
+  81.392 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.393 APP MouseEntered loc=(982,174) flags=0x0
+  81.393 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.393 APP MouseEntered loc=(982,174) flags=0x0
+  81.393 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.393 APP MouseEntered loc=(982,174) flags=0x0
+  81.393 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.393 APP MouseEntered loc=(982,174) flags=0x0
+  81.393 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.393 APP MouseEntered loc=(982,174) flags=0x0
+  81.393 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.393 APP MouseEntered loc=(982,174) flags=0x0
+  81.393 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.393 APP MouseEntered loc=(982,174) flags=0x0
+  81.393 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.393 APP MouseEntered loc=(982,174) flags=0x0
+  81.393 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.393 APP MouseEntered loc=(982,174) flags=0x0
+  81.393 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.393 APP MouseEntered loc=(982,174) flags=0x0
+  81.393 QNSWindow.sendEvent MouseEntered loc=(982,174) flags=0x0
+  81.393 APP MouseMoved loc=(982,174) flags=0x0
+  81.393 QNSWindow.sendEvent MouseMoved loc=(982,174) flags=0x0
+  81.393 APP LMouseDown btn=0 clicks=1 subtype=0 loc=(982,174) flags=0x0
+  81.393 QNSWindow.sendEvent LMouseDown btn=0 clicks=1 subtype=0 loc=(982,174) flags=0x0
+  81.394 QNSView.mouseDown LMouseDown btn=0 clicks=1 subtype=0 loc=(982,174) flags=0x0
+  81.394 APP LMouseUp btn=0 clicks=1 subtype=0 loc=(982,174) flags=0x0
+  81.394 QNSWindow.sendEvent LMouseUp btn=0 clicks=1 subtype=0 loc=(982,174) flags=0x0
+  81.394 QNSView.mouseUp LMouseUp btn=0 clicks=1 subtype=0 loc=(982,174) flags=0x0
+  81.394 APP MouseExited loc=(1212,736) flags=0x0
+  81.394 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.394 APP MouseExited loc=(1212,736) flags=0x0
+  81.394 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.394 APP MouseExited loc=(1212,736) flags=0x0
+  81.394 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.394 APP MouseExited loc=(1212,736) flags=0x0
+  81.394 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.394 APP MouseExited loc=(1212,736) flags=0x0
+  81.394 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.394 APP MouseExited loc=(1212,736) flags=0x0
+  81.394 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.394 APP MouseExited loc=(1212,736) flags=0x0
+  81.394 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.394 APP MouseExited loc=(1212,736) flags=0x0
+  81.394 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.395 APP MouseExited loc=(1212,736) flags=0x0
+  81.395 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.395 APP MouseExited loc=(1212,736) flags=0x0
+  81.395 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.395 APP MouseExited loc=(1212,736) flags=0x0
+  81.395 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.395 APP MouseExited loc=(1212,736) flags=0x0
+  81.395 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.395 APP MouseExited loc=(1212,736) flags=0x0
+  81.395 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.395 APP MouseExited loc=(1212,736) flags=0x0
+  81.395 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.395 APP MouseExited loc=(1212,736) flags=0x0
+  81.395 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.395 APP MouseExited loc=(1212,736) flags=0x0
+  81.395 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.395 APP MouseExited loc=(1212,736) flags=0x0
+  81.395 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.395 APP MouseExited loc=(1212,736) flags=0x0
+  81.395 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.395 APP MouseExited loc=(1212,736) flags=0x0
+  81.395 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.395 APP MouseExited loc=(1212,736) flags=0x0
+  81.395 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  81.465 APP AppKitDefined loc=(0,948) flags=0x0
+  82.863 APP AppKitDefined loc=(0,948) flags=0x0
+  82.898 APP MouseEntered loc=(1090,280) flags=0x0
+  82.899 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.899 APP CursorUpdate loc=(1090,280) flags=0x8
+  82.899 QNSWindow.sendEvent CursorUpdate loc=(1090,280) flags=0x8
+  82.899 APP MouseEntered loc=(1090,280) flags=0x0
+  82.899 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.899 APP MouseEntered loc=(1090,280) flags=0x0
+  82.899 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.900 APP MouseEntered loc=(1090,280) flags=0x0
+  82.900 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.900 APP MouseEntered loc=(1090,280) flags=0x0
+  82.900 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.900 APP MouseEntered loc=(1090,280) flags=0x0
+  82.900 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.900 APP MouseEntered loc=(1090,280) flags=0x0
+  82.900 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.900 APP MouseEntered loc=(1090,280) flags=0x0
+  82.900 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.900 APP MouseEntered loc=(1090,280) flags=0x0
+  82.900 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.900 APP MouseEntered loc=(1090,280) flags=0x0
+  82.900 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.900 APP MouseEntered loc=(1090,280) flags=0x0
+  82.900 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.900 APP MouseEntered loc=(1090,280) flags=0x0
+  82.900 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.900 APP MouseEntered loc=(1090,280) flags=0x0
+  82.900 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.900 APP MouseEntered loc=(1090,280) flags=0x0
+  82.900 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.900 APP MouseEntered loc=(1090,280) flags=0x0
+  82.900 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.900 APP MouseEntered loc=(1090,280) flags=0x0
+  82.900 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.901 APP MouseEntered loc=(1090,280) flags=0x0
+  82.901 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.901 APP MouseEntered loc=(1090,280) flags=0x0
+  82.901 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.901 APP MouseEntered loc=(1090,280) flags=0x0
+  82.901 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.901 APP MouseEntered loc=(1090,280) flags=0x0
+  82.901 QNSWindow.sendEvent MouseEntered loc=(1090,280) flags=0x0
+  82.901 APP MouseMoved loc=(1090,280) flags=0x0
+  82.901 QNSWindow.sendEvent MouseMoved loc=(1090,280) flags=0x0
+  82.901 APP LMouseDown btn=0 clicks=1 subtype=0 loc=(1090,280) flags=0x0
+  82.901 QNSWindow.sendEvent LMouseDown btn=0 clicks=1 subtype=0 loc=(1090,280) flags=0x0
+  82.902 QNSView.mouseDown LMouseDown btn=0 clicks=1 subtype=0 loc=(1090,280) flags=0x0
+  82.902 APP LMouseUp btn=0 clicks=1 subtype=0 loc=(1090,280) flags=0x0
+  82.902 QNSWindow.sendEvent LMouseUp btn=0 clicks=1 subtype=0 loc=(1090,280) flags=0x0
+  82.902 QNSView.mouseUp LMouseUp btn=0 clicks=1 subtype=0 loc=(1090,280) flags=0x0
+  82.902 APP MouseExited loc=(1212,736) flags=0x0
+  82.902 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.902 APP MouseExited loc=(1212,736) flags=0x0
+  82.902 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.902 APP MouseExited loc=(1212,736) flags=0x0
+  82.902 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.902 APP MouseExited loc=(1212,736) flags=0x0
+  82.902 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.902 APP MouseExited loc=(1212,736) flags=0x0
+  82.902 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.902 APP MouseExited loc=(1212,736) flags=0x0
+  82.902 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.903 APP MouseExited loc=(1212,736) flags=0x0
+  82.903 QNSWindow.sendEvent MouseExited loc=(1212,736) flags=0x0
+  82.998 APP AppKitDefined loc=(0,948) flags=0x0
+  90.495 APP Gesture touching=0 types=[] loc=(1212,736) flags=0x0
+  90.495 QNSWindow.sendEvent Gesture touching=0 types=[] loc=(1212,736) flags=0x0
+  90.505 QNSView.touchesBeganWithEvent Gesture touching=1 types=[1] loc=(1212,736) flags=0x0
+  90.624 APP Gesture touching=1 types=[1] loc=(1212,736) flags=0x0
+  90.624 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(1212,736) flags=0x0
+  90.642 APP MouseEntered loc=(1212,736) flags=0x0
+  90.642 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.642 APP CursorUpdate loc=(1212,736) flags=0x8
+  90.643 QNSWindow.sendEvent CursorUpdate loc=(1212,736) flags=0x8
+  90.643 APP MouseEntered loc=(1212,736) flags=0x0
+  90.643 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.643 APP MouseEntered loc=(1212,736) flags=0x0
+  90.643 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.643 APP MouseEntered loc=(1212,736) flags=0x0
+  90.643 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.643 APP MouseEntered loc=(1212,736) flags=0x0
+  90.643 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.643 APP MouseEntered loc=(1212,736) flags=0x0
+  90.643 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.643 APP MouseEntered loc=(1212,736) flags=0x0
+  90.643 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.643 APP MouseEntered loc=(1212,736) flags=0x0
+  90.643 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.643 APP MouseEntered loc=(1212,736) flags=0x0
+  90.643 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.643 APP MouseEntered loc=(1212,736) flags=0x0
+  90.643 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.643 APP MouseEntered loc=(1212,736) flags=0x0
+  90.643 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.643 APP MouseEntered loc=(1212,736) flags=0x0
+  90.643 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.644 APP MouseEntered loc=(1212,736) flags=0x0
+  90.644 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.644 APP MouseEntered loc=(1212,736) flags=0x0
+  90.644 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.644 APP MouseEntered loc=(1212,736) flags=0x0
+  90.644 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.644 APP MouseEntered loc=(1212,736) flags=0x0
+  90.644 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.644 APP MouseEntered loc=(1212,736) flags=0x0
+  90.644 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.644 APP MouseEntered loc=(1212,736) flags=0x0
+  90.644 QNSWindow.sendEvent MouseEntered loc=(1212,736) flags=0x0
+  90.645 APP MouseMoved loc=(1211,736) flags=0x0
+  90.645 QNSWindow.sendEvent MouseMoved loc=(1211,736) flags=0x0
+  90.645 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(1211,736) flags=0x0
+  90.707 APP MouseExited loc=(949,800) flags=0x0
+  90.708 QNSWindow.sendEvent MouseExited loc=(949,800) flags=0x0
+  90.708 APP MouseExited loc=(949,800) flags=0x0
+  90.708 QNSWindow.sendEvent MouseExited loc=(949,800) flags=0x0
+  90.708 APP MouseExited loc=(949,800) flags=0x0
+  90.708 QNSWindow.sendEvent MouseExited loc=(949,800) flags=0x0
+  90.708 APP CursorUpdate loc=(949,800) flags=0x9
+  90.708 QNSWindow.sendEvent CursorUpdate loc=(949,800) flags=0x9
+  90.716 APP CursorUpdate loc=(908,816) flags=0x8
+  90.717 QNSWindow.sendEvent CursorUpdate loc=(908,816) flags=0x8
+  90.717 APP MouseEntered loc=(908,816) flags=0x0
+  90.717 QNSWindow.sendEvent MouseEntered loc=(908,816) flags=0x0
+  90.750 APP Gesture touching=1 types=[1] loc=(840,851) flags=0x0
+  90.750 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(840,851) flags=0x0
+  90.765 APP MouseMoved loc=(804,869) flags=0x0
+  90.766 QNSWindow.sendEvent MouseMoved loc=(804,869) flags=0x0
+  90.766 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(804,869) flags=0x0
+  90.815 QNSView.touchesEndedWithEvent Gesture touching=0 types=[] loc=(790,876) flags=0x0
+  90.888 APP Gesture touching=0 types=[] loc=(790,876) flags=0x0
+  90.888 QNSWindow.sendEvent Gesture touching=0 types=[] loc=(790,876) flags=0x0
+  90.896 QNSView.touchesBeganWithEvent Gesture touching=1 types=[1] loc=(790,876) flags=0x0
+  90.945 APP MouseMoved loc=(789,876) flags=0x0
+  90.945 QNSWindow.sendEvent MouseMoved loc=(789,876) flags=0x0
+  90.945 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(789,876) flags=0x0
+  90.994 APP MouseExited loc=(406,788) flags=0x0
+  90.994 QNSWindow.sendEvent MouseExited loc=(406,788) flags=0x0
+  90.994 APP CursorUpdate loc=(406,788) flags=0x9
+  90.994 QNSWindow.sendEvent CursorUpdate loc=(406,788) flags=0x9
+  90.994 APP CursorUpdate loc=(406,788) flags=0x8
+  90.994 QNSWindow.sendEvent CursorUpdate loc=(406,788) flags=0x8
+  90.994 APP MouseEntered loc=(406,788) flags=0x0
+  90.994 QNSWindow.sendEvent MouseEntered loc=(406,788) flags=0x0
+  90.994 APP MouseEntered loc=(406,788) flags=0x0
+  90.994 QNSWindow.sendEvent MouseEntered loc=(406,788) flags=0x0
+  90.994 APP MouseEntered loc=(406,788) flags=0x0
+  90.994 QNSWindow.sendEvent MouseEntered loc=(406,788) flags=0x0
+  91.011 APP MouseEntered loc=(270,690) flags=0x0
+  91.011 QNSPanel.sendEvent MouseEntered loc=(270,690) flags=0x0
+  91.012 APP MouseEntered loc=(270,690) flags=0x0
+  91.012 QNSPanel.sendEvent MouseEntered loc=(270,690) flags=0x0
+  91.012 QNSPanel.sendEvent MouseMoved loc=(270,690) flags=0x0
+  91.012 APP Gesture touching=1 types=[1] loc=(274,769) flags=0x0
+  91.012 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(274,769) flags=0x0
+  91.036 APP MouseExited loc=(188,762) flags=0x0
+  91.036 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.036 APP MouseExited loc=(188,762) flags=0x0
+  91.036 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.036 APP MouseExited loc=(188,762) flags=0x0
+  91.036 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 APP MouseExited loc=(188,762) flags=0x0
+  91.037 QNSWindow.sendEvent MouseExited loc=(188,762) flags=0x0
+  91.037 QNSPanel.sendEvent Gesture touching=1 types=[1] loc=(184,683) flags=0x0
+  91.070 APP MouseMoved loc=(132,681) flags=0x0
+  91.161 APP Gesture touching=0 types=[] loc=(130,681) flags=0x0
+  91.161 QNSPanel.sendEvent Gesture touching=0 types=[] loc=(130,681) flags=0x0
+  91.170 QNSView.touchesBeganWithEvent Gesture touching=1 types=[1] loc=(130,681) flags=0x0
+  91.186 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(130,681) flags=0x0
+  91.195 APP MouseMoved loc=(131,682) flags=0x0
+  91.195 QNSPanel.sendEvent MouseMoved loc=(131,682) flags=0x0
+  91.261 APP MouseExited loc=(230,720) flags=0x0
+  91.261 QNSPanel.sendEvent MouseExited loc=(230,720) flags=0x0
+  91.261 APP MouseExited loc=(230,720) flags=0x0
+  91.261 QNSPanel.sendEvent MouseExited loc=(230,720) flags=0x0
+  91.261 APP MouseEntered loc=(234,799) flags=0x0
+  91.262 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.262 APP CursorUpdate loc=(234,799) flags=0x8
+  91.263 QNSWindow.sendEvent CursorUpdate loc=(234,799) flags=0x8
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 APP MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseEntered loc=(234,799) flags=0x0
+  91.263 QNSWindow.sendEvent MouseMoved loc=(234,799) flags=0x0
+  91.264 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(234,799) flags=0x0
+  91.278 APP CursorUpdate loc=(265,807) flags=0x8
+  91.280 QNSWindow.sendEvent CursorUpdate loc=(265,807) flags=0x8
+  91.280 APP MouseEntered loc=(265,807) flags=0x0
+  91.280 QNSWindow.sendEvent MouseEntered loc=(265,807) flags=0x0
+  91.286 APP Gesture touching=1 types=[1] loc=(282,812) flags=0x0
+  91.320 APP MouseMoved loc=(319,820) flags=0x0
+  91.400 QNSWindow.sendEvent MouseMoved loc=(334,824) flags=0x0
+  91.400 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(334,824) flags=0x0
+  91.424 APP Gesture touching=1 types=[1] loc=(334,825) flags=0x0
+  91.480 APP MouseMoved loc=(334,825) flags=0x0
+  91.523 QNSWindow.sendEvent MouseMoved loc=(328,825) flags=0x0
+  91.523 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(329,825) flags=0x0
+  91.545 APP Gesture touching=1 types=[1] loc=(323,823) flags=0x0
+  91.603 APP MouseMoved loc=(317,822) flags=0x0
+  91.645 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(316,822) flags=0x0
+  91.653 QNSWindow.sendEvent MouseMoved loc=(316,822) flags=0x0
+  91.670 APP Gesture touching=1 types=[1] loc=(315,821) flags=0x0
+  91.728 APP MouseMoved loc=(314,819) flags=0x0
+  91.770 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(313,817) flags=0x0
+  91.792 QNSWindow.sendEvent MouseMoved loc=(313,817) flags=0x0
+  91.793 APP Gesture touching=1 types=[1] loc=(313,817) flags=0x0
+  91.849 APP MouseMoved loc=(312,817) flags=0x0
+  91.928 QNSWindow.sendEvent MouseMoved loc=(312,816) flags=0x0
+  91.928 APP Gesture touching=1 types=[1] loc=(312,816) flags=0x0
+  91.928 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(312,816) flags=0x0
+  92.053 APP Gesture touching=1 types=[1] loc=(312,816) flags=0x0
+  92.053 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(312,816) flags=0x0
+  92.112 APP Pressure loc=(312,816) flags=0x0
+  92.112 QNSWindow.sendEvent Pressure loc=(312,816) flags=0x0
+  92.120 APP SystemDefined loc=(383,816) flags=0x0
+  92.120 APP LMouseDown btn=0 clicks=1 subtype=3 loc=(312,816) flags=0x0
+  92.120 QNSWindow.sendEvent LMouseDown btn=0 clicks=1 subtype=3 loc=(312,816) flags=0x0
+  92.122 QNSView.mouseDown LMouseDown btn=0 clicks=1 subtype=3 loc=(312,816) flags=0x0
+  92.178 APP Gesture touching=1 types=[1] loc=(312,816) flags=0x0
+  92.178 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(312,816) flags=0x0
+  92.186 APP AppKitDefined loc=(0,948) flags=0x0
+  92.237 APP Pressure loc=(312,816) flags=0x0
+  92.237 QNSWindow.sendEvent Pressure loc=(312,816) flags=0x0
+  92.245 APP SystemDefined loc=(383,816) flags=0x0
+  92.245 APP LMouseUp btn=0 clicks=1 subtype=3 loc=(312,816) flags=0x0
+  92.245 QNSWindow.sendEvent LMouseUp btn=0 clicks=1 subtype=3 loc=(312,816) flags=0x0
+  92.245 QNSView.mouseUp LMouseUp btn=0 clicks=1 subtype=3 loc=(312,816) flags=0x0
+  92.261 APP AppKitDefined loc=(0,69) flags=0x0
+  92.261 QNSPanel.sendEvent AppKitDefined loc=(0,69) flags=0x0
+  92.303 APP Gesture touching=0 types=[] loc=(312,816) flags=0x0
+  92.303 QNSWindow.sendEvent Gesture touching=0 types=[] loc=(312,816) flags=0x0
+  92.432 APP Gesture touching=0 types=[] loc=(312,816) flags=0x0
+  92.432 QNSWindow.sendEvent Gesture touching=0 types=[] loc=(312,816) flags=0x0
+  92.439 QNSView.touchesBeganWithEvent Gesture touching=1 types=[1] loc=(312,816) flags=0x0
+  92.536 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(312,816) flags=0x0
+  92.545 APP MouseMoved loc=(312,815) flags=0x0
+  92.545 QNSWindow.sendEvent MouseMoved loc=(312,815) flags=0x0
+  92.553 APP Gesture touching=1 types=[1] loc=(312,814) flags=0x0
+  92.553 QNSWindow.sendEvent Gesture touching=1 types=[1] loc=(312,814) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.649 APP MouseExited loc=(315,804) flags=0x0
+  92.649 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.650 APP MouseExited loc=(315,804) flags=0x0
+  92.650 QNSWindow.sendEvent MouseExited loc=(315,804) flags=0x0
+  92.650 APP MouseEntered loc=(53,69) flags=0x0
+  92.650 QNSPanel.sendEvent MouseEntered loc=(53,69) flags=0x0
+  92.650 APP MouseEntered loc=(53,69) flags=0x0
+  92.650 QNSPanel.sendEvent MouseEntered loc=(53,69) flags=0x0
+  92.650 QNSPanel.sendEvent MouseMoved loc=(53,69) flags=0x0
+  92.650 QNSPanel.sendEvent Gesture touching=1 types=[1] loc=(53,69) flags=0x0
+  92.665 APP MouseMoved loc=(53,68) flags=0x0
+  92.674 APP Gesture touching=1 types=[1] loc=(53,68) flags=0x0
+  92.774 QNSPanel.sendEvent Gesture touching=1 types=[1] loc=(53,66) flags=0x0
+  92.782 QNSPanel.sendEvent MouseMoved loc=(53,65) flags=0x0
+  92.799 APP Gesture touching=1 types=[1] loc=(53,65) flags=0x0
+  92.815 APP MouseMoved loc=(53,65) flags=0x0
+  92.899 QNSPanel.sendEvent Gesture touching=1 types=[1] loc=(53,65) flags=0x0
+  92.927 APP Gesture touching=1 types=[1] loc=(53,65) flags=0x0
+  92.949 APP AppKitDefined loc=(0,162) flags=0x0
+  92.949 QNSPanel.sendEvent AppKitDefined loc=(0,162) flags=0x0
+  92.982 APP AppKitDefined loc=(0,20) flags=0x0
+  93.007 APP Pressure loc=(53,65) flags=0x0
+  93.007 QNSPanel.sendEvent Pressure loc=(53,65) flags=0x0
+  93.015 APP SystemDefined loc=(386,800) flags=0x0
+  93.016 APP LMouseDown btn=0 clicks=1 subtype=3 loc=(53,65) flags=0x0
+  93.016 QNSPanel.sendEvent LMouseDown btn=0 clicks=1 subtype=3 loc=(53,65) flags=0x0
+  93.021 QNSView.mouseDown LMouseDown btn=0 clicks=1 subtype=3 loc=(53,65) flags=0x0
+  93.024 QNSPanel.sendEvent Gesture touching=1 types=[1] loc=(53,65) flags=0x0
+  93.032 APP AppKitDefined loc=(0,20) flags=0x0
+  93.032 QNSPanel.sendEvent AppKitDefined loc=(0,20) flags=0x0
+  93.035 APP AppKitDefined loc=(0,20) flags=0x0
+  93.049 APP Gesture touching=1 types=[1] loc=(53,65) flags=0x0
+  93.074 APP AppKitDefined loc=(0,69) flags=0x0
+  93.074 APP SystemDefined loc=(386,800) flags=0x0
+  93.074 APP LMouseUp btn=0 clicks=1 subtype=3 loc=(53,65) flags=0x0
+  93.074 QNSPanel.sendEvent LMouseUp btn=0 clicks=1 subtype=3 loc=(53,65) flags=0x0
+  93.074 QNSView.mouseUp LMouseUp btn=0 clicks=1 subtype=3 loc=(53,65) flags=0x0
+  93.158 APP AppKitDefined loc=(0,69) flags=0x0
+  93.158 APP MouseEntered loc=(315,800) flags=0x0
+  93.158 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.158 APP CursorUpdate loc=(315,800) flags=0x8
+  93.160 QNSWindow.sendEvent CursorUpdate loc=(315,800) flags=0x8
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseEntered loc=(315,800) flags=0x0
+  93.160 QNSWindow.sendEvent MouseEntered loc=(315,800) flags=0x0
+  93.160 APP MouseExited loc=(53,65) flags=0x0
+  93.160 QNSPanel.sendEvent MouseExited loc=(53,65) flags=0x0
+  93.160 APP MouseExited loc=(53,65) flags=0x0
+  93.160 QNSPanel.sendEvent MouseExited loc=(53,65) flags=0x0
+  93.161 QNSWindow.sendEvent Gesture touching=0 types=[] loc=(315,800) flags=0x0
+  93.177 APP AppKitDefined loc=(0,948) flags=0x0
+  93.370 APP AppDefined loc=(0,0) flags=0x0
+  93.381 APP AppKitDefined loc=(0,948) flags=0x0
+  93.381 APP AppKitDefined loc=(0,682) flags=0x0
+  93.381 APP AppKitDefined loc=(0,682) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.381 APP MouseExited loc=(315,800) flags=0x0
+  93.381 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.382 APP MouseExited loc=(315,800) flags=0x0
+  93.382 QNSWindow.sendEvent MouseExited loc=(315,800) flags=0x0
+  93.382 APP MouseEntered loc=(128,645) flags=0x0
+  93.382 QNSPanel.sendEvent MouseEntered loc=(128,645) flags=0x0
+  93.382 APP CursorUpdate loc=(128,645) flags=0x8
+  93.382 QNSPanel.sendEvent CursorUpdate loc=(128,645) flags=0x8
+  93.382 APP MouseEntered loc=(128,645) flags=0x0
+  93.382 QNSPanel.sendEvent MouseEntered loc=(128,645) flags=0x0
+  93.382 APP MouseEntered loc=(128,645) flags=0x0
+  93.382 QNSPanel.sendEvent MouseEntered loc=(128,645) flags=0x0
+  93.424 APP AppKitDefined loc=(0,682) flags=0x0
+  93.479 APP AppKitDefined loc=(0,682) flags=0x0
+  93.480 QNSPanel.sendEvent AppKitDefined loc=(0,682) flags=0x0
+  94.072 APP Gesture touching=0 types=[] loc=(135,639) flags=0x0
+  94.072 QNSPanel.sendEvent Gesture touching=0 types=[] loc=(135,639) flags=0x0
+  94.249 APP MouseMoved loc=(135,639) flags=0x0
+  94.249 QNSPanel.sendEvent MouseMoved loc=(135,639) flags=0x0
+  94.250 APP Gesture touching=1 types=[1] loc=(135,639) flags=0x0
+  94.250 QNSPanel.sendEvent Gesture touching=1 types=[1] loc=(135,639) flags=0x0
+  94.250 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(135,639) flags=0x0
+  94.370 APP MouseMoved loc=(368,252) flags=0x0
+  94.370 QNSPanel.sendEvent MouseMoved loc=(368,252) flags=0x0
+  94.370 APP Gesture touching=1 types=[1] loc=(368,252) flags=0x0
+  94.370 QNSPanel.sendEvent Gesture touching=1 types=[1] loc=(368,252) flags=0x0
+  94.370 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(368,252) flags=0x0
+  94.657 APP Gesture touching=0 types=[] loc=(372,242) flags=0x0
+  94.657 QNSPanel.sendEvent Gesture touching=0 types=[] loc=(372,242) flags=0x0
+  94.792 APP MouseMoved loc=(373,242) flags=0x0
+  94.793 QNSPanel.sendEvent MouseMoved loc=(373,242) flags=0x0
+  94.793 APP Gesture touching=1 types=[1] loc=(373,242) flags=0x0
+  94.793 QNSPanel.sendEvent Gesture touching=1 types=[1] loc=(373,242) flags=0x0
+  94.793 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(373,242) flags=0x0
+  94.916 APP MouseMoved loc=(411,242) flags=0x0
+  94.916 QNSPanel.sendEvent MouseMoved loc=(411,242) flags=0x0
+  94.916 APP Gesture touching=1 types=[1] loc=(411,242) flags=0x0
+  94.916 QNSPanel.sendEvent Gesture touching=1 types=[1] loc=(411,242) flags=0x0
+  94.916 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(411,242) flags=0x0
+  95.041 APP MouseMoved loc=(432,236) flags=0x0
+  95.041 QNSPanel.sendEvent MouseMoved loc=(432,236) flags=0x0
+  95.041 APP Gesture touching=1 types=[1] loc=(432,236) flags=0x0
+  95.041 QNSPanel.sendEvent Gesture touching=1 types=[1] loc=(432,236) flags=0x0
+  95.041 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(432,236) flags=0x0
+  95.208 APP Gesture touching=1 types=[1] loc=(432,236) flags=0x0
+  95.209 QNSPanel.sendEvent Gesture touching=1 types=[1] loc=(432,236) flags=0x0
+  95.296 APP MouseMoved loc=(432,236) flags=0x0
+  95.296 QNSPanel.sendEvent MouseMoved loc=(432,236) flags=0x0
+  95.297 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(432,236) flags=0x0
+  95.338 APP Gesture touching=1 types=[1] loc=(432,237) flags=0x0
+  95.338 QNSPanel.sendEvent Gesture touching=1 types=[1] loc=(432,237) flags=0x0
+  95.441 APP MouseMoved loc=(432,238) flags=0x0
+  95.441 QNSPanel.sendEvent MouseMoved loc=(432,238) flags=0x0
+  95.442 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(432,238) flags=0x0
+  95.466 APP Gesture touching=1 types=[1] loc=(432,238) flags=0x0
+  95.466 QNSPanel.sendEvent Gesture touching=1 types=[1] loc=(432,238) flags=0x0
+  95.496 APP Pressure loc=(432,238) flags=0x0
+  95.496 QNSPanel.sendEvent Pressure loc=(432,238) flags=0x0
+  95.497 APP SystemDefined loc=(683,399) flags=0x0
+  95.497 APP LMouseDown btn=0 clicks=1 subtype=3 loc=(432,238) flags=0x0
+  95.497 QNSPanel.sendEvent LMouseDown btn=0 clicks=1 subtype=3 loc=(432,238) flags=0x0
+  95.498 QNSView.mouseDown LMouseDown btn=0 clicks=1 subtype=3 loc=(432,238) flags=0x0
+  95.566 QNSView.touchesMovedWithEvent Gesture touching=1 types=[1] loc=(432,238) flags=0x0
+  95.584 APP SystemDefined loc=(683,399) flags=0x0
+  95.584 APP LMouseUp btn=0 clicks=1 subtype=3 loc=(432,238) flags=0x0
+  95.584 QNSPanel.sendEvent LMouseUp btn=0 clicks=1 subtype=3 loc=(432,238) flags=0x0
+  95.584 QNSView.mouseUp LMouseUp btn=0 clicks=1 subtype=3 loc=(432,238) flags=0x0
+  95.618 TouchProbe stopped

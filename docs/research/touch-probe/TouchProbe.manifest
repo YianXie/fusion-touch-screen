@@ -1,0 +1,11 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "5d0b6f3e-6a51-4c39-9a51-3f3c2b8e7a11",
+  "author": "",
+  "description": { "": "THROWAWAY probe: logs events Fusion receives, to study touchscreen input." },
+  "version": "0.0.1",
+  "runOnStartup": false,
+  "supportedOS": "mac",
+  "editEnabled": true
+}
