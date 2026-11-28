@@ -12,12 +12,13 @@ FusionTouch run from `API/AddIns/FusionTouch`.
 | Pinch zooms at a reasonable speed | Pass |
 | Pan and zoom in one motion | Pass |
 | Tap selects | Pass |
-| Browser panel drag unchanged | Pass (before the recognizers; re-check) |
-| Trackpad and mouse unchanged | Pass (before the recognizers; re-check trackpad pinch) |
-| Unticking Touch Navigation restores stock behaviour | Pass (before the recognizers; re-check pinch) |
-| Pinch in another workspace (e.g. Manufacture) is stock | To check |
-| Two-finger pan with two documents open | To check |
+| Browser panel drag unchanged | Pass |
+| Trackpad and mouse unchanged, including trackpad pinch over the canvas | Pass |
+| Unticking Touch Navigation restores stock behaviour (incl. pinch) | Pass |
+| Pinch in another workspace (Manufacture) is stock | Pass |
+| Two-finger pan with two documents open | Pass |
 
+Rows marked Pass were re-checked on the final build after the review fixes (commit ca597c7).
 User verdict on the final build: "Everything worked well. This is definitely the best version
 so far."
 
