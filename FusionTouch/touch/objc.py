@@ -52,6 +52,8 @@ _get_flags = _sig(_cg, "CGEventGetFlags", ctypes.c_uint64, [V])
 _set_flags = _sig(_cg, "CGEventSetFlags", None, [V, ctypes.c_uint64])
 _get_loc = _sig(_cg, "CGEventGetLocation", NSPoint, [V])
 _set_loc = _sig(_cg, "CGEventSetLocation", None, [V, NSPoint])
+_get_ts = _sig(_cg, "CGEventGetTimestamp", ctypes.c_uint64, [V])
+_set_ts = _sig(_cg, "CGEventSetTimestamp", None, [V, ctypes.c_uint64])
 _cf_release = _sig(_cf, "CFRelease", None, [V])
 
 _MSG = ctypes.cast(_objc.objc_msgSend, V).value
@@ -149,6 +151,14 @@ def cg_location(ev: int) -> tuple:
 
 def cg_set_location(ev: int, x: float, y: float) -> None:
     _set_loc(ev, NSPoint(x, y))
+
+
+def cg_timestamp(ev: int) -> int:
+    return _get_ts(ev)
+
+
+def cg_set_timestamp(ev: int, ts: int) -> None:
+    _set_ts(ev, ts)
 
 
 _NSEvent = None

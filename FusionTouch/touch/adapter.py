@@ -148,33 +148,67 @@ class TouchAdapter:
             if not self._scroll_over:
                 return None
         else:
-            new_gesture = (self._two_over is None
-                           or f.timestamp - self._two_last_ts > self.cfg.gesture_timeout_s)
-            if new_gesture:
-                # a stale remapped gesture must be closed before a new one starts
-                pending = self._apply(self._machine.reset(), None) or []
-                self._release_template()
-                self._gesture_start()
-                self._two_over = is_over_canvas(nsevent, self._viewport_px())
-            else:
-                pending = []
-            self._two_last_ts = f.timestamp
-            ending = f.phase in (PH_ENDED, PH_CANCELLED)
-            if not self._two_over:
-                if ending:
-                    self._two_over = None
-                return pending + [(nsevent, False)] if pending else None
-            self._set_template(nsevent)
+            return self._handle_two_finger(nsevent, f)
 
         acts = self._machine.feed(f)
         out = self._apply(acts, nsevent)
-        if f.kind != SCROLL:
-            out = pending + (out if out is not None else [(nsevent, False)])
-            if f.phase in (PH_ENDED, PH_CANCELLED):
-                self._release_template()
-                self._two_over = None
-        self._debug(f, acts)
+        self._debug(f, acts, out)
         return out
+
+    def _handle_two_finger(self, nsevent: int, f: EventFacts):
+        """Two-finger gestures. The first events of a gesture can carry the pointer's previous
+        position, so "over the canvas?" is re-checked on every event until the gesture locks to
+        pan or zoom, and the answer at that moment decides the whole gesture."""
+        pending = []
+        if self._two_over is None or f.timestamp - self._two_last_ts > self.cfg.gesture_timeout_s:
+            if self._two_over is True:      # close a stale remapped gesture first
+                pending = self._apply(self._machine.reset(), None) or []
+            else:
+                self._machine.reset()
+            self._release_template()
+            self._gesture_start()
+            self._two_over = "pending"
+        self._two_last_ts = f.timestamp
+        ending = f.phase in (PH_ENDED, PH_CANCELLED)
+
+        if self._two_over == "pending":
+            over = is_over_canvas(nsevent, self._viewport_px())
+            if over:
+                self._set_template(nsevent)
+            acts = self._machine.feed(f)
+            if acts and over:
+                self._two_over = True
+                out = pending + (self._apply(acts, nsevent) or [])
+            elif acts:                      # locked while not over the canvas: leave it alone
+                self._two_over = False
+                self._machine.reset()
+                self._release_template()
+                out = pending + [(nsevent, False)] if pending else None
+            else:
+                out = pending + [] if over else (pending + [(nsevent, False)] if pending else None)
+            if ending:
+                self._end_two_finger()
+            self._debug(f, acts, out, over)
+            return out
+
+        if self._two_over is False:
+            if ending:
+                self._end_two_finger()
+            self._debug(f, [], None)
+            return None
+
+        self._set_template(nsevent)
+        acts = self._machine.feed(f)
+        out = self._apply(acts, nsevent)
+        if ending:
+            self._end_two_finger()
+        self._debug(f, acts, out)
+        return out
+
+    def _end_two_finger(self) -> None:
+        # The machine already saw the ending event (feed) or was reset; only local state remains.
+        self._release_template()
+        self._two_over = None
 
     # -- helpers ----------------------------------------------------------------
     def _gesture_start(self) -> None:
@@ -217,13 +251,26 @@ class TouchAdapter:
             objc.send_id(self._template, objc.sel("release"))
             self._template = None
 
-    def _debug(self, f: EventFacts, acts: list) -> None:
+    def _debug(self, f: EventFacts, acts: list, out=None, over=None) -> None:
         if not self.cfg.debug_log:
             return
         try:
+            sent = []
+            for ev, force in out or []:
+                t = objc.send_ulong(ev, objc.sel("type"))
+                c = objc.send_id(ev, objc.sel("CGEvent"))
+                desc = "t=%d win=%s ts=%.3f" % (t, "y" if objc.send_id(ev, objc.sel("window")) else "n",
+                                                objc.send_double(ev, objc.sel("timestamp")))
+                if t == 22:
+                    desc += " ph=%d d=(%.1f,%.1f) cg99=%d" % (
+                        objc.send_ulong(ev, objc.sel("phase")),
+                        objc.send_double(ev, objc.sel("scrollingDeltaX")),
+                        objc.send_double(ev, objc.sel("scrollingDeltaY")),
+                        objc.cg_get_int(c, 99) if c else -1)
+                sent.append(desc + (" SHIFT" if force else ""))
             with open(DEBUG_LOG_PATH, "a", encoding="utf-8") as fh:
-                fh.write("%.3f %s ph=%d mom=%d d=(%.2f,%.2f) mag=%.4f -> %s\n" % (
-                    time.monotonic(), f.kind, f.phase, f.momentum_phase, f.dx, f.dy,
-                    f.magnification, acts))
-        except OSError:
+                fh.write("%.3f %s ph=%d mom=%d d=(%.2f,%.2f) mag=%.4f over=%s -> %s => %s\n" % (
+                    f.timestamp, f.kind, f.phase, f.momentum_phase, f.dx, f.dy,
+                    f.magnification, over, acts, sent if out is not None else "PASS"))
+        except Exception:
             pass

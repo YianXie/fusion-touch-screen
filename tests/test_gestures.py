@@ -24,10 +24,11 @@ def test_scroll_becomes_shifted_scroll_with_orbit_speed():
 
 
 def test_translate_locks_pan_and_emits_began_with_accumulated_delta():
+    # pan scroll deltas are the negated translation: verified in Fusion (content follows fingers)
     m = GestureMachine(Config())
     assert m.feed(facts(TRANSLATE, PH_BEGAN, dx=3, ts=0.00)) == []
-    assert m.feed(facts(TRANSLATE, PH_CHANGED, dx=4, ts=0.01)) == [PanScroll(10.5, 0.0, PH_BEGAN)]
-    assert m.feed(facts(TRANSLATE, PH_CHANGED, dx=2, ts=0.02)) == [PanScroll(3.0, 0.0, PH_CHANGED)]
+    assert m.feed(facts(TRANSLATE, PH_CHANGED, dx=4, ts=0.01)) == [PanScroll(-10.5, 0.0, PH_BEGAN)]
+    assert m.feed(facts(TRANSLATE, PH_CHANGED, dx=2, ts=0.02)) == [PanScroll(-3.0, 0.0, PH_CHANGED)]
 
 
 def test_magnify_locks_zoom():
@@ -98,7 +99,7 @@ def test_undecided_timeout_picks_larger_ratio():
 
 def test_pan_invert_flips_sign():
     m = GestureMachine(Config(pan_invert=True))
-    assert m.feed(facts(TRANSLATE, PH_BEGAN, dx=10, dy=-2, ts=0.0)) == [PanScroll(-15.0, 3.0, PH_BEGAN)]
+    assert m.feed(facts(TRANSLATE, PH_BEGAN, dx=10, dy=-2, ts=0.0)) == [PanScroll(15.0, -3.0, PH_BEGAN)]
 
 
 def test_rotate_alone_never_outputs():
@@ -111,9 +112,9 @@ def test_set_config_applies_at_next_gesture():
     m = GestureMachine(Config())
     m.feed(facts(TRANSLATE, PH_BEGAN, dx=10, ts=0.0))
     m.set_config(Config(pan_speed=2.0))
-    assert m.feed(facts(TRANSLATE, PH_CHANGED, dx=1, ts=0.01)) == [PanScroll(1.5, 0.0, PH_CHANGED)]
+    assert m.feed(facts(TRANSLATE, PH_CHANGED, dx=1, ts=0.01)) == [PanScroll(-1.5, 0.0, PH_CHANGED)]
     m.feed(facts(TRANSLATE, PH_ENDED, ts=0.02))
-    assert m.feed(facts(TRANSLATE, PH_BEGAN, dx=10, ts=1.0)) == [PanScroll(20.0, 0.0, PH_BEGAN)]
+    assert m.feed(facts(TRANSLATE, PH_BEGAN, dx=10, ts=1.0)) == [PanScroll(-20.0, 0.0, PH_BEGAN)]
 
 
 def _locks(a, b):

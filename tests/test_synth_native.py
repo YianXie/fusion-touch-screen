@@ -93,3 +93,10 @@ def test_responds_and_class_name():
     assert objc.responds(objc.cls("NSEvent"), "magnification", instances=True)
     assert not objc.responds(objc.cls("NSEvent"), "definitelyNotASelector", instances=True)
     assert objc.class_name(magnify_event()).endswith("Event")
+
+
+def test_pan_scroll_copies_template_timestamp():
+    t = objc.cg_create(29)
+    objc.cg_set_timestamp(t, 123456789000)
+    new = synth.pan_scroll(objc.ns_from_cg(t), 1.0, 0.0, PH_CHANGED)
+    assert objc.cg_timestamp(cg_of(new)) == 123456789000

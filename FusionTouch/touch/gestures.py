@@ -98,7 +98,9 @@ class GestureMachine:
         self._tx = self._ty = self._mag = 0.0
 
     def _pan_scale(self) -> float:
-        return self._cfg.pan_speed * (-1.0 if self._cfg.pan_invert else 1.0)
+        # Scroll deltas are the negated finger translation: verified in Fusion, this makes the
+        # model follow the fingers. pan_invert flips it.
+        return -self._cfg.pan_speed * (-1.0 if self._cfg.pan_invert else 1.0)
 
     def _arbitrate(self, f: EventFacts) -> list:
         if f.kind == TRANSLATE:

@@ -72,4 +72,5 @@ def pan_scroll(template_nsevent: int, dx: float, dy: float, phase: int) -> int:
         x, y = objc.cg_location(t)
         objc.cg_set_location(c, x, y)
         objc.cg_set_int(c, 51, objc.cg_get_int(t, 51))
+        objc.cg_set_timestamp(c, objc.cg_timestamp(t))
     return _wrap(c)

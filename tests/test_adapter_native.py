@@ -98,7 +98,7 @@ def test_adapter_pans_two_finger_translate(tmp_path, monkeypatch):
     out = a.handle(translate_ev(5.0, 2), t)             # 8 px > 6 -> pan locks
     assert len(out) == 1 and out[0][1] is False
     assert objc.send_ulong(out[0][0], objc.sel("type")) == 22
-    assert objc.send_double(out[0][0], objc.sel("scrollingDeltaX")) == pytest.approx(12.0)
+    assert objc.send_double(out[0][0], objc.sel("scrollingDeltaX")) == pytest.approx(-12.0)
     closing = a.reset()                                  # mid-pan reset closes the stream
     assert len(closing) == 1 and objc.send_ulong(closing[0][0], objc.sel("phase")) == 8
 
@@ -112,3 +112,26 @@ def test_settings_reloaded_at_gesture_start(tmp_path, monkeypatch):
     (tmp_path / "settings.json").write_text('{"orbit_speed": 3.0}')
     ev, _ = a.handle(scroll_ev(1, dy=2), 22)[0]
     assert objc.send_double(ev, objc.sel("scrollingDeltaY")) == pytest.approx(6.0)
+
+
+def test_two_finger_canvas_check_rechecked_until_lock(tmp_path, monkeypatch):
+    """The first gesture event can carry the pointer's previous position; decide at lock time."""
+    answers = iter([False, False, True, True, True])
+    monkeypatch.setattr(adapter, "is_over_canvas", lambda ev, vp: next(answers))
+    a = make(tmp_path)
+    first = translate_ev(1.0, 1)
+    t = objc.send_ulong(first, objc.sel("type"))
+    a.handle(first, t)
+    a.handle(translate_ev(1.0, 2), t)
+    out = a.handle(translate_ev(6.0, 2), t)        # 8 px total -> locks while over canvas
+    assert out and objc.send_ulong(out[0][0], objc.sel("type")) == 22
+
+
+def test_two_finger_not_over_canvas_at_lock_passes_through(tmp_path, monkeypatch):
+    monkeypatch.setattr(adapter, "is_over_canvas", lambda ev, vp: False)
+    a = make(tmp_path)
+    first = translate_ev(3.0, 1)
+    t = objc.send_ulong(first, objc.sel("type"))
+    assert a.handle(first, t) is None
+    assert a.handle(translate_ev(5.0, 2), t) is None
+    assert a.handle(translate_ev(5.0, 2), t) is None
