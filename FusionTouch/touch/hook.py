@@ -24,8 +24,10 @@ class HookError(Exception):
 
 
 class EventHook:
-    def __init__(self, handler, on_fatal, candidate_types, max_errors: int = 5, window_s: float = 10.0):
+    def __init__(self, handler, on_fatal, candidate_types, max_errors: int = 5, window_s: float = 10.0,
+                 on_error=None):
         self._handler = handler
+        self._on_error = on_error
         self._on_fatal = on_fatal
         self._candidates = frozenset(candidate_types)
         self._max_errors = max_errors
@@ -127,6 +129,12 @@ class EventHook:
                 self._record_error(e)
 
     def _record_error(self, err: Exception) -> None:
+        if self._on_error:
+            try:
+                import traceback
+                self._on_error("".join(traceback.format_exception(type(err), err, err.__traceback__)))
+            except Exception:
+                pass
         now = time.monotonic()
         self._errors.append(now)
         while self._errors and now - self._errors[0] > self._window_s:

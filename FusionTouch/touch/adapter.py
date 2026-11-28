@@ -7,14 +7,16 @@ live modifier state, not the event's flags; docs/research/spike-results.md).
 """
 from __future__ import annotations
 
+import dataclasses
+import ctypes
 import os
-import time
 
 from . import objc, synth
 from .config import SETTINGS_PATH, Config, load_config
 from .facts import (EventFacts, MAGNIFY, OTHER, PH_BEGAN, PH_CANCELLED, PH_CHANGED, PH_ENDED,
                     PH_MAY_BEGIN, ROTATE, SCROLL, TRANSLATE, is_touchscreen)
-from .gestures import GestureMachine, PanScroll, PassThrough, ScaledMagnify, ShiftedScroll
+from .gestures import (GestureMachine, PanScroll, PanStream, PassThrough, ScaledMagnify, ShiftedScroll,
+                       ZoomStream)
 
 CANDIDATE_TYPES = {22, 30, 18, 36}
 DESIGN_PRODUCT_TYPE = "DesignProductType"
@@ -80,13 +82,54 @@ def is_over_canvas(nsevent: int, viewport_px: tuple) -> bool:
     hit = objc.send_hit(content, s("hitTest:"), pt)
     if not hit:
         return False
-    size = objc.send_rect(hit, s("bounds")).size
-    scale = objc.send_double(win, s("backingScaleFactor")) or 1.0
+    return _matches_viewport(hit, win, (vw, vh))
+
+
+def _matches_viewport(view: int, win: int, viewport_px: tuple) -> bool:
+    vw, vh = viewport_px
+    size = objc.send_rect(view, objc.sel("bounds")).size
+    scale = objc.send_double(win, objc.sel("backingScaleFactor")) or 1.0
     for k in (scale, 1.0):
         if (abs(size.width * k - vw) <= _CANVAS_TOLERANCE_PX
                 and abs(size.height * k - vh) <= _CANVAS_TOLERANCE_PX):
             return True
     return False
+
+
+_at_index = objc.msg(ctypes.c_void_p, ctypes.c_ulong)
+
+
+def _items(nsarray: int) -> list:
+    n = objc.send_ulong(nsarray, objc.sel("count")) if nsarray else 0
+    return [_at_index(nsarray, objc.sel("objectAtIndex:"), i) for i in range(n)]
+
+
+def app_windows() -> list:
+    nsapp = objc.send_id(objc.cls("NSApplication"), objc.sel("sharedApplication"))
+    return _items(objc.send_id(nsapp, objc.sel("windows"))) if nsapp else []
+
+
+def find_canvas_view(viewport_px: tuple, windows=None):
+    """The deepest view with the 3D viewport's size in a visible window, or None."""
+    vw, vh = viewport_px or (0, 0)
+    if not vw or not vh:
+        return None
+    s = objc.sel
+    for win in app_windows() if windows is None else windows:
+        if not win:
+            continue
+        stack = [objc.send_id(win, s("contentView"))]
+        found = None
+        while stack:
+            view = stack.pop()
+            if not view:
+                continue
+            if _matches_viewport(view, win, (vw, vh)):
+                found = view           # keep descending: the canvas is the deepest match
+            stack.extend(_items(objc.send_id(view, s("subviews"))))
+        if found:
+            return found
+    return None
 
 
 class TouchAdapter:
@@ -97,6 +140,11 @@ class TouchAdapter:
         self._settings_path = settings_path
         self._settings_mtime = None
         self._machine = GestureMachine(cfg)
+        self._pans = PanStream(cfg)   # two-finger pans from the touchscreen pan recognizer
+        self._zooms = ZoomStream(cfg)  # pinch zoom from the touchscreen magnification recognizer
+        self._pan_where = (0.0, 0.0, 0)
+        self._zoom_where = (0.0, 0.0, 0)
+        self.recognizer_active = False   # the recognizer, not translate events, drives pan
         self._enabled = cfg.enabled
         self._design = False
         self._scroll_over = None      # cached over-canvas for the current one-finger gesture
@@ -117,7 +165,8 @@ class TouchAdapter:
         return closing
 
     def reset(self) -> list:
-        out = self._apply(self._machine.reset(), None)
+        out = ((self._apply(self._machine.reset(), None) or []) + self._pan_out(self._pans.reset())
+               + self._zoom_out(self._zooms.reset()))
         self._release_template()
         self._scroll_over = None
         self._two_over = None
@@ -131,6 +180,42 @@ class TouchAdapter:
         self._release_template()
         self._two_over = None
         return out
+
+    # -- pan recognizer -----------------------------------------------------------
+    def on_pan(self, state: int, dx: float, dy: float, x: float, y: float, window_number: int) -> list:
+        """A step from the touchscreen pan recognizer (touch.panrec)."""
+        if not self._enabled or not self._design:
+            return []
+        if state == 1:
+            self._gesture_start()
+            self._pans.set_config(self.cfg)
+        self._pan_where = (x, y, window_number)
+        acts = self._pans.feed(state, dx, dy)
+        if self.cfg.debug_log:
+            self._log_line("RECPAN st=%d d=(%.2f,%.2f) at=(%.0f,%.0f) win=%d -> %s"
+                          % (state, dx, dy, x, y, window_number, acts))
+        return self._pan_out(acts)
+
+    def on_zoom(self, state: int, dmag: float, x: float, y: float, window_number: int) -> list:
+        """A step from the touchscreen magnification recognizer (touch.panrec)."""
+        if not self._enabled or not self._design:
+            return []
+        if state == 1:
+            self._gesture_start()
+            self._zooms.set_config(self.cfg)
+        self._zoom_where = (x, y, window_number)
+        acts = self._zooms.feed(state, dmag)
+        if self.cfg.debug_log:
+            self._log_line("RECZOOM st=%d m=%.4f at=(%.0f,%.0f) -> %s" % (state, dmag, x, y, acts))
+        return self._zoom_out(acts)
+
+    def _zoom_out(self, acts: list) -> list:
+        x, y, number = self._zoom_where
+        return [(synth.magnify_at(x, y, number, a.magnification, cg132_for(a.phase)), False) for a in acts]
+
+    def _pan_out(self, acts: list) -> list:
+        x, y, number = self._pan_where
+        return [(synth.pan_scroll_at(x, y, number, a.dx, a.dy, a.phase), False) for a in acts]
 
     # -- per event --------------------------------------------------------------
     def handle(self, nsevent: int, ev_type: int):
@@ -156,15 +241,21 @@ class TouchAdapter:
         return out
 
     def _handle_two_finger(self, nsevent: int, f: EventFacts):
+        if self.recognizer_active and f.kind == TRANSLATE:
+            f = dataclasses.replace(f, dx=0.0, dy=0.0)   # the pan recognizer handles pan
+        return self._handle_two_finger_facts(nsevent, f)
+
+    def _handle_two_finger_facts(self, nsevent: int, f: EventFacts):
         """Two-finger gestures. The first events of a gesture can carry the pointer's previous
         position, so "over the canvas?" is re-checked on every event until the gesture locks to
         pan or zoom, and the answer at that moment decides the whole gesture."""
         pending = []
         if self._two_over is None or f.timestamp - self._two_last_ts > self.cfg.gesture_timeout_s:
+            # A pause: close the gesture as a timeout (not a reset) so that, if this event
+            # continues it (phase Changed), the open pan/zoom streams resume straight away.
+            closing = self._machine.tick(f.timestamp) + self._machine.reset()
             if self._two_over is True:      # close a stale remapped gesture first
-                pending = self._apply(self._machine.reset(), None) or []
-            else:
-                self._machine.reset()
+                pending = self._apply(closing, None) or []
             self._release_template()
             self._gesture_start()
             self._two_over = "pending"
@@ -250,6 +341,18 @@ class TouchAdapter:
         if self._template:
             objc.send_id(self._template, objc.sel("release"))
             self._template = None
+
+    def log_error(self, msg: str) -> None:
+        """Errors are always written to debug.log, whatever debug_log says (they are rare: the
+        hook turns itself off after a burst)."""
+        self._log_line("ERROR " + msg)
+
+    def _log_line(self, msg: str) -> None:
+        try:
+            with open(DEBUG_LOG_PATH, "a", encoding="utf-8") as fh:
+                fh.write("EXP %s\n" % msg)
+        except OSError:
+            pass
 
     def _debug(self, f: EventFacts, acts: list, out=None, over=None) -> None:
         if not self.cfg.debug_log:

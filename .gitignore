@@ -4,3 +4,4 @@ __pycache__/
 FusionTouch/settings.json
 FusionTouch/debug.log
 spikes/*/spike.log
+.DS_Store

@@ -335,3 +335,14 @@ development.
   logs for real scroll events.
 - Toggle placement and persistence mechanism.
 - Whether the "off" state unhooks or passes through.
+
+## Addendum after acceptance testing (Task 9)
+
+Two-finger pan and pinch cannot be met by rewriting events on macOS 27: a plain two-finger
+drag on the touch screen produces no event at all, and once anything claims two-finger
+touches the system's pinch events stop too (`docs/research/acceptance.md`). The add-in
+therefore attaches its own two-finger `NSPanGestureRecognizer` and a pinch recognizer
+(a subclass of `NSMagnificationGestureRecognizer` that gives up on a one-finger drag) to the
+3D canvas view and converts them into the scroll and magnify events Fusion already handles.
+One-finger orbit (Shift-scroll rewrite) is unchanged. The event-based two-finger path remains
+only as a fallback where the recognizers are unavailable (macOS before 27).

@@ -14,7 +14,8 @@ if _HERE not in sys.path:
     sys.path.insert(0, _HERE)
 
 from touch import objc  # noqa: E402
-from touch.adapter import CANDIDATE_TYPES, TouchAdapter  # noqa: E402
+from touch import panrec  # noqa: E402
+from touch.adapter import CANDIDATE_TYPES, TouchAdapter, find_canvas_view  # noqa: E402
 from touch.config import SETTINGS_PATH, load_config, save_config  # noqa: E402
 from touch.hook import EventHook  # noqa: E402
 
@@ -29,6 +30,8 @@ _ui = None
 _cfg = None
 _adapter = None
 _hook = None
+_panrec = None
+_ticks = 0
 _custom_event = None
 _handlers = []
 _ticker_stop = None
@@ -82,6 +85,23 @@ def _startup_problem():
     return None
 
 
+def _attach_canvas():
+    """Keep the two-finger pan recognizer on the current 3D canvas view."""
+    if _panrec is None:
+        return
+    view = find_canvas_view(_viewport_px())
+    if view:
+        _panrec.attach(view)
+
+
+def _on_pan(*report):
+    _dispatch(_adapter.on_pan(*report))
+
+
+def _on_zoom(*report):
+    _dispatch(_adapter.on_zoom(*report))
+
+
 def _set_checkbox(checked):
     try:
         cmd_def = _ui.commandDefinitions.itemById(CMD_ID)
@@ -93,6 +113,10 @@ def _set_checkbox(checked):
 
 def _on_fatal(message):
     global _fatal_shown
+    try:
+        _adapter.log_error("FATAL " + message)
+    except Exception:
+        pass
     _set_checkbox(False)
     if not _fatal_shown:
         _fatal_shown = True
@@ -117,6 +141,7 @@ class _WorkspaceActivated(adsk.core.WorkspaceEventHandler):
     def notify(self, args):
         try:
             _dispatch(_adapter.set_product(_product_type()))
+            _attach_canvas()
         except Exception:
             pass
 
@@ -125,15 +150,20 @@ class _DocumentActivated(adsk.core.DocumentEventHandler):
     def notify(self, args):
         try:
             _dispatch(_adapter.set_product(_product_type()))
+            _attach_canvas()
         except Exception:
             pass
 
 
 class _Tick(adsk.core.CustomEventHandler):
     def notify(self, args):
+        global _ticks
         try:
             if _adapter and _hook and _hook.installed:
                 _dispatch(_adapter.tick(_uptime()))
+                _ticks += 1
+                if _ticks % 10 == 0:        # about once a second: the canvas view can change
+                    _attach_canvas()
         except Exception:
             pass
 
@@ -154,7 +184,7 @@ def _start_ticker():
 
 
 def run(context):
-    global _app, _ui, _cfg, _adapter, _hook, _custom_event, _fatal_shown
+    global _app, _ui, _cfg, _adapter, _hook, _panrec, _custom_event, _fatal_shown
     try:
         _app = adsk.core.Application.get()
         _ui = _app.userInterface
@@ -169,8 +199,18 @@ def run(context):
         _adapter = TouchAdapter(_cfg, os.getpid(), _viewport_px)
         _adapter.set_product(_product_type())
         _adapter.set_enabled(_cfg.enabled)
-        _hook = EventHook(_adapter.handle, _on_fatal, CANDIDATE_TYPES)
+        _hook = EventHook(_adapter.handle, _on_fatal, CANDIDATE_TYPES, on_error=_adapter.log_error)
         _hook.install()
+
+        if panrec.available():      # macOS 27: two-finger pans only reach gesture recognizers
+            try:
+                _panrec = panrec.TouchRecognizers(_on_pan, _on_zoom)
+                _panrec.install()
+                _adapter.recognizer_active = True
+                _attach_canvas()
+            except Exception:
+                _panrec = None
+                _adapter.log_error("pan recognizer install failed:\n" + traceback.format_exc())
 
         # toolbar checkbox
         cmd_defs = _ui.commandDefinitions
@@ -205,8 +245,10 @@ def run(context):
 
 
 def stop(context):
-    global _hook, _adapter, _custom_event
+    global _hook, _adapter, _panrec, _custom_event
     steps = []
+    if _panrec is not None:
+        steps.append(_panrec.remove)
     if _adapter is not None:
         steps.append(lambda: _dispatch(_adapter.reset()))
     if _hook is not None:
@@ -242,6 +284,7 @@ def stop(context):
         except Exception:
             pass
     _hook = None
+    _panrec = None
     _adapter = None
     _custom_event = None
     # let a re-run pick up edited code

@@ -5,7 +5,7 @@
   "author": "",
   "description": { "": "Touchscreen orbit, pan and zoom for Fusion's 3D view." },
   "version": "0.1.0",
-  "runOnStartup": false,
+  "runOnStartup": true,
   "supportedOS": "mac",
   "editEnabled": true
 }

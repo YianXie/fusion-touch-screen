@@ -1,0 +1,752 @@
+135620.401 magnify ph=1 mom=0 d=(0.00,0.00) mag=-0.0613 over=True -> [] => []
+135620.405 magnify ph=1 mom=0 d=(0.00,0.00) mag=-0.0050 over=True -> [] => []
+135620.405 rotate ph=1 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.405 translate ph=1 mom=0 d=(0.00,0.50) mag=0.0000 over=True -> [] => []
+135620.409 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0039 over=True -> [] => []
+135620.409 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.409 translate ph=4 mom=0 d=(-0.25,0.25) mag=0.0000 over=True -> [] => []
+135620.417 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0052 over=True -> [] => []
+135620.417 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.417 translate ph=4 mom=0 d=(-0.50,0.25) mag=0.0000 over=True -> [] => []
+135620.426 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0063 over=True -> [] => []
+135620.426 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.426 translate ph=4 mom=0 d=(-0.25,0.50) mag=0.0000 over=True -> [] => []
+135620.434 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0038 over=True -> [] => []
+135620.434 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.434 translate ph=4 mom=0 d=(-0.25,0.25) mag=0.0000 over=True -> [] => []
+135620.442 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0063 over=True -> [] => []
+135620.442 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.442 translate ph=4 mom=0 d=(-0.25,0.50) mag=0.0000 over=True -> [] => []
+135620.451 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0038 over=True -> [] => []
+135620.451 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.451 translate ph=4 mom=0 d=(-0.25,0.25) mag=0.0000 over=True -> [] => []
+135620.455 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0038 over=True -> [] => []
+135620.455 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.455 translate ph=4 mom=0 d=(-0.25,0.25) mag=0.0000 over=True -> [] => []
+135620.467 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0025 over=True -> [] => []
+135620.467 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.467 translate ph=4 mom=0 d=(0.00,0.25) mag=0.0000 over=True -> [] => []
+135620.476 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0038 over=True -> [] => []
+135620.476 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.476 translate ph=4 mom=0 d=(-0.25,0.25) mag=0.0000 over=True -> [] => []
+135620.484 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0038 over=True -> [] => []
+135620.484 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.484 translate ph=4 mom=0 d=(-0.25,0.25) mag=0.0000 over=True -> [] => []
+135620.501 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0052 over=True -> [] => []
+135620.501 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.501 translate ph=4 mom=0 d=(0.50,-0.25) mag=0.0000 over=True -> [] => []
+135620.522 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135620.522 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.522 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135620.538 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135620.538 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.538 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135620.572 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135620.572 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.572 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135620.597 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135620.597 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.597 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135620.626 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0025 over=True -> [] => []
+135620.626 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.626 translate ph=4 mom=0 d=(0.00,-0.25) mag=0.0000 over=True -> [] => []
+135620.663 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135620.663 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.663 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135620.688 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135620.688 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.688 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135620.705 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135620.705 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.705 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135620.722 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135620.722 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.722 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135620.734 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0025 over=True -> [] => []
+135620.734 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.734 translate ph=4 mom=0 d=(0.00,-0.25) mag=0.0000 over=True -> [] => []
+135620.747 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135620.747 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.747 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135620.755 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0025 over=True -> [] => []
+135620.755 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.755 translate ph=4 mom=0 d=(0.00,-0.25) mag=0.0000 over=True -> [] => []
+135620.759 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135620.759 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135620.759 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135620.767 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135620.772 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0063 over=True -> [ScaledMagnify(magnification=-0.009510088479146361, phase=1)] => ['t=30 win=y ts=135620.772']
+135620.772 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.776 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=None -> [ScaledMagnify(magnification=-0.0019230706966482103, phase=4)] => ['t=30 win=y ts=135620.776']
+135620.776 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.776 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [] => []
+135620.797 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0063 over=None -> [ScaledMagnify(magnification=-0.009510348318144679, phase=4)] => ['t=30 win=y ts=135620.797']
+135620.797 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.797 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [] => []
+135620.826 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0379 over=None -> [ScaledMagnify(magnification=-0.056875571608543396, phase=4)] => ['t=30 win=y ts=135620.826']
+135620.826 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.826 translate ph=4 mom=0 d=(3.00,-1.75) mag=0.0000 over=None -> [] => []
+135620.847 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0076 over=None -> [ScaledMagnify(magnification=-0.011338407872244716, phase=4)] => ['t=30 win=y ts=135620.847']
+135620.847 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.847 translate ph=4 mom=0 d=(0.50,0.00) mag=0.0000 over=None -> [] => []
+135620.855 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0038 over=None -> [ScaledMagnify(magnification=-0.005664466065354645, phase=4)] => ['t=30 win=y ts=135620.855']
+135620.855 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.855 translate ph=4 mom=0 d=(0.25,-0.25) mag=0.0000 over=None -> [] => []
+135620.863 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [ScaledMagnify(magnification=-0.003843934857286513, phase=4)] => ['t=30 win=y ts=135620.863']
+135620.863 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.863 translate ph=4 mom=0 d=(0.00,-0.25) mag=0.0000 over=None -> [] => []
+135620.867 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0012 over=None -> [ScaledMagnify(magnification=-0.0018174161086790264, phase=4)] => ['t=30 win=y ts=135620.867']
+135620.867 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.867 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [] => []
+135620.880 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0038 over=None -> [ScaledMagnify(magnification=-0.00565810629632324, phase=4)] => ['t=30 win=y ts=135620.880']
+135620.880 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.880 translate ph=4 mom=0 d=(0.25,-0.25) mag=0.0000 over=None -> [] => []
+135620.888 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0038 over=None -> [ScaledMagnify(magnification=-0.005654861102811992, phase=4)] => ['t=30 win=y ts=135620.888']
+135620.888 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.888 translate ph=4 mom=0 d=(0.25,0.25) mag=0.0000 over=None -> [] => []
+135620.892 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0012 over=None -> [ScaledMagnify(magnification=-0.0017935334471985698, phase=4)] => ['t=30 win=y ts=135620.892']
+135620.892 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.892 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=-9.0, dy=-0.375, phase=1)] => ['t=22 win=y ts=135620.892 ph=1 d=(-9.0,-1.0) cg99=1']
+135620.905 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [ScaledMagnify(magnification=-0.0038579528918489814, phase=4)] => ['t=30 win=y ts=135620.905']
+135620.905 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.905 translate ph=4 mom=0 d=(0.00,0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.0, dy=-0.375, phase=4)] => ['t=22 win=y ts=135620.905 ph=4 d=(0.0,-1.0) cg99=2']
+135620.922 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0038 over=None -> [ScaledMagnify(magnification=-0.005648111924529076, phase=4)] => ['t=30 win=y ts=135620.922']
+135620.922 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.922 translate ph=4 mom=0 d=(0.25,-0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=0.375, phase=4)] => ['t=22 win=y ts=135620.922 ph=4 d=(-1.0,1.0) cg99=2']
+135620.930 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [ScaledMagnify(magnification=-0.0038584722205996513, phase=4)] => ['t=30 win=y ts=135620.930']
+135620.930 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.930 translate ph=4 mom=0 d=(0.00,0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.0, dy=-0.375, phase=4)] => ['t=22 win=y ts=135620.930 ph=4 d=(0.0,-1.0) cg99=2']
+135620.938 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0012 over=None -> [ScaledMagnify(magnification=-0.0017863946850411594, phase=4)] => ['t=30 win=y ts=135620.938']
+135620.938 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.938 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135620.938 ph=4 d=(-1.0,0.0) cg99=2']
+135620.947 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0038 over=None -> [ScaledMagnify(magnification=-0.005641362397000194, phase=4)] => ['t=30 win=y ts=135620.947']
+135620.947 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.947 translate ph=4 mom=0 d=(0.25,-0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=0.375, phase=4)] => ['t=22 win=y ts=135620.947 ph=4 d=(-1.0,1.0) cg99=2']
+135620.955 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [ScaledMagnify(magnification=-0.003864183439873159, phase=4)] => ['t=30 win=y ts=135620.955']
+135620.955 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.955 translate ph=4 mom=0 d=(0.00,0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.0, dy=-0.375, phase=4)] => ['t=22 win=y ts=135620.955 ph=4 d=(0.0,-1.0) cg99=2']
+135620.963 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0012 over=None -> [ScaledMagnify(magnification=-0.0017736746231094003, phase=4)] => ['t=30 win=y ts=135620.963']
+135620.963 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.963 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135620.963 ph=4 d=(-1.0,0.0) cg99=2']
+135620.972 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [ScaledMagnify(magnification=-0.003867168794386089, phase=4)] => ['t=30 win=y ts=135620.972']
+135620.972 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.972 translate ph=4 mom=0 d=(0.00,-0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.0, dy=0.375, phase=4)] => ['t=22 win=y ts=135620.972 ph=4 d=(0.0,1.0) cg99=2']
+135620.980 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0012 over=None -> [ScaledMagnify(magnification=-0.0017670548404566944, phase=4)] => ['t=30 win=y ts=135620.980']
+135620.980 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.980 translate ph=4 mom=0 d=(-0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135620.980 ph=4 d=(1.0,0.0) cg99=2']
+135620.988 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0012 over=None -> [ScaledMagnify(magnification=-0.0017551135970279574, phase=4)] => ['t=30 win=y ts=135620.988']
+135620.988 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135620.988 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135620.988 ph=4 d=(-1.0,0.0) cg99=2']
+135620.992 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135620.992 ph=4 d=(-1.0,0.0) cg99=2']
+135620.997 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0063 over=None -> [ScaledMagnify(magnification=-0.009502819972112775, phase=4)] => ['t=30 win=y ts=135620.997']
+135620.997 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135621.005 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0012 over=None -> [ScaledMagnify(magnification=-0.0017416147165931761, phase=4)] => ['t=30 win=y ts=135621.005']
+135621.005 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135621.005 translate ph=4 mom=0 d=(-0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135621.005 ph=4 d=(1.0,0.0) cg99=2']
+135621.013 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0037 over=None -> [ScaledMagnify(magnification=-0.0056167010916396976, phase=4)] => ['t=30 win=y ts=135621.013']
+135621.013 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135621.013 translate ph=4 mom=0 d=(0.25,0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.375, phase=4)] => ['t=22 win=y ts=135621.013 ph=4 d=(-1.0,-1.0) cg99=2']
+135621.030 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [ScaledMagnify(magnification=-0.0038846911629661918, phase=4)] => ['t=30 win=y ts=135621.030']
+135621.030 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135621.030 translate ph=4 mom=0 d=(0.00,0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.0, dy=-0.375, phase=4)] => ['t=22 win=y ts=135621.030 ph=4 d=(0.0,-1.0) cg99=2']
+135621.047 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0037 over=None -> [ScaledMagnify(magnification=-0.005615922273136675, phase=4)] => ['t=30 win=y ts=135621.047']
+135621.047 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135621.047 translate ph=4 mom=0 d=(-0.25,0.25) mag=0.0000 over=None -> [PanScroll(dx=0.375, dy=-0.375, phase=4)] => ['t=22 win=y ts=135621.047 ph=4 d=(1.0,-1.0) cg99=2']
+135621.072 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0011 over=None -> [ScaledMagnify(magnification=-0.0017212365637533367, phase=4)] => ['t=30 win=y ts=135621.072']
+135621.072 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135621.072 translate ph=4 mom=0 d=(-0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135621.072 ph=4 d=(1.0,0.0) cg99=2']
+135621.097 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [ScaledMagnify(magnification=-0.0038907917914912105, phase=4)] => ['t=30 win=y ts=135621.097']
+135621.097 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135621.097 translate ph=4 mom=0 d=(0.00,0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.0, dy=-0.375, phase=4)] => ['t=22 win=y ts=135621.097 ph=4 d=(0.0,-1.0) cg99=2']
+135621.105 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0011 over=None -> [ScaledMagnify(magnification=-0.0017142275464721024, phase=4)] => ['t=30 win=y ts=135621.105']
+135621.105 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135621.105 translate ph=4 mom=0 d=(-0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135621.105 ph=4 d=(1.0,0.0) cg99=2']
+135621.122 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [ScaledMagnify(magnification=-0.0038940366357564926, phase=4)] => ['t=30 win=y ts=135621.122']
+135621.122 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135621.122 translate ph=4 mom=0 d=(0.00,0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.0, dy=-0.375, phase=4)] => ['t=22 win=y ts=135621.122 ph=4 d=(0.0,-1.0) cg99=2']
+135621.138 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0011 over=None -> [ScaledMagnify(magnification=-0.001707088784314692, phase=4)] => ['t=30 win=y ts=135621.138']
+135621.138 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135621.138 translate ph=4 mom=0 d=(-0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135621.138 ph=4 d=(1.0,0.0) cg99=2']
+135621.147 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [ScaledMagnify(magnification=-0.003897151560522616, phase=4)] => ['t=30 win=y ts=135621.147']
+135621.147 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135621.147 translate ph=4 mom=0 d=(0.00,0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.0, dy=-0.375, phase=4)] => ['t=22 win=y ts=135621.147 ph=4 d=(0.0,-1.0) cg99=2']
+135621.172 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [ScaledMagnify(magnification=-0.003894685534760356, phase=4)] => ['t=30 win=y ts=135621.172']
+135621.172 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135621.172 translate ph=4 mom=0 d=(0.00,0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.0, dy=-0.375, phase=4)] => ['t=22 win=y ts=135621.172 ph=4 d=(0.0,-1.0) cg99=2']
+135621.209 magnify ph=8 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [PanScroll(dx=0.0, dy=0.0, phase=8), ScaledMagnify(magnification=0.0, phase=8)] => ['t=22 win=y ts=135621.209 ph=8 d=(0.0,0.0) cg99=4', 't=30 win=y ts=135621.209']
+135621.209 rotate ph=8 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135621.209 translate ph=8 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135622.492 magnify ph=1 mom=0 d=(0.00,0.00) mag=-0.0018 over=True -> [] => []
+135622.497 magnify ph=1 mom=0 d=(0.00,0.00) mag=-0.0026 over=True -> [] => []
+135622.497 rotate ph=1 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135622.497 translate ph=1 mom=0 d=(2.50,0.25) mag=0.0000 over=True -> [] => []
+135622.501 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=True -> [] => []
+135622.501 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135622.501 translate ph=4 mom=0 d=(2.00,0.75) mag=0.0000 over=True -> [] => []
+135622.509 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0039 over=True -> [] => []
+135622.509 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135622.509 translate ph=4 mom=0 d=(3.75,0.75) mag=0.0000 over=True -> [PanScroll(dx=-12.375, dy=-2.625, phase=1)] => ['t=22 win=y ts=135622.509 ph=1 d=(-12.0,-3.0) cg99=1']
+135622.517 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0038 over=None -> [] => []
+135622.517 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.517 translate ph=4 mom=0 d=(3.75,1.25) mag=0.0000 over=None -> [PanScroll(dx=-5.625, dy=-1.875, phase=4)] => ['t=22 win=y ts=135622.517 ph=4 d=(-6.0,-2.0) cg99=2']
+135622.534 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0103 over=None -> [] => []
+135622.534 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.534 translate ph=4 mom=0 d=(7.50,1.25) mag=0.0000 over=None -> [PanScroll(dx=-11.25, dy=-1.875, phase=4)] => ['t=22 win=y ts=135622.534 ph=4 d=(-11.0,-2.0) cg99=2']
+135622.551 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0077 over=None -> [] => []
+135622.551 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.551 translate ph=4 mom=0 d=(7.50,1.75) mag=0.0000 over=None -> [PanScroll(dx=-11.25, dy=-2.625, phase=4)] => ['t=22 win=y ts=135622.551 ph=4 d=(-11.0,-3.0) cg99=2']
+135622.567 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0064 over=None -> [] => []
+135622.567 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.567 translate ph=4 mom=0 d=(7.25,2.00) mag=0.0000 over=None -> [PanScroll(dx=-10.875, dy=-3.0, phase=4)] => ['t=22 win=y ts=135622.567 ph=4 d=(-11.0,-3.0) cg99=2']
+135622.576 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0039 over=None -> [] => []
+135622.576 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.576 translate ph=4 mom=0 d=(3.75,0.75) mag=0.0000 over=None -> [PanScroll(dx=-5.625, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.576 ph=4 d=(-6.0,-1.0) cg99=2']
+135622.584 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0051 over=None -> [] => []
+135622.584 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.584 translate ph=4 mom=0 d=(3.50,0.50) mag=0.0000 over=None -> [PanScroll(dx=-5.25, dy=-0.75, phase=4)] => ['t=22 win=y ts=135622.584 ph=4 d=(-5.0,-1.0) cg99=2']
+135622.592 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [] => []
+135622.592 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.592 translate ph=4 mom=0 d=(3.50,0.75) mag=0.0000 over=None -> [PanScroll(dx=-5.25, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.592 ph=4 d=(-5.0,-1.0) cg99=2']
+135622.597 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135622.597 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.601 translate ph=4 mom=0 d=(3.75,1.00) mag=0.0000 over=None -> [PanScroll(dx=-5.625, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.601 ph=4 d=(-6.0,-2.0) cg99=2']
+135622.609 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=None -> [] => []
+135622.609 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.609 translate ph=4 mom=0 d=(3.25,0.50) mag=0.0000 over=None -> [PanScroll(dx=-4.875, dy=-0.75, phase=4)] => ['t=22 win=y ts=135622.609 ph=4 d=(-5.0,-1.0) cg99=2']
+135622.617 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0051 over=None -> [] => []
+135622.617 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.617 translate ph=4 mom=0 d=(3.50,0.50) mag=0.0000 over=None -> [PanScroll(dx=-5.25, dy=-0.75, phase=4)] => ['t=22 win=y ts=135622.617 ph=4 d=(-5.0,-1.0) cg99=2']
+135622.626 translate ph=4 mom=0 d=(3.50,1.00) mag=0.0000 over=None -> [PanScroll(dx=-5.25, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.626 ph=4 d=(-5.0,-2.0) cg99=2']
+135622.634 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0051 over=None -> [] => []
+135622.634 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.634 translate ph=4 mom=0 d=(3.00,0.50) mag=0.0000 over=None -> [PanScroll(dx=-4.5, dy=-0.75, phase=4)] => ['t=22 win=y ts=135622.634 ph=4 d=(-5.0,-1.0) cg99=2']
+135622.642 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0039 over=None -> [] => []
+135622.642 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.642 translate ph=4 mom=0 d=(3.25,0.75) mag=0.0000 over=None -> [PanScroll(dx=-4.875, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.642 ph=4 d=(-5.0,-1.0) cg99=2']
+135622.651 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135622.651 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.651 translate ph=4 mom=0 d=(3.75,1.00) mag=0.0000 over=None -> [PanScroll(dx=-5.625, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.651 ph=4 d=(-6.0,-2.0) cg99=2']
+135622.659 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.659 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.659 translate ph=4 mom=0 d=(3.00,0.50) mag=0.0000 over=None -> [PanScroll(dx=-4.5, dy=-0.75, phase=4)] => ['t=22 win=y ts=135622.659 ph=4 d=(-5.0,-1.0) cg99=2']
+135622.667 translate ph=4 mom=0 d=(3.50,1.00) mag=0.0000 over=None -> [PanScroll(dx=-5.25, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.667 ph=4 d=(-5.0,-2.0) cg99=2']
+135622.676 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0026 over=None -> [] => []
+135622.676 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.676 translate ph=4 mom=0 d=(3.50,0.75) mag=0.0000 over=None -> [PanScroll(dx=-5.25, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.676 ph=4 d=(-5.0,-1.0) cg99=2']
+135622.684 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0052 over=None -> [] => []
+135622.684 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.684 translate ph=4 mom=0 d=(3.00,0.75) mag=0.0000 over=None -> [PanScroll(dx=-4.5, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.684 ph=4 d=(-5.0,-1.0) cg99=2']
+135622.692 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=None -> [] => []
+135622.692 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.692 translate ph=4 mom=0 d=(3.25,1.00) mag=0.0000 over=None -> [PanScroll(dx=-4.875, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.692 ph=4 d=(-5.0,-2.0) cg99=2']
+135622.701 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135622.701 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.701 translate ph=4 mom=0 d=(3.25,0.50) mag=0.0000 over=None -> [PanScroll(dx=-4.875, dy=-0.75, phase=4)] => ['t=22 win=y ts=135622.701 ph=4 d=(-5.0,-1.0) cg99=2']
+135622.709 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0039 over=None -> [] => []
+135622.709 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.709 translate ph=4 mom=0 d=(3.25,1.25) mag=0.0000 over=None -> [PanScroll(dx=-4.875, dy=-1.875, phase=4)] => ['t=22 win=y ts=135622.709 ph=4 d=(-5.0,-2.0) cg99=2']
+135622.717 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0039 over=None -> [] => []
+135622.717 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.717 translate ph=4 mom=0 d=(2.75,0.75) mag=0.0000 over=None -> [PanScroll(dx=-4.125, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.717 ph=4 d=(-4.0,-1.0) cg99=2']
+135622.722 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0039 over=None -> [] => []
+135622.722 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.726 translate ph=4 mom=0 d=(3.25,0.75) mag=0.0000 over=None -> [PanScroll(dx=-4.875, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.726 ph=4 d=(-5.0,-1.0) cg99=2']
+135622.734 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135622.734 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.734 translate ph=4 mom=0 d=(3.25,1.00) mag=0.0000 over=None -> [PanScroll(dx=-4.875, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.734 ph=4 d=(-5.0,-2.0) cg99=2']
+135622.742 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.742 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.742 translate ph=4 mom=0 d=(2.50,1.00) mag=0.0000 over=None -> [PanScroll(dx=-3.75, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.742 ph=4 d=(-4.0,-2.0) cg99=2']
+135622.751 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [] => []
+135622.751 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.751 translate ph=4 mom=0 d=(3.50,0.75) mag=0.0000 over=None -> [PanScroll(dx=-5.25, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.751 ph=4 d=(-5.0,-1.0) cg99=2']
+135622.755 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0064 over=None -> [] => []
+135622.755 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.759 translate ph=4 mom=0 d=(2.75,1.00) mag=0.0000 over=None -> [PanScroll(dx=-4.125, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.759 ph=4 d=(-4.0,-2.0) cg99=2']
+135622.763 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0039 over=None -> [] => []
+135622.763 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.767 translate ph=4 mom=0 d=(3.25,0.75) mag=0.0000 over=None -> [PanScroll(dx=-4.875, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.767 ph=4 d=(-5.0,-1.0) cg99=2']
+135622.772 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135622.772 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.776 translate ph=4 mom=0 d=(3.25,1.00) mag=0.0000 over=None -> [PanScroll(dx=-4.875, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.776 ph=4 d=(-5.0,-2.0) cg99=2']
+135622.784 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.784 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.784 translate ph=4 mom=0 d=(3.00,1.00) mag=0.0000 over=None -> [PanScroll(dx=-4.5, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.784 ph=4 d=(-5.0,-2.0) cg99=2']
+135622.792 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0039 over=None -> [] => []
+135622.792 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.792 translate ph=4 mom=0 d=(2.75,0.75) mag=0.0000 over=None -> [PanScroll(dx=-4.125, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.792 ph=4 d=(-4.0,-1.0) cg99=2']
+135622.801 translate ph=4 mom=0 d=(3.00,1.00) mag=0.0000 over=None -> [PanScroll(dx=-4.5, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.801 ph=4 d=(-5.0,-2.0) cg99=2']
+135622.805 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135622.805 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.809 translate ph=4 mom=0 d=(2.75,1.00) mag=0.0000 over=None -> [PanScroll(dx=-4.125, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.809 ph=4 d=(-4.0,-2.0) cg99=2']
+135622.813 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0025 over=None -> [] => []
+135622.813 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.817 translate ph=4 mom=0 d=(2.50,0.75) mag=0.0000 over=None -> [PanScroll(dx=-3.75, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.817 ph=4 d=(-4.0,-1.0) cg99=2']
+135622.826 translate ph=4 mom=0 d=(3.00,1.00) mag=0.0000 over=None -> [PanScroll(dx=-4.5, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.826 ph=4 d=(-5.0,-2.0) cg99=2']
+135622.834 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0039 over=None -> [] => []
+135622.834 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.834 translate ph=4 mom=0 d=(2.75,0.75) mag=0.0000 over=None -> [PanScroll(dx=-4.125, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.834 ph=4 d=(-4.0,-1.0) cg99=2']
+135622.842 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.842 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.842 translate ph=4 mom=0 d=(2.50,1.00) mag=0.0000 over=None -> [PanScroll(dx=-3.75, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.842 ph=4 d=(-4.0,-2.0) cg99=2']
+135622.851 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0039 over=None -> [] => []
+135622.851 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.851 translate ph=4 mom=0 d=(2.75,0.75) mag=0.0000 over=None -> [PanScroll(dx=-4.125, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.851 ph=4 d=(-4.0,-1.0) cg99=2']
+135622.859 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0064 over=None -> [] => []
+135622.859 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.859 translate ph=4 mom=0 d=(2.25,0.50) mag=0.0000 over=None -> [PanScroll(dx=-3.375, dy=-0.75, phase=4)] => ['t=22 win=y ts=135622.859 ph=4 d=(-3.0,-1.0) cg99=2']
+135622.863 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135622.863 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.867 translate ph=4 mom=0 d=(2.25,1.00) mag=0.0000 over=None -> [PanScroll(dx=-3.375, dy=-1.5, phase=4)] => ['t=22 win=y ts=135622.867 ph=4 d=(-3.0,-2.0) cg99=2']
+135622.876 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0012 over=None -> [] => []
+135622.876 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.876 translate ph=4 mom=0 d=(2.25,0.75) mag=0.0000 over=None -> [PanScroll(dx=-3.375, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.876 ph=4 d=(-3.0,-1.0) cg99=2']
+135622.884 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0051 over=None -> [] => []
+135622.884 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.884 translate ph=4 mom=0 d=(2.00,0.50) mag=0.0000 over=None -> [PanScroll(dx=-3.0, dy=-0.75, phase=4)] => ['t=22 win=y ts=135622.884 ph=4 d=(-3.0,-1.0) cg99=2']
+135622.892 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0039 over=None -> [] => []
+135622.892 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.892 translate ph=4 mom=0 d=(1.75,0.75) mag=0.0000 over=None -> [PanScroll(dx=-2.625, dy=-1.125, phase=4)] => ['t=22 win=y ts=135622.892 ph=4 d=(-3.0,-1.0) cg99=2']
+135622.901 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135622.901 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.901 translate ph=4 mom=0 d=(1.75,0.50) mag=0.0000 over=None -> [PanScroll(dx=-2.625, dy=-0.75, phase=4)] => ['t=22 win=y ts=135622.901 ph=4 d=(-3.0,-1.0) cg99=2']
+135622.909 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.909 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.909 translate ph=4 mom=0 d=(1.50,0.50) mag=0.0000 over=None -> [PanScroll(dx=-2.25, dy=-0.75, phase=4)] => ['t=22 win=y ts=135622.909 ph=4 d=(-2.0,-1.0) cg99=2']
+135622.917 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0012 over=None -> [] => []
+135622.917 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.917 translate ph=4 mom=0 d=(1.25,0.25) mag=0.0000 over=None -> [PanScroll(dx=-1.875, dy=-0.375, phase=4)] => ['t=22 win=y ts=135622.917 ph=4 d=(-2.0,-1.0) cg99=2']
+135622.926 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0027 over=None -> [] => []
+135622.926 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.926 translate ph=4 mom=0 d=(1.50,0.50) mag=0.0000 over=None -> [PanScroll(dx=-2.25, dy=-0.75, phase=4)] => ['t=22 win=y ts=135622.926 ph=4 d=(-2.0,-1.0) cg99=2']
+135622.934 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0079 over=None -> [] => []
+135622.934 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.934 translate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.0, dy=-0.0, phase=4)] => ['t=22 win=y ts=135622.934 ph=4 d=(0.0,0.0) cg99=2']
+135622.938 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=None -> [] => []
+135622.938 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.938 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135622.938 ph=4 d=(-1.0,0.0) cg99=2']
+135622.951 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=None -> [] => []
+135622.951 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.951 translate ph=4 mom=0 d=(0.75,0.25) mag=0.0000 over=None -> [PanScroll(dx=-1.125, dy=-0.375, phase=4)] => ['t=22 win=y ts=135622.951 ph=4 d=(-1.0,-1.0) cg99=2']
+135622.955 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0038 over=None -> [] => []
+135622.955 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.955 translate ph=4 mom=0 d=(0.25,0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.375, phase=4)] => ['t=22 win=y ts=135622.955 ph=4 d=(-1.0,-1.0) cg99=2']
+135622.963 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [] => []
+135622.963 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.963 translate ph=4 mom=0 d=(0.50,0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.75, dy=-0.375, phase=4)] => ['t=22 win=y ts=135622.963 ph=4 d=(-1.0,-1.0) cg99=2']
+135622.976 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.976 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.976 translate ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [PanScroll(dx=-1.5, dy=-0.0, phase=4)] => ['t=22 win=y ts=135622.976 ph=4 d=(-2.0,0.0) cg99=2']
+135622.984 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [] => []
+135622.984 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.984 translate ph=4 mom=0 d=(0.50,0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.75, dy=-0.375, phase=4)] => ['t=22 win=y ts=135622.984 ph=4 d=(-1.0,-1.0) cg99=2']
+135622.988 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135622.988 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135622.992 translate ph=4 mom=0 d=(0.75,0.00) mag=0.0000 over=None -> [PanScroll(dx=-1.125, dy=-0.0, phase=4)] => ['t=22 win=y ts=135622.992 ph=4 d=(-1.0,0.0) cg99=2']
+135623.001 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.001 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.001 translate ph=4 mom=0 d=(0.50,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.75, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.001 ph=4 d=(-1.0,0.0) cg99=2']
+135623.009 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.009 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.009 translate ph=4 mom=0 d=(0.50,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.75, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.009 ph=4 d=(-1.0,0.0) cg99=2']
+135623.017 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135623.017 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.017 translate ph=4 mom=0 d=(0.75,0.00) mag=0.0000 over=None -> [PanScroll(dx=-1.125, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.017 ph=4 d=(-1.0,0.0) cg99=2']
+135623.022 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135623.022 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.022 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.022 ph=4 d=(-1.0,0.0) cg99=2']
+135623.034 translate ph=4 mom=0 d=(0.50,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.75, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.034 ph=4 d=(-1.0,0.0) cg99=2']
+135623.042 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0026 over=None -> [] => []
+135623.042 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.042 translate ph=4 mom=0 d=(0.50,0.25) mag=0.0000 over=None -> [PanScroll(dx=-0.75, dy=-0.375, phase=4)] => ['t=22 win=y ts=135623.042 ph=4 d=(-1.0,-1.0) cg99=2']
+135623.051 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135623.051 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.051 translate ph=4 mom=0 d=(0.75,0.00) mag=0.0000 over=None -> [PanScroll(dx=-1.125, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.051 ph=4 d=(-1.0,0.0) cg99=2']
+135623.059 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=None -> [] => []
+135623.059 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.059 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.059 ph=4 d=(-1.0,0.0) cg99=2']
+135623.067 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135623.067 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.067 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.067 ph=4 d=(-1.0,0.0) cg99=2']
+135623.072 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135623.072 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.072 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.072 ph=4 d=(-1.0,0.0) cg99=2']
+135623.084 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.084 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.084 translate ph=4 mom=0 d=(0.50,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.75, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.084 ph=4 d=(-1.0,0.0) cg99=2']
+135623.092 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.092 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.092 translate ph=4 mom=0 d=(0.50,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.75, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.092 ph=4 d=(-1.0,0.0) cg99=2']
+135623.109 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=None -> [] => []
+135623.109 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.109 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.109 ph=4 d=(-1.0,0.0) cg99=2']
+135623.113 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=None -> [] => []
+135623.113 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.113 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.113 ph=4 d=(-1.0,0.0) cg99=2']
+135623.126 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=None -> [] => []
+135623.126 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [] => []
+135623.126 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=None -> [PanScroll(dx=-0.375, dy=-0.0, phase=4)] => ['t=22 win=y ts=135623.126 ph=4 d=(-1.0,0.0) cg99=2']
+135623.442 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => ['t=22 win=y ts=135623.126 ph=8 d=(0.0,0.0) cg99=4']
+135623.442 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135623.442 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135623.455 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=True -> [] => []
+135623.455 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135623.455 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135623.476 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135623.476 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135623.476 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135623.488 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=True -> [] => []
+135623.488 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135623.488 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135623.501 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135623.501 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135623.501 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135623.526 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135623.526 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135623.526 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135623.580 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=True -> [] => []
+135623.580 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135623.580 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135623.592 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135623.592 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135623.592 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135623.626 magnify ph=4 mom=0 d=(0.00,0.00) mag=-0.0013 over=True -> [] => []
+135623.626 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135623.626 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135623.638 magnify ph=4 mom=0 d=(0.00,0.00) mag=0.0013 over=True -> [] => []
+135623.638 rotate ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135623.638 translate ph=4 mom=0 d=(0.25,0.00) mag=0.0000 over=True -> [] => []
+135623.663 magnify ph=8 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135623.663 rotate ph=8 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135623.663 translate ph=8 mom=0 d=(0.00,0.00) mag=0.0000 over=True -> [] => []
+135629.192 scroll ph=1 mom=0 d=(-1.00,-3.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.192 ph=1 d=(-2.0,-5.0) cg99=1 SHIFT']
+135629.209 scroll ph=4 mom=0 d=(-2.00,-10.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.209 ph=4 d=(-3.0,-15.0) cg99=2 SHIFT']
+135629.226 scroll ph=4 mom=0 d=(0.00,-8.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.226 ph=4 d=(0.0,-12.0) cg99=2 SHIFT']
+135629.234 scroll ph=4 mom=0 d=(0.00,-3.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.234 ph=4 d=(0.0,-5.0) cg99=2 SHIFT']
+135629.251 scroll ph=4 mom=0 d=(0.00,-6.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.251 ph=4 d=(0.0,-9.0) cg99=2 SHIFT']
+135629.255 scroll ph=4 mom=0 d=(0.00,-2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.255 ph=4 d=(0.0,-3.0) cg99=2 SHIFT']
+135629.263 scroll ph=4 mom=0 d=(0.00,-3.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.263 ph=4 d=(0.0,-5.0) cg99=2 SHIFT']
+135629.272 scroll ph=4 mom=0 d=(0.00,-3.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.272 ph=4 d=(0.0,-5.0) cg99=2 SHIFT']
+135629.280 scroll ph=4 mom=0 d=(0.00,-3.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.280 ph=4 d=(0.0,-5.0) cg99=2 SHIFT']
+135629.288 scroll ph=4 mom=0 d=(0.00,-2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.288 ph=4 d=(0.0,-3.0) cg99=2 SHIFT']
+135629.297 scroll ph=4 mom=0 d=(0.00,-2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.297 ph=4 d=(0.0,-3.0) cg99=2 SHIFT']
+135629.305 scroll ph=4 mom=0 d=(0.00,-3.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.305 ph=4 d=(0.0,-5.0) cg99=2 SHIFT']
+135629.313 scroll ph=4 mom=0 d=(0.00,-3.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.313 ph=4 d=(0.0,-5.0) cg99=2 SHIFT']
+135629.322 scroll ph=4 mom=0 d=(0.00,-2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.322 ph=4 d=(0.0,-3.0) cg99=2 SHIFT']
+135629.330 scroll ph=4 mom=0 d=(0.00,-3.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.330 ph=4 d=(0.0,-5.0) cg99=2 SHIFT']
+135629.338 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.338 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.347 scroll ph=4 mom=0 d=(-1.00,-1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.347 ph=4 d=(-2.0,-2.0) cg99=2 SHIFT']
+135629.355 scroll ph=4 mom=0 d=(-1.00,-1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.355 ph=4 d=(-2.0,-2.0) cg99=2 SHIFT']
+135629.363 scroll ph=4 mom=0 d=(-1.00,-1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.363 ph=4 d=(-2.0,-2.0) cg99=2 SHIFT']
+135629.372 scroll ph=4 mom=0 d=(-1.00,-2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.372 ph=4 d=(-2.0,-3.0) cg99=2 SHIFT']
+135629.380 scroll ph=4 mom=0 d=(-1.00,-2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.380 ph=4 d=(-2.0,-3.0) cg99=2 SHIFT']
+135629.388 scroll ph=4 mom=0 d=(-1.00,-2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.388 ph=4 d=(-2.0,-3.0) cg99=2 SHIFT']
+135629.397 scroll ph=4 mom=0 d=(-1.00,-2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.397 ph=4 d=(-2.0,-3.0) cg99=2 SHIFT']
+135629.405 scroll ph=4 mom=0 d=(-1.00,-2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.405 ph=4 d=(-2.0,-3.0) cg99=2 SHIFT']
+135629.413 scroll ph=4 mom=0 d=(0.00,-2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.413 ph=4 d=(0.0,-3.0) cg99=2 SHIFT']
+135629.422 scroll ph=4 mom=0 d=(-1.00,-1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.422 ph=4 d=(-2.0,-2.0) cg99=2 SHIFT']
+135629.430 scroll ph=4 mom=0 d=(-1.00,-1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.430 ph=4 d=(-2.0,-2.0) cg99=2 SHIFT']
+135629.438 scroll ph=4 mom=0 d=(-1.00,-1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.438 ph=4 d=(-2.0,-2.0) cg99=2 SHIFT']
+135629.447 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.447 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.455 scroll ph=4 mom=0 d=(-1.00,-1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.455 ph=4 d=(-2.0,-2.0) cg99=2 SHIFT']
+135629.463 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.463 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.472 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.472 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.480 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.480 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.488 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.488 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.497 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.497 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.505 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.505 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.513 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.513 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135629.522 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.522 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.530 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.530 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135629.538 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.538 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.547 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.547 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135629.555 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.555 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.563 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.563 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135629.572 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.572 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.580 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.580 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.588 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.588 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.597 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.597 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135629.605 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.605 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.613 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.613 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.622 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.622 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.630 scroll ph=4 mom=0 d=(-2.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.630 ph=4 d=(-3.0,0.0) cg99=2 SHIFT']
+135629.638 scroll ph=4 mom=0 d=(-1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.638 ph=4 d=(-2.0,0.0) cg99=2 SHIFT']
+135629.647 scroll ph=4 mom=0 d=(-2.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.647 ph=4 d=(-3.0,0.0) cg99=2 SHIFT']
+135629.655 scroll ph=4 mom=0 d=(-1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.655 ph=4 d=(-2.0,2.0) cg99=2 SHIFT']
+135629.663 scroll ph=4 mom=0 d=(-2.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.663 ph=4 d=(-3.0,2.0) cg99=2 SHIFT']
+135629.672 scroll ph=4 mom=0 d=(-1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.672 ph=4 d=(-2.0,2.0) cg99=2 SHIFT']
+135629.680 scroll ph=4 mom=0 d=(-1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.680 ph=4 d=(-2.0,2.0) cg99=2 SHIFT']
+135629.688 scroll ph=4 mom=0 d=(-2.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.688 ph=4 d=(-3.0,0.0) cg99=2 SHIFT']
+135629.697 scroll ph=4 mom=0 d=(-1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.697 ph=4 d=(-2.0,2.0) cg99=2 SHIFT']
+135629.705 scroll ph=4 mom=0 d=(-1.00,2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.705 ph=4 d=(-2.0,3.0) cg99=2 SHIFT']
+135629.713 scroll ph=4 mom=0 d=(-1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.713 ph=4 d=(-2.0,2.0) cg99=2 SHIFT']
+135629.722 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.722 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.730 scroll ph=4 mom=0 d=(-1.00,2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.730 ph=4 d=(-2.0,3.0) cg99=2 SHIFT']
+135629.738 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.738 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.747 scroll ph=4 mom=0 d=(-1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.747 ph=4 d=(-2.0,2.0) cg99=2 SHIFT']
+135629.755 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.755 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.763 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.763 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.772 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.772 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.780 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.780 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135629.788 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.788 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.797 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.797 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.805 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.805 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.813 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.813 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135629.822 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.822 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.830 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.830 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.838 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.838 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.847 scroll ph=4 mom=0 d=(0.00,2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.847 ph=4 d=(0.0,3.0) cg99=2 SHIFT']
+135629.855 scroll ph=4 mom=0 d=(0.00,2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.855 ph=4 d=(0.0,3.0) cg99=2 SHIFT']
+135629.863 scroll ph=4 mom=0 d=(0.00,2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.863 ph=4 d=(0.0,3.0) cg99=2 SHIFT']
+135629.872 scroll ph=4 mom=0 d=(0.00,2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.872 ph=4 d=(0.0,3.0) cg99=2 SHIFT']
+135629.880 scroll ph=4 mom=0 d=(0.00,2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.880 ph=4 d=(0.0,3.0) cg99=2 SHIFT']
+135629.888 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.888 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.897 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.897 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.905 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.905 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.913 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.913 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.922 scroll ph=4 mom=0 d=(0.00,2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.922 ph=4 d=(0.0,3.0) cg99=2 SHIFT']
+135629.930 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.930 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135629.938 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.938 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135629.947 scroll ph=4 mom=0 d=(0.00,2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.947 ph=4 d=(0.0,3.0) cg99=2 SHIFT']
+135629.955 scroll ph=4 mom=0 d=(1.00,2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.955 ph=4 d=(2.0,3.0) cg99=2 SHIFT']
+135629.963 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.963 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135629.972 scroll ph=4 mom=0 d=(0.00,2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.972 ph=4 d=(0.0,3.0) cg99=2 SHIFT']
+135629.980 scroll ph=4 mom=0 d=(1.00,2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.980 ph=4 d=(2.0,3.0) cg99=2 SHIFT']
+135629.988 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.988 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135629.997 scroll ph=4 mom=0 d=(1.00,2.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135629.997 ph=4 d=(2.0,3.0) cg99=2 SHIFT']
+135630.005 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.005 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135630.013 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.013 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135630.022 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.022 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135630.030 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.030 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135630.038 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.038 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135630.047 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.047 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135630.055 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.055 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135630.063 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.063 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135630.072 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.072 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135630.080 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.080 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135630.088 scroll ph=4 mom=0 d=(1.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.088 ph=4 d=(2.0,2.0) cg99=2 SHIFT']
+135630.097 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.097 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.105 scroll ph=4 mom=0 d=(0.00,1.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.105 ph=4 d=(0.0,2.0) cg99=2 SHIFT']
+135630.113 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.113 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.122 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.122 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.130 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.130 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.138 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.138 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.147 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.147 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.155 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.155 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.163 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.163 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.172 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.172 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.180 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.180 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.188 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.188 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.197 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.197 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.205 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.205 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.213 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.213 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.222 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.222 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.230 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.230 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.238 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.238 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.247 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.247 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.255 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.255 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.263 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.263 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.272 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.272 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.280 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.280 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.288 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.288 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.297 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.297 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.305 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.305 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.313 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.313 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.322 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.322 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.330 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.330 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.338 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.338 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.347 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.347 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.355 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.355 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.363 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.363 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.372 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.372 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.380 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.380 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.388 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.388 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.397 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.397 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.405 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.405 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.413 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.413 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.422 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.422 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.430 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.430 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.438 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.438 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.447 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.447 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.455 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.455 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.463 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.463 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.472 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.472 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.480 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.480 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.488 scroll ph=4 mom=0 d=(1.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.488 ph=4 d=(2.0,0.0) cg99=2 SHIFT']
+135630.497 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.497 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.501 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.501 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.509 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.509 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.517 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.517 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.526 scroll ph=4 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.526 ph=4 d=(0.0,0.0) cg99=2 SHIFT']
+135630.534 scroll ph=8 mom=0 d=(0.00,0.00) mag=0.0000 over=None -> [ShiftedScroll(scale=1.5)] => ['t=22 win=y ts=135630.534 ph=8 d=(0.0,0.0) cg99=4 SHIFT']
+EXP OTHER 135635.536 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135635.720 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135635.903 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135635.959 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135636.007 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135636.063 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135636.119 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135636.263 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135636.319 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135636.345 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135636.415 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135636.416 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135657.619 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135657.747 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135657.995 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.051 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.107 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.163 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.203 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.315 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.371 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.426 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.467 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.531 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.586 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.624 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=1
+EXP OTHER 135658.628 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135658.628 t=1 cgtype=1 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.634 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.674 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=2
+EXP OTHER 135658.698 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.733 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135658.733 t=2 cgtype=2 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135658.754 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135659.570 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135659.634 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.114 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.170 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.226 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.273 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.450 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.505 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.561 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.617 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.673 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.729 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.768 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=1
+EXP OTHER 135660.770 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135660.770 t=1 cgtype=1 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.777 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.817 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=2
+EXP OTHER 135660.825 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.871 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=4
+EXP OTHER 135660.874 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135660.874 t=2 cgtype=2 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.889 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135660.945 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135661.553 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135661.705 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135661.770 t=12 cgtype=12 sub110=0 pid41=0 dev87=4294971450 ph99=0 ph132=0
+EXP OTHER 135661.945 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135663.393 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135664.993 t=12 cgtype=12 sub110=0 pid41=1127 dev87=0 ph99=0 ph132=0
+EXP OTHER 135664.999 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=2
+EXP OTHER 135665.063 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=2
+EXP OTHER 135665.073 t=11 cgtype=11 sub110=0 pid41=0 dev87=4294971450 ph99=0 ph132=0
+EXP OTHER 135665.119 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=2
+EXP OTHER 135665.137 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135665.151 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135665.209 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135665.263 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135665.319 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135665.367 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135665.422 t=12 cgtype=12 sub110=0 pid41=0 dev87=4294971450 ph99=0 ph132=0
+EXP OTHER 135665.423 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135666.479 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135667.369 t=12 cgtype=12 sub110=0 pid41=0 dev87=0 ph99=0 ph132=0
+EXP OTHER 135667.374 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=2
+EXP OTHER 135667.429 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=2
+EXP OTHER 135667.457 t=11 cgtype=11 sub110=0 pid41=0 dev87=4294971450 ph99=0 ph132=0
+EXP OTHER 135667.477 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=2
+EXP OTHER 135667.493 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135667.495 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135667.598 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135667.653 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135667.701 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135667.757 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135667.780 t=12 cgtype=12 sub110=0 pid41=0 dev87=4294971450 ph99=0 ph132=0
+EXP OTHER 135667.821 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135667.877 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135667.973 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135668.029 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135668.085 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135668.141 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135668.189 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135668.237 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135669.321 t=12 cgtype=12 sub110=0 pid41=0 dev87=0 ph99=0 ph132=0
+EXP OTHER 135669.356 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135669.412 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135669.420 t=11 cgtype=11 sub110=0 pid41=0 dev87=4294971450 ph99=0 ph132=0
+EXP OTHER 135669.468 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135669.548 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135669.644 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135669.716 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135669.772 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135670.012 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135670.108 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135670.167 t=12 cgtype=12 sub110=0 pid41=0 dev87=4294971450 ph99=0 ph132=0
+EXP OTHER 135670.172 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135670.228 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135670.284 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135670.662 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135672.849 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135672.926 t=12 cgtype=12 sub110=0 pid41=0 dev87=0 ph99=0 ph132=0
+EXP OTHER 135673.599 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=1
+EXP OTHER 135673.606 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135673.606 t=1 cgtype=1 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135673.625 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135673.649 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=2
+EXP OTHER 135673.681 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135673.703 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=4
+EXP OTHER 135673.708 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135673.708 t=2 cgtype=2 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135673.737 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135673.793 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135673.849 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135673.913 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135673.969 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135674.025 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135674.052 t=12 cgtype=12 sub110=0 pid41=0 dev87=4294971450 ph99=0 ph132=0
+EXP OTHER 135674.081 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135674.201 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135675.787 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135677.512 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135677.558 t=12 cgtype=12 sub110=0 pid41=0 dev87=0 ph99=0 ph132=0
+EXP OTHER 135677.654 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135677.710 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135680.228 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135680.291 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135680.563 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135680.619 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135680.675 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135680.859 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135680.907 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135680.963 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.011 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.067 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.115 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.171 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.185 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=1
+EXP OTHER 135681.187 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135681.187 t=1 cgtype=1 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.227 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.243 t=34 cgtype=29 sub110=32 pid41=0 dev87=4294971511 ph99=0 ph132=2
+EXP OTHER 135681.262 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135681.262 t=2 cgtype=2 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.267 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.443 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.541 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.691 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.738 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.794 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.842 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.898 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.968 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135681.970 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135682.026 t=29 cgtype=29 sub110=0 pid41=0 dev87=4294971511 ph99=0 ph132=0
+EXP OTHER 135682.029 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971511 ph99=7 ph132=0
+EXP OTHER 135933.302 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971450 ph99=8 ph132=0
+EXP OTHER 135933.363 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971450 ph99=8 ph132=0
+EXP OTHER 135933.922 t=14 cgtype=14 sub110=0 pid41=0 dev87=4294971450 ph99=8 ph132=0

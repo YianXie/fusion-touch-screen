@@ -59,8 +59,18 @@ def scaled_magnify(nsevent: int, magnification: float, phase_cg132: int) -> int:
     return _wrap(c)
 
 
-def pan_scroll(template_nsevent: int, dx: float, dy: float, phase: int) -> int:
-    t = _cg_of(template_nsevent)
+def magnify_at(x: float, y: float, window_number: int, magnification: float, phase_cg132: int) -> int:
+    """A pinch (magnify) event at a global (top-left origin) location, aimed at a window."""
+    c = objc.cg_create(29)
+    objc.cg_set_int(c, 110, 8)
+    objc.cg_set_double(c, 113, magnification)
+    objc.cg_set_int(c, 132, phase_cg132)
+    objc.cg_set_location(c, x, y)
+    objc.cg_set_int(c, 51, window_number)
+    return _wrap(c)
+
+
+def _pan_cg(dx: float, dy: float, phase: int) -> int:
     c = objc.cg_create(22)
     objc.cg_set_int(c, 88, 1)
     objc.cg_set_int(c, 99, _SCROLL_PHASE.get(phase, 2))
@@ -68,9 +78,24 @@ def pan_scroll(template_nsevent: int, dx: float, dy: float, phase: int) -> int:
     objc.cg_set_int(c, 97, _round_keep_sign(dx))
     objc.cg_set_double(c, 93, dy / 10.0)
     objc.cg_set_double(c, 94, dx / 10.0)
+    return c
+
+
+def pan_scroll_at(x: float, y: float, window_number: int, dx: float, dy: float, phase: int) -> int:
+    """A pan scroll at a global (top-left origin) location, aimed at a window by number."""
+    c = _pan_cg(dx, dy, phase)
+    objc.cg_set_location(c, x, y)
+    objc.cg_set_int(c, 51, window_number)
+    return _wrap(c)
+
+
+def pan_scroll(template_nsevent: int, dx: float, dy: float, phase: int) -> int:
+    t = _cg_of(template_nsevent)
+    c = _pan_cg(dx, dy, phase)
     if t:
         x, y = objc.cg_location(t)
         objc.cg_set_location(c, x, y)
         objc.cg_set_int(c, 51, objc.cg_get_int(t, 51))
         objc.cg_set_timestamp(c, objc.cg_timestamp(t))
     return _wrap(c)
+

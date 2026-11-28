@@ -136,3 +136,93 @@ def test_two_finger_not_over_canvas_at_lock_passes_through(tmp_path, monkeypatch
     assert a.handle(first, t) is None
     assert a.handle(translate_ev(5.0, 2, ts=1.05), t) is None
     assert a.handle(translate_ev(5.0, 2, ts=1.13), t) is None
+
+
+def _phases(out):
+    return [objc.send_ulong(ev, objc.sel("phase")) for ev, _ in out]
+
+
+def test_pan_resumes_after_pause_seen_first_by_the_next_event(tmp_path, monkeypatch):
+    # a 0.32 s pause mid-pan (recorded 2026-11-28) before the ticker noticed it
+    a = make(tmp_path, over=True, monkeypatch=monkeypatch)
+    first = translate_ev(10.0, 1, ts=1.0)
+    t = objc.send_ulong(first, objc.sel("type"))
+    a.handle(first, t)
+    out = a.handle(translate_ev(0.25, 2, ts=1.32), t)
+    assert _phases(out) == [8, 1]                        # close the old stream, reopen at once
+    assert objc.send_double(out[1][0], objc.sel("scrollingDeltaX")) < 0   # whole points; sign kept
+
+
+def test_pan_resumes_after_pause_seen_first_by_the_ticker(tmp_path, monkeypatch):
+    a = make(tmp_path, over=True, monkeypatch=monkeypatch)
+    first = translate_ev(10.0, 1, ts=1.0)
+    t = objc.send_ulong(first, objc.sel("type"))
+    a.handle(first, t)
+    assert _phases(a.tick(1.35)) == [8]
+    out = a.handle(translate_ev(0.25, 2, ts=1.4), t)
+    assert _phases(out) == [1]
+
+
+# ---- pans from the touchscreen pan recognizer ---------------------------------------------------
+
+def test_recognizer_pan_becomes_pan_scrolls(tmp_path, monkeypatch):
+    a = make(tmp_path, monkeypatch=monkeypatch)
+    out = a.on_pan(1, 4.0, 2.0, 500.0, 300.0, 0)
+    assert _phases(out) == [1] and out[0][1] is False
+    assert objc.send_double(out[0][0], objc.sel("scrollingDeltaX")) == pytest.approx(-6.0)
+    assert objc.cg_location(objc.send_id(out[0][0], objc.sel("CGEvent"))) == (500.0, 300.0)
+    assert _phases(a.on_pan(2, 1.0, 0.0, 501.0, 300.0, 0)) == [4]
+    assert _phases(a.on_pan(3, 0.0, 0.0, 501.0, 300.0, 0)) == [8]
+
+
+def test_recognizer_pan_ignored_when_disabled_or_not_design(tmp_path, monkeypatch):
+    a = make(tmp_path, monkeypatch=monkeypatch)
+    a.set_enabled(False)
+    assert a.on_pan(1, 4.0, 2.0, 500.0, 300.0, 0) == []
+    a.set_enabled(True)
+    a.set_product("CAMProductType")
+    assert a.on_pan(1, 4.0, 2.0, 500.0, 300.0, 0) == []
+
+
+def test_reset_closes_an_open_recognizer_pan(tmp_path, monkeypatch):
+    a = make(tmp_path, monkeypatch=monkeypatch)
+    a.on_pan(1, 4.0, 2.0, 500.0, 300.0, 0)
+    assert _phases(a.reset()) == [8]
+    a.on_pan(1, 4.0, 2.0, 500.0, 300.0, 0)
+    assert _phases(a.set_enabled(False)) == [8]
+
+
+def test_system_translate_does_not_pan_while_recognizer_active(tmp_path, monkeypatch):
+    a = make(tmp_path, monkeypatch=monkeypatch)
+    a.recognizer_active = True
+    first = translate_ev(10.0, 1, ts=1.0)
+    t = objc.send_ulong(first, objc.sel("type"))
+    assert a.handle(first, t) == []
+    assert a.handle(translate_ev(10.0, 2, ts=1.01), t) == []
+
+
+def test_find_canvas_view_matches_viewport_size():
+    rect = objc.NSRect(objc.NSPoint(0, 0), objc.NSSize(640, 480))
+    init = objc.msg(ctypes.c_void_p, objc.NSRect, ctypes.c_ulong, ctypes.c_ulong, ctypes.c_bool)
+    win = init(objc.send_id(objc.cls("NSWindow"), objc.sel("alloc")),
+               objc.sel("initWithContentRect:styleMask:backing:defer:"), rect, 0, 2, False)
+    canvas = objc.msg(ctypes.c_void_p, objc.NSRect)(
+        objc.send_id(objc.cls("NSView"), objc.sel("alloc")), objc.sel("initWithFrame:"),
+        objc.NSRect(objc.NSPoint(0, 0), objc.NSSize(400, 300)))
+    objc.send_id_id(objc.send_id(win, objc.sel("contentView")), objc.sel("addSubview:"), canvas)
+    scale = objc.send_double(win, objc.sel("backingScaleFactor")) or 1.0
+    assert adapter.find_canvas_view((400 * scale, 300 * scale), [win]) == canvas
+    assert adapter.find_canvas_view((123, 45), [win]) is None
+
+
+
+def test_recognizer_zoom_becomes_magnify_events_and_reset_closes_it(tmp_path, monkeypatch):
+    a = make(tmp_path, monkeypatch=monkeypatch)
+    assert a.on_zoom(1, 0.1, 500.0, 300.0, 0) != []
+    out = a.on_zoom(2, 0.12, 500.0, 300.0, 0)          # totals: this step is 0.02
+    assert len(out) == 1 and objc.send_ulong(out[0][0], objc.sel("type")) == 30
+    assert objc.send_double(out[0][0], objc.sel("magnification")) == pytest.approx(0.03)
+    closing = a.reset()
+    assert [objc.send_ulong(e, objc.sel("type")) for e, _ in closing] == [30]
+    a.set_enabled(False)
+    assert a.on_zoom(1, 0.1, 500.0, 300.0, 0) == []

@@ -295,3 +295,95 @@ def test_simultaneous_fixture_every_pinch_zooms():
     run4 = _engagements(_debug_facts(RUN4))
     pinches = _engagements(probe) + [g for g in run4 if g["spread"] * 200 >= 90]
     assert len(pinches) >= 9 and all(g["zoom"] for g in pinches)
+
+
+# ---- a pause mid-gesture (no events while the fingers rest) must not lose the gesture ----------
+
+def test_simultaneous_pan_resumes_after_timeout_pause():
+    # recorded 2026-11-28: a 0.32 s pause mid-pan timed the gesture out; the rest (0.25 pt
+    # steps, phase Changed, no new Began) was then ignored because it never re-passed 6 pt
+    m = GestureMachine(Config())
+    m.feed(facts(TRANSLATE, PH_BEGAN, dx=10, ts=1.0))
+    assert m.tick(1.4) == [PanScroll(0.0, 0.0, PH_ENDED)]
+    assert m.feed(facts(TRANSLATE, PH_CHANGED, dx=0.25, ts=1.42)) == [PanScroll(-0.375, 0.0, PH_BEGAN)]
+    assert m.feed(facts(TRANSLATE, PH_CHANGED, dx=0.25, ts=1.43)) == [PanScroll(-0.375, 0.0, PH_CHANGED)]
+
+
+def test_simultaneous_zoom_resumes_after_timeout_pause_but_pan_does_not():
+    m = GestureMachine(Config())
+    m.feed(facts(MAGNIFY, PH_BEGAN, ts=1.0))
+    m.feed(facts(MAGNIFY, PH_CHANGED, mag=0.1, ts=1.01))
+    assert m.tick(1.4) == [ScaledMagnify(0.0, PH_ENDED)]
+    assert m.feed(facts(TRANSLATE, PH_CHANGED, dx=0.25, ts=1.42)) == []    # was not panning
+    assert m.feed(facts(MAGNIFY, PH_CHANGED, mag=0.002, ts=1.43)) == [ScaledMagnify(pytest.approx(0.003), PH_BEGAN)]
+
+
+def test_no_resume_after_a_real_end_or_a_new_began():
+    m = GestureMachine(Config())
+    m.feed(facts(TRANSLATE, PH_BEGAN, dx=10, ts=1.0))
+    m.feed(facts(TRANSLATE, PH_ENDED, ts=1.1))
+    assert m.feed(facts(TRANSLATE, PH_CHANGED, dx=0.25, ts=1.2)) == []
+    m.reset()
+    m.feed(facts(TRANSLATE, PH_BEGAN, dx=10, ts=2.0))
+    m.tick(2.4)
+    assert m.feed(facts(TRANSLATE, PH_BEGAN, dx=0.25, ts=3.0)) == []       # a new gesture
+
+
+# ---- two-finger pans from the macOS 27 touchscreen pan gesture recognizer ----------------------
+from touch.gestures import PanStream, ZoomStream, REC_BEGAN, REC_CANCELLED, REC_CHANGED, REC_ENDED  # noqa: E402
+
+
+def test_pan_stream_maps_recognizer_states_with_pan_scale():
+    p = PanStream(Config())
+    # vertical: verified 2026-11-28 that y must not be negated (it was reversed)
+    assert p.feed(REC_BEGAN, 4.0, 2.0) == [PanScroll(-6.0, 3.0, PH_BEGAN)]
+    assert p.feed(REC_CHANGED, 2.0, 0.0) == [PanScroll(-3.0, 0.0, PH_CHANGED)]
+    assert p.feed(REC_ENDED, 0.0, 0.0) == [PanScroll(0.0, 0.0, PH_ENDED)]
+    assert p.feed(REC_ENDED, 0.0, 0.0) == []                               # already closed
+
+
+def test_pan_stream_opens_on_changed_without_began_and_closes_on_cancel_or_reset():
+    p = PanStream(Config(pan_invert=True))
+    assert p.feed(REC_CHANGED, 2.0, 0.0) == [PanScroll(3.0, 0.0, PH_BEGAN)]
+    assert p.feed(REC_CANCELLED, 0.0, 0.0) == [PanScroll(0.0, 0.0, PH_ENDED)]
+    p.feed(REC_BEGAN, 1.0, 1.0)
+    assert p.reset() == [PanScroll(0.0, 0.0, PH_ENDED)]
+    assert p.reset() == []
+
+
+
+def test_pan_stream_sends_whole_points_and_carries_the_fractions():
+    # recorded 2026-11-28: 0.25-0.5 pt vertical drift per step was rounded up to 1 pt every
+    # step, so a left-to-right drag also moved the model a lot vertically
+    p = PanStream(Config())
+    out = [p.feed(REC_BEGAN, 4.0, 0.25)] + [p.feed(REC_CHANGED, 0.0, 0.25) for _ in range(3)]
+    dys = [o[0].dy for o in out]
+    assert all(d == int(d) for d in dys)
+    assert dys == [0.0, 1.0, 0.0, 1.0]                   # totals 0.375, 0.75, 1.125, 1.5
+    assert out[0][0].dx == -6.0
+
+
+# ---- pinch zoom from the touchscreen magnification recognizer ----------------------------------
+
+def test_zoom_stream_dead_zone_then_scaled_steps_then_end():
+    # the recognizer reports the TOTAL magnification since the pinch began (recorded
+    # 2026-11-28: 0.005, 0.010, 0.016 ... and setMagnification:0 does not reset it)
+    z = ZoomStream(Config())
+    assert z.feed(REC_BEGAN, 0.05) == []                                   # 10 pt < 15 pt
+    assert z.feed(REC_CHANGED, 0.10) == [ScaledMagnify(pytest.approx(0.075), PH_BEGAN)]
+    assert z.feed(REC_CHANGED, 0.11) == [ScaledMagnify(pytest.approx(0.015), PH_CHANGED)]
+    assert z.feed(REC_ENDED, 0.0) == [ScaledMagnify(0.0, PH_ENDED)]
+    assert z.feed(REC_ENDED, 0.0) == []
+
+
+def test_zoom_stream_spread_jitter_while_panning_never_zooms():
+    z = ZoomStream(Config())
+    out = []
+    for i in range(20):
+        out += z.feed(REC_BEGAN if i == 0 else REC_CHANGED, 0.01 if i % 2 == 0 else 0.0)
+    out += z.feed(REC_ENDED, 0.0)
+    assert out == []
+    z.feed(REC_BEGAN, 0.05)                                                # 10 pt, inside
+    assert z.reset() == [] and z.feed(REC_CHANGED, 0.05) == []             # reset = fresh start
+    z.reset()
+    assert z.feed(REC_BEGAN, 0.3) != [] and z.feed(REC_BEGAN, 0.01) == [ScaledMagnify(pytest.approx(0.015), PH_CHANGED)]

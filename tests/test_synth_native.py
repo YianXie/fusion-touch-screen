@@ -100,3 +100,22 @@ def test_pan_scroll_copies_template_timestamp():
     objc.cg_set_timestamp(t, 123456789000)
     new = synth.pan_scroll(objc.ns_from_cg(t), 1.0, 0.0, PH_CHANGED)
     assert objc.cg_timestamp(cg_of(new)) == 123456789000
+
+
+def test_pan_scroll_at_places_event_without_template():
+    ev = synth.pan_scroll_at(512.0, 384.0, 77, -3.0, 2.0, PH_BEGAN)
+    cg = cg_of(ev)
+    assert objc.send_ulong(ev, objc.sel("type")) == 22
+    assert objc.cg_location(cg) == (512.0, 384.0)
+    assert objc.cg_get_int(cg, 51) == 77
+    assert objc.cg_get_int(cg, 99) == 1
+    assert objc.cg_get_int(cg, 97) == -3 and objc.cg_get_int(cg, 96) == 2
+
+
+def test_magnify_at_builds_a_magnify_event_without_template():
+    ev = synth.magnify_at(512.0, 384.0, 77, 0.04, 2)
+    cg = cg_of(ev)
+    assert objc.send_ulong(ev, objc.sel("type")) == 30
+    assert objc.send_double(ev, objc.sel("magnification")) == pytest.approx(0.04)
+    assert objc.cg_location(cg) == (512.0, 384.0)
+    assert objc.cg_get_int(cg, 51) == 77 and objc.cg_get_int(cg, 132) == 2

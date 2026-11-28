@@ -150,3 +150,4 @@ def test_dispatch_from_outside_uses_original(recorder):
     h.dispatch(ev, force_shift=True)
     h.remove()
     assert recorder == [(ev, True)]
+

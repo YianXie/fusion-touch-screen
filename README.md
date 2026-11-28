@@ -18,8 +18,12 @@ Trackpad, mouse and keyboard behaviour is not changed. Touches that start over p
 tools/install.sh
 ```
 
-Then in Fusion: **Utilities → Add-Ins → Scripts and Add-Ins → Add-Ins tab → FusionTouch → Run**
-(tick *Run on Startup* to keep it on).
+Then in Fusion: **Utilities → Add-Ins → Scripts and Add-Ins → Add-Ins tab → FusionTouch → Run**.
+It then starts with Fusion automatically.
+
+Fusion may list FusionTouch twice: once by the link in its AddIns folder and once by this
+project folder. Both are the same add-in; run only the one whose path ends in
+`API/AddIns/FusionTouch`.
 
 A **Touch Navigation** checkbox appears in **Utilities → Add-Ins**; untick it to turn touch
 navigation off.
@@ -36,17 +40,26 @@ hand; changes apply at your next gesture):
 | `pan_speed` | `1.5` | Multiplier for two-finger pan |
 | `zoom_speed` | `1.5` | Multiplier for pinch zoom |
 | `pan_invert` | `false` | Flip pan direction |
-| `simultaneous` | `true` | Two fingers pan and zoom together (like Maps); `false` = each gesture is either a pan or a zoom |
 | `zoom_engage_pts` | `15` | Finger-spread change (points) before two-finger zoom starts |
 | `debug_log` | `false` | Write `FusionTouch/debug.log` |
 
-Advanced: `pan_lock_px` (movement before pan starts), `gesture_timeout_s`, and for
-`simultaneous: false` the pan-or-zoom decision: `zoom_share`, `min_decide_s`, `max_undecided_s`.
+Two fingers can pan and zoom in the same motion.
+
+Advanced, used only on macOS before 27 (where two-finger gestures still arrive as events):
+`simultaneous`, `pan_lock_px`, `gesture_timeout_s`, `zoom_share`, `min_decide_s`,
+`max_undecided_s`.
 
 ## How it works / caveats
 
 The add-in hooks Fusion's event handling from Python (`ctypes`) and rewrites touchscreen
-events before Fusion sees them. This uses undocumented macOS/Fusion internals, so a Fusion or
+events before Fusion sees them: a one-finger touch scroll is re-sent with Shift held (Fusion
+orbits on Shift + scroll).
+
+On macOS 27 a plain two-finger drag on the screen produces no events at all; an app sees it
+only through a gesture recognizer on its view. Fusion has none, so the add-in attaches a
+two-finger pan recognizer and a pinch recognizer to the 3D canvas and turns them into the
+scroll (pan) and magnify (zoom) events Fusion already understands. Its pinch recognizer gives
+up as soon as a single finger has moved, so one-finger orbit is not held back. This uses undocumented macOS/Fusion internals, so a Fusion or
 macOS update could stop it working; if anything goes wrong it switches itself off and Fusion
 behaves as without it. Background: `docs/superpowers/specs/` and `docs/research/`.
 
