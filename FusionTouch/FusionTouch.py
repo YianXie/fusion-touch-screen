@@ -85,13 +85,17 @@ def _startup_problem():
     return None
 
 
-def _attach_canvas():
-    """Keep the two-finger pan recognizer on the current 3D canvas view."""
+def _sync_recognizers():
+    """Keep the touch recognizers on the current 3D canvas while touch navigation is active,
+    and off it otherwise: attached, they stop macOS sending its own pinch events."""
     if _panrec is None:
         return
-    view = find_canvas_view(_viewport_px())
-    if view:
-        _panrec.attach(view)
+    if _hook and _hook.installed and _adapter and _adapter.wants_recognizers():
+        view = find_canvas_view(_viewport_px())
+        if view:
+            _panrec.attach(view)
+    else:
+        _panrec.detach()
 
 
 def _on_pan(*report):
@@ -118,6 +122,10 @@ def _on_fatal(message):
     except Exception:
         pass
     _set_checkbox(False)
+    try:
+        _sync_recognizers()         # the hook is off now: take the recognizers off too
+    except Exception:
+        pass
     if not _fatal_shown:
         _fatal_shown = True
         _msg(message)
@@ -131,8 +139,10 @@ class _ToggleCreated(adsk.core.CommandCreatedEventHandler):
             if on and _hook and not _hook.installed:
                 _hook.install()
             _dispatch(_adapter.set_enabled(on))
-            _cfg.enabled = on
-            save_config(_cfg, SETTINGS_PATH)
+            _sync_recognizers()
+            cfg = load_config(SETTINGS_PATH)   # keep hand edits made while Fusion runs
+            cfg.enabled = on
+            save_config(cfg, SETTINGS_PATH)
         except Exception:
             _msg("FusionTouch toggle failed:\n%s" % traceback.format_exc())
 
@@ -141,7 +151,7 @@ class _WorkspaceActivated(adsk.core.WorkspaceEventHandler):
     def notify(self, args):
         try:
             _dispatch(_adapter.set_product(_product_type()))
-            _attach_canvas()
+            _sync_recognizers()
         except Exception:
             pass
 
@@ -150,7 +160,7 @@ class _DocumentActivated(adsk.core.DocumentEventHandler):
     def notify(self, args):
         try:
             _dispatch(_adapter.set_product(_product_type()))
-            _attach_canvas()
+            _sync_recognizers()
         except Exception:
             pass
 
@@ -163,7 +173,7 @@ class _Tick(adsk.core.CustomEventHandler):
                 _dispatch(_adapter.tick(_uptime()))
                 _ticks += 1
                 if _ticks % 10 == 0:        # about once a second: the canvas view can change
-                    _attach_canvas()
+                    _sync_recognizers()
         except Exception:
             pass
 
@@ -207,7 +217,7 @@ def run(context):
                 _panrec = panrec.TouchRecognizers(_on_pan, _on_zoom)
                 _panrec.install()
                 _adapter.recognizer_active = True
-                _attach_canvas()
+                _sync_recognizers()
             except Exception:
                 _panrec = None
                 _adapter.log_error("pan recognizer install failed:\n" + traceback.format_exc())

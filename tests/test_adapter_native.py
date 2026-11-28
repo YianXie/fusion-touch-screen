@@ -226,3 +226,47 @@ def test_recognizer_zoom_becomes_magnify_events_and_reset_closes_it(tmp_path, mo
     assert [objc.send_ulong(e, objc.sel("type")) for e, _ in closing] == [30]
     a.set_enabled(False)
     assert a.on_zoom(1, 0.1, 500.0, 300.0, 0) == []
+
+
+def test_recognizers_wanted_only_while_enabled_in_design(tmp_path, monkeypatch):
+    # review: attached recognizers swallow the system pinch, so they must come off when the
+    # add-in is toggled off or another workspace (e.g. Manufacture) is active
+    a = make(tmp_path, monkeypatch=monkeypatch)
+    assert a.wants_recognizers() is True
+    a.set_enabled(False)
+    assert a.wants_recognizers() is False
+    a.set_enabled(True)
+    a.set_product("CAMProductType")
+    assert a.wants_recognizers() is False
+
+
+def _window_with(*frames_and_hidden):
+    rect = objc.NSRect(objc.NSPoint(0, 0), objc.NSSize(640, 480))
+    init = objc.msg(ctypes.c_void_p, objc.NSRect, ctypes.c_ulong, ctypes.c_ulong, ctypes.c_bool)
+    win = init(objc.send_id(objc.cls("NSWindow"), objc.sel("alloc")),
+               objc.sel("initWithContentRect:styleMask:backing:defer:"), rect, 0, 2, False)
+    make_view = objc.msg(ctypes.c_void_p, objc.NSRect)
+    set_hidden = objc.msg(None, ctypes.c_bool)
+    parent = objc.send_id(win, objc.sel("contentView"))
+    views = []
+    for (w, h), hidden, nest in frames_and_hidden:
+        v = make_view(objc.send_id(objc.cls("NSView"), objc.sel("alloc")), objc.sel("initWithFrame:"),
+                      objc.NSRect(objc.NSPoint(0, 0), objc.NSSize(w, h)))
+        objc.send_id_id(views[-1] if nest and views else parent, objc.sel("addSubview:"), v)
+        set_hidden(v, objc.sel("setHidden:"), hidden)
+        views.append(v)
+    return win, views
+
+
+def test_find_canvas_view_skips_hidden_views():
+    # review: with two documents open, another tab's same-sized canvas may be hidden
+    win, (hidden, shown) = _window_with(((400, 300), True, False), ((400, 300), False, False))
+    scale = objc.send_double(win, objc.sel("backingScaleFactor")) or 1.0
+    assert adapter.find_canvas_view((400 * scale, 300 * scale), [win]) == shown
+
+
+def test_find_canvas_view_prefers_the_deepest_match():
+    win, (outer, inner, sibling) = _window_with(((400, 300), False, False), ((400, 300), False, True),
+                                                ((400, 300), False, False))
+    scale = objc.send_double(win, objc.sel("backingScaleFactor")) or 1.0
+    assert adapter.find_canvas_view((400 * scale, 300 * scale), [win]) == inner

@@ -124,3 +124,27 @@ def test_pinch_recognizer_is_a_magnification_recognizer():
 ])
 def test_one_finger_drag_rule(touching, seen_two, moved, fail):
     assert panrec.one_finger_drag(touching, seen_two, moved) is fail
+
+
+@pytest.mark.parametrize("pid41,dev87,trackpad", [
+    (0, 4294971511, True),      # trackpad magnify (recorded: pid 0, device id set)
+    (1234, 0, False),           # touchscreen, synthesised in Fusion's own process
+    (0, 0, False),              # unknown: let the recognizer see it, as before
+])
+def test_trackpad_magnify_rule(pid41, dev87, trackpad):
+    assert panrec.trackpad_event(pid41, dev87, 1234) is trackpad
+
+
+def test_pinch_recognizer_overrides_magnify_and_survives_a_trackpad_event():
+    r = make()
+    view = new_view()
+    r.attach(view)
+    pinch = by_class(view)[panrec.PINCH_CLASS.decode()]
+    cg = objc.cg_create(29)
+    objc.cg_set_int(cg, 110, 8)
+    objc.cg_set_int(cg, 87, 4294971511)
+    try:
+        objc.send_id_id(pinch, objc.sel("magnifyWithEvent:"), objc.ns_from_cg(cg))
+        assert objc.send_long(pinch, objc.sel("state")) == 0
+    finally:
+        r.remove()

@@ -105,12 +105,22 @@ def _items(nsarray: int) -> list:
 
 
 def app_windows() -> list:
-    nsapp = objc.send_id(objc.cls("NSApplication"), objc.sel("sharedApplication"))
-    return _items(objc.send_id(nsapp, objc.sel("windows"))) if nsapp else []
+    """Visible windows, key and main window first."""
+    s = objc.sel
+    nsapp = objc.send_id(objc.cls("NSApplication"), s("sharedApplication"))
+    if not nsapp:
+        return []
+    first = [objc.send_id(nsapp, s("keyWindow")), objc.send_id(nsapp, s("mainWindow"))]
+    out = []
+    for win in first + _items(objc.send_id(nsapp, s("windows"))):
+        if win and win not in out and objc.send_bool(win, s("isVisible")):
+            out.append(win)
+    return out
 
 
 def find_canvas_view(viewport_px: tuple, windows=None):
-    """The deepest view with the 3D viewport's size in a visible window, or None."""
+    """The deepest shown view with the 3D viewport's size, or None. Hidden views are skipped
+    (with several documents open, another tab's canvas may be the same size but hidden)."""
     vw, vh = viewport_px or (0, 0)
     if not vw or not vh:
         return None
@@ -118,15 +128,15 @@ def find_canvas_view(viewport_px: tuple, windows=None):
     for win in app_windows() if windows is None else windows:
         if not win:
             continue
-        stack = [objc.send_id(win, s("contentView"))]
-        found = None
+        stack = [(objc.send_id(win, s("contentView")), 0)]
+        found, found_depth = None, -1
         while stack:
-            view = stack.pop()
-            if not view:
+            view, depth = stack.pop()
+            if not view or objc.send_bool(view, s("isHidden")):
                 continue
-            if _matches_viewport(view, win, (vw, vh)):
-                found = view           # keep descending: the canvas is the deepest match
-            stack.extend(_items(objc.send_id(view, s("subviews"))))
+            if depth > found_depth and _matches_viewport(view, win, (vw, vh)):
+                found, found_depth = view, depth
+            stack.extend((v, depth + 1) for v in _items(objc.send_id(view, s("subviews"))))
         if found:
             return found
     return None
@@ -182,6 +192,11 @@ class TouchAdapter:
         return out
 
     # -- pan recognizer -----------------------------------------------------------
+    def wants_recognizers(self) -> bool:
+        """Attached recognizers stop macOS sending its own pinch events, so they belong on the
+        canvas only while touch navigation is active."""
+        return self._enabled and self._design
+
     def on_pan(self, state: int, dx: float, dy: float, x: float, y: float, window_number: int) -> list:
         """A step from the touchscreen pan recognizer (touch.panrec)."""
         if not self._enabled or not self._design:

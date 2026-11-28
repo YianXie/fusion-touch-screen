@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import ctypes
 import math
+import os
 
 from . import objc
 
@@ -48,6 +49,12 @@ def one_finger_drag(touching: int, seen_two: bool, moved: float) -> bool:
     recognizer might still want the touch; the stock pinch recognizer waits until the finger
     lifts (recorded 2026-11-28: one-finger orbit arrived as a single burst at lift-off)."""
     return not seen_two and touching == 1 and moved >= ONE_FINGER_FAIL_PTS
+
+
+def trackpad_event(pid41: int, dev87: int, own_pid: int) -> bool:
+    """A magnify event from the trackpad (it carries a device id and is not synthesised in our
+    own process). The pinch recognizer must not act on those: Fusion zooms them itself."""
+    return dev87 != 0 and pid41 != own_pid
 
 
 def _ensure_class(name: bytes, superclass: str, methods: list) -> int:
@@ -90,7 +97,12 @@ class TouchRecognizers:
         sup = {n: _ACTION_IMP(objc.method_getImplementation(objc.class_getInstanceMethod(base, s(n))))
                for n in ("touchesBeganWithEvent:", "touchesMovedWithEvent:")}
         sup_reset = _VOID_IMP(objc.method_getImplementation(objc.class_getInstanceMethod(base, s("reset"))))
+        sup_magnify = _ACTION_IMP(objc.method_getImplementation(
+            objc.class_getInstanceMethod(base, s("magnifyWithEvent:"))))
+        sup["magnifyWithEvent:"] = sup_magnify
         pinch_methods = [
+            ("magnifyWithEvent:", _ACTION_IMP(lambda r, c, e: self._pinch_magnify(r, c, e, sup_magnify)),
+             b"v@:@"),
             ("touchesBeganWithEvent:", _ACTION_IMP(lambda r, c, e: self._pinch_touches(r, c, e, sup)), b"v@:@"),
             ("touchesMovedWithEvent:", _ACTION_IMP(lambda r, c, e: self._pinch_touches(r, c, e, sup)), b"v@:@"),
             ("reset", _VOID_IMP(lambda r, c: self._pinch_reset(r, c, sup_reset)), b"v@:"),
@@ -188,6 +200,15 @@ class TouchRecognizers:
                 _set_long(rec, s("setState:"), 5)            # NSGestureRecognizerStateFailed
         except Exception:
             pass
+
+    def _pinch_magnify(self, rec, cmd, event, sup_magnify) -> None:
+        try:
+            cg = objc.send_id(event, objc.sel("CGEvent"))
+            if cg and trackpad_event(objc.cg_get_int(cg, 41), objc.cg_get_int(cg, 87), os.getpid()):
+                return              # trackpad pinch: not ours; the view still gets the event
+        except Exception:
+            pass
+        sup_magnify(rec, cmd, event)
 
     def _pinch_reset(self, rec, cmd, sup_reset) -> None:
         self._pinch_start = None
