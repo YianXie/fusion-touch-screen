@@ -32,6 +32,17 @@
 
 ---
 
+## Amendments after Task 1 (binding; they override the task text below)
+
+Source: `docs/research/spike-results.md`.
+
+1. **Orbit needs a scoped modifier override.** Shift in the event's flags alone doesn't orbit. `EventHook` (Task 7) also swizzles the class method `+[NSEvent modifierFlags]` (on `object_getClass(NSEvent)`); while a forced dispatch is in progress, it ORs in `0x20000`, and outside one it returns the original value untouched. The adapter's `handle()` and `tick()` return **`list[tuple[int, bool]]`** (`(nsevent, force_shift)`) instead of a list of pointers. `ShiftedScroll` → `force_shift=True`; everything else → False. `EventHook.dispatch(nsevent, force_shift=False)`. `remove()` restores both IMPs. Add Task 7 tests `test_forced_dispatch_reports_shift` (inside the recording original, `send_ulong(cls('NSEvent'), sel('modifierFlags')) & 0x20000` is non-zero) and `test_flags_override_inactive_outside_dispatch`.
+2. **Delta fields:** `shifted_scroll` scales only doubles 93/94 and ints 96/97 (never writes 11/12). `scaled_magnify` writes only double 113 (plus int 132 for phase, and type/subtype as stated). Drop the 114–118/164 writes.
+3. **No variadic CG calls.** Replace `objc.cg_scroll_event` with `cg_create(cg_type: int) -> int` (`CGEventCreate(NULL)` + `CGEventSetType`). `pan_scroll` builds from `cg_create(22)` and sets: 88=1; 99 = CG scroll phase for the NSEventPhase (`{PH_BEGAN: 1, PH_CHANGED: 2, PH_ENDED: 4, PH_CANCELLED: 8, PH_MAY_BEGIN: 128}`); ints 96/97 = round(dy)/round(dx), non-zero inputs stay non-zero; doubles 93/94 = dy/10, dx/10 (the observed point:fixed ratio); int 51 and location from the template. `scaled_magnify` keeps `CGEventSetType(copy, 29)` + int 110 = 8. Tests in Task 5 build events with `cg_create` too.
+4. **Canvas detection by size, not class** (every Fusion view is `QNSView`). `is_over_canvas(nsevent, viewport_px: tuple) -> bool`: take the **deepest** hit view (no superview walk). Its `bounds` size × `[window backingScaleFactor]` must be within 4 px of `viewport_px` on both axes. Nil window/view or a `(0, 0)` viewport → False. `TouchAdapter.__init__(self, cfg, own_pid, viewport_px: Callable[[], tuple])`; it calls `viewport_px()` only at gesture start. Task 8 passes `lambda: (app.activeViewport.width, app.activeViewport.height)`. Task 6 test `test_is_over_canvas_false_without_window`. Task 8 manual step adds: a one-finger drag starting over the Browser panel must not rotate the model.
+5. **Product gate:** `DESIGN_PRODUCT_TYPE = "DesignProductType"`. `TouchAdapter.set_product(product_type: str) -> list` replaces `set_drawing`; remapping happens only when the active product type equals it (Drawing, CAM etc. pass through). `CG132_PHASE_MAP = {1: PH_BEGAN, 2: PH_CHANGED, 4: PH_ENDED, 8: PH_CANCELLED}`; `cg132_for` is its inverse.
+6. Task 8's startup checks drop `CANVAS_VIEW_CLASS`, and add `responds(cls('NSView'), 'hitTest:')` and `responds(cls('NSWindow'), 'backingScaleFactor')`.
+
 ## File Structure
 
 ```

@@ -1,0 +1,60 @@
+   0.001 START pid=17587 productType=DesignProductType
+   0.006 hooked NSKVONotifying_QNSApplication
+  12.178 TOUCH type=22 cg132=0 nsphase=1 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  12.178 GESTURE 1 mode=A
+  12.178   +modifierFlags calls during dispatch: 4 (phase=1 mom=0)
+  12.684 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  12.684   +modifierFlags calls during dispatch: 3 (phase=4 mom=0)
+  13.191 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  13.191   +modifierFlags calls during dispatch: 3 (phase=4 mom=0)
+  13.691 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  13.691   +modifierFlags calls during dispatch: 3 (phase=4 mom=0)
+  14.033 TOUCH type=22 cg132=0 nsphase=8 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  14.033   +modifierFlags calls during dispatch: 1 (phase=8 mom=0)
+  16.659 TOUCH type=22 cg132=0 nsphase=1 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  16.659 GESTURE 2 mode=A
+  16.659   +modifierFlags calls during dispatch: 4 (phase=1 mom=0)
+  17.166 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  17.166   +modifierFlags calls during dispatch: 3 (phase=4 mom=0)
+  17.666 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  17.666   +modifierFlags calls during dispatch: 3 (phase=4 mom=0)
+  17.916 TOUCH type=22 cg132=0 nsphase=8 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  17.916   +modifierFlags calls during dispatch: 1 (phase=8 mom=0)
+  20.835 TOUCH type=22 cg132=0 nsphase=1 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  20.835 GESTURE 3 mode=B
+  20.835 SHIFT DOWN (synthetic FlagsChanged)
+  21.341 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  21.841 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  22.349 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  22.591 TOUCH type=22 cg132=0 nsphase=8 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  23.206 SHIFT UP (synthetic FlagsChanged)
+  24.858 TOUCH type=22 cg132=0 nsphase=1 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  24.858 GESTURE 4 mode=B
+  24.858 SHIFT DOWN (synthetic FlagsChanged)
+  25.359 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  25.859 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  26.391 TOUCH type=22 cg132=0 nsphase=8 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  26.998 SHIFT UP (synthetic FlagsChanged)
+  29.885 TOUCH type=22 cg132=0 nsphase=1 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  29.885 GESTURE 5 mode=AB
+  29.885 SHIFT DOWN (synthetic FlagsChanged)
+  29.886   +modifierFlags calls during dispatch: 4 (phase=1 mom=0)
+  30.393 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  30.393   +modifierFlags calls during dispatch: 3 (phase=4 mom=0)
+  30.899 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  30.899   +modifierFlags calls during dispatch: 3 (phase=4 mom=0)
+  31.366 TOUCH type=22 cg132=0 nsphase=8 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  31.366   +modifierFlags calls during dispatch: 1 (phase=8 mom=0)
+  31.971 SHIFT UP (synthetic FlagsChanged)
+  34.474 TOUCH type=22 cg132=0 nsphase=1 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  34.474 GESTURE 6 mode=AB
+  34.474 SHIFT DOWN (synthetic FlagsChanged)
+  34.478   +modifierFlags calls during dispatch: 4 (phase=1 mom=0)
+  34.983 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  34.983   +modifierFlags calls during dispatch: 3 (phase=4 mom=0)
+  35.483 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  35.484   +modifierFlags calls during dispatch: 3 (phase=4 mom=0)
+  36.133 TOUCH type=22 cg132=0 nsphase=8 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  36.133   +modifierFlags calls during dispatch: 1 (phase=8 mom=0)
+  36.741 SHIFT UP (synthetic FlagsChanged)
+  39.761 STOP

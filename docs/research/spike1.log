@@ -1,0 +1,95 @@
+   0.004 START pid=17587 productType=DesignProductType
+   0.009 hooked NSKVONotifying_QNSApplication
+  51.152 TOUCH type=22 cg132=0 nsphase=1 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  51.661 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  52.169 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  52.669 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  53.169 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  53.677 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  54.178 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  54.688 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  55.194 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  55.702 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  56.211 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  56.719 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  57.219 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  57.653 TOUCH type=22 cg132=0 nsphase=8 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  60.946 TOUCH type=30 cg132=1 nsphase=1 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  60.953 TOUCH type=30 cg132=1 nsphase=1 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  60.954 TOUCH type=18 cg132=1 nsphase=1 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  60.954 TOUCH type=36 cg132=1 nsphase=-1 mom=-1 tr=(0.25,-0.25) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  61.456 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  61.456 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  61.456 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(-2.25,0.00) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  61.969 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  61.969 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  61.969 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(0.00,0.50) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  62.477 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  62.478 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  62.478 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(2.00,0.25) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  63.028 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  63.028 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  63.029 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(-0.50,-0.25) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  63.538 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  63.538 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  63.538 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(-2.75,-0.50) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  64.044 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  64.044 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  64.044 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(-0.25,0.00) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  64.552 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  64.553 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  64.553 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(3.00,0.25) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  65.052 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  65.053 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  65.053 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(1.75,0.00) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  65.328 TOUCH type=30 cg132=4 nsphase=8 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  65.328 TOUCH type=18 cg132=4 nsphase=8 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  65.328 TOUCH type=36 cg132=4 nsphase=-1 mom=-1 tr=(0.00,0.00) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  66.137 TOUCH type=30 cg132=1 nsphase=1 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  66.144 TOUCH type=30 cg132=1 nsphase=1 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  66.144 TOUCH type=18 cg132=1 nsphase=1 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  66.145 TOUCH type=36 cg132=1 nsphase=-1 mom=-1 tr=(0.25,0.00) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  66.652 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  66.653 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  66.653 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(0.00,0.25) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  67.153 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  67.153 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  67.153 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(0.00,-0.25) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  67.653 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  67.653 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  67.663 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(0.00,-0.50) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  68.161 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  68.161 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  68.169 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(0.25,-0.25) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  68.661 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  68.661 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  68.678 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(-0.25,0.75) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  69.332 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  69.333 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  69.334 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(0.00,-0.25) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  69.838 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  69.838 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  69.838 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(0.50,-0.50) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  70.344 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  70.345 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  70.345 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(0.00,0.25) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  70.853 TOUCH type=36 cg132=2 nsphase=-1 mom=-1 tr=(0.00,0.25) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  70.853 TOUCH type=30 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  70.853 TOUCH type=18 cg132=2 nsphase=4 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  71.408 TOUCH type=30 cg132=4 nsphase=8 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  71.409 TOUCH type=18 cg132=4 nsphase=8 mom=-1 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  71.409 TOUCH type=36 cg132=4 nsphase=-1 mom=-1 tr=(0.00,0.00) win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  79.690 TOUCH type=22 cg132=0 nsphase=1 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  80.198 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  80.715 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  81.216 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  81.724 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  82.232 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  82.732 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  83.082 TOUCH type=22 cg132=0 nsphase=8 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  86.538 TOUCH type=22 cg132=0 nsphase=1 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  87.044 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  87.554 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  88.063 TOUCH type=22 cg132=0 nsphase=4 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  88.211 TOUCH type=22 cg132=0 nsphase=8 mom=0 win=NSKVONotifying_QNSWindow hit=QNSView > QNSView > QNSView > QNSView > QNSView > QNSView > NSKVONotifying_NSThemeFrame
+  93.479 STOP

@@ -1,0 +1,11 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "c4a81e0d-7f2b-4b6a-9e13-5d0c8a2f6e91",
+  "author": "",
+  "description": { "": "THROWAWAY spike 2: tries making Fusion see Shift held during touch drags." },
+  "version": "0.0.1",
+  "runOnStartup": false,
+  "supportedOS": "mac",
+  "editEnabled": true
+}

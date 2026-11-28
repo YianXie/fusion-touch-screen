@@ -1,0 +1,11 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "9b3f2a64-1c7e-4e0b-8d55-2f1a6c9e4b70",
+  "author": "",
+  "description": { "": "THROWAWAY spike: rewrites touch scroll with Shift + 1.5x, scales pinch, logs canvas view classes." },
+  "version": "0.0.1",
+  "runOnStartup": false,
+  "supportedOS": "mac",
+  "editEnabled": true
+}

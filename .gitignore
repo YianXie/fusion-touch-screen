@@ -1,0 +1,6 @@
+.superpowers/
+__pycache__/
+.pytest_cache/
+FusionTouch/settings.json
+FusionTouch/debug.log
+spikes/*/spike.log
