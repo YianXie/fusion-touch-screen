@@ -36,10 +36,12 @@ hand; changes apply at your next gesture):
 | `pan_speed` | `1.5` | Multiplier for two-finger pan |
 | `zoom_speed` | `1.5` | Multiplier for pinch zoom |
 | `pan_invert` | `false` | Flip pan direction |
+| `simultaneous` | `true` | Two fingers pan and zoom together (like Maps); `false` = each gesture is either a pan or a zoom |
+| `zoom_engage_pts` | `15` | Finger-spread change (points) before two-finger zoom starts |
 | `debug_log` | `false` | Write `FusionTouch/debug.log` |
 
-Advanced: `pan_lock_px`, `zoom_share`, `min_decide_s`, `max_undecided_s`, `gesture_timeout_s` tune how a
-two-finger gesture is classified as pan or zoom.
+Advanced: `pan_lock_px` (movement before pan starts), `gesture_timeout_s`, and for
+`simultaneous: false` the pan-or-zoom decision: `zoom_share`, `min_decide_s`, `max_undecided_s`.
 
 ## How it works / caveats
 

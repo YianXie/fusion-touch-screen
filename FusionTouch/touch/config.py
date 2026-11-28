@@ -10,7 +10,7 @@ from dataclasses import dataclass
 SETTINGS_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "settings.json")
 
 # Numeric fields that must be strictly positive.
-_POSITIVE = {"orbit_speed", "pan_speed", "zoom_speed", "pan_lock_px", "zoom_share", "min_decide_s",
+_POSITIVE = {"orbit_speed", "pan_speed", "zoom_speed", "pan_lock_px", "zoom_share", "min_decide_s", "zoom_engage_pts",
              "max_undecided_s", "gesture_timeout_s"}
 
 
@@ -21,6 +21,8 @@ class Config:
     pan_speed: float = 1.5
     zoom_speed: float = 1.5
     pan_invert: bool = False
+    simultaneous: bool = True       # two fingers pan AND zoom together (False: pick one)
+    zoom_engage_pts: float = 15.0   # simultaneous: spread change (pt) before zoom starts
     pan_lock_px: float = 6.0        # points of motion needed before pan/zoom is decided
     zoom_share: float = 0.3         # zoom if finger-spread change >= this x translation
     min_decide_s: float = 0.12      # gather this long before deciding pan vs zoom

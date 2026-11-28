@@ -1,9 +1,11 @@
 """Gesture state machine: touchscreen EventFacts in, rewrite actions out (no native code).
 
 - One-finger drag (scroll, incl. momentum)  -> ShiftedScroll  (Fusion orbits)
-- Two-finger gesture (translate/magnify/rotate) is arbitrated once per gesture:
-  pan  -> translate becomes PanScroll; magnify/rotate dropped
-  zoom -> magnify becomes ScaledMagnify; translate/rotate dropped
+- Two-finger gesture (translate/magnify/rotate):
+  simultaneous (default): translate pans as soon as it passes pan_lock_px, and magnify zooms
+    once the finger-spread change passes zoom_engage_pts (no jump: the dead zone is dropped)
+  exclusive: arbitrated once per gesture into pan OR zoom
+  rotate is always dropped.
 """
 from __future__ import annotations
 
@@ -43,7 +45,7 @@ class PanScroll:
     phase: int
 
 
-_IDLE, _UNDECIDED, _PAN, _ZOOM = "idle", "undecided", "pan", "zoom"
+_IDLE, _UNDECIDED, _PAN, _ZOOM, _SIMUL = "idle", "undecided", "pan", "zoom", "simul"
 # Magnification -> approximate finger-spread change in points (two fingers ~200 pt apart), so
 # pinch and drag evidence are compared in the same unit.
 ZOOM_PTS_PER_UNIT = 200.0
@@ -58,6 +60,7 @@ class GestureMachine:
         self._start_ts = 0.0
         self._last_ts = 0.0
         self._tx = self._ty = self._mag = 0.0
+        self._panning = self._zooming = False
 
     def set_config(self, cfg: Config) -> None:
         self._pending_cfg = cfg
@@ -76,6 +79,8 @@ class GestureMachine:
         self._last_ts = f.timestamp
         ending = f.phase in (PH_ENDED, PH_CANCELLED)
 
+        if self._state == _SIMUL:
+            return self._end() if ending else self._simultaneous(f)
         if self._state == _UNDECIDED:
             out = self._arbitrate(f)
             if ending:
@@ -96,9 +101,30 @@ class GestureMachine:
     # -- internals ----------------------------------------------------------
     def _begin(self, ts: float) -> None:
         self._cfg = self._pending_cfg
-        self._state = _UNDECIDED
+        self._state = _SIMUL if self._cfg.simultaneous else _UNDECIDED
         self._start_ts = ts
         self._tx = self._ty = self._mag = 0.0
+        self._panning = self._zooming = False
+
+    def _simultaneous(self, f: EventFacts) -> list:
+        s = self._pan_scale()
+        if f.kind == TRANSLATE:
+            if self._panning:
+                return [PanScroll(f.dx * s, f.dy * s, PH_CHANGED)]
+            self._tx += f.dx
+            self._ty += f.dy
+            if math.hypot(self._tx, self._ty) >= self._cfg.pan_lock_px:
+                self._panning = True
+                return [PanScroll(self._tx * s, self._ty * s, PH_BEGAN)]
+            return []
+        if f.kind == MAGNIFY and f.phase != PH_BEGAN:   # Began magnify = landing spike
+            if self._zooming:
+                return [ScaledMagnify(f.magnification * self._cfg.zoom_speed, PH_CHANGED)]
+            self._mag += f.magnification
+            if abs(self._mag) * ZOOM_PTS_PER_UNIT >= self._cfg.zoom_engage_pts:
+                self._zooming = True
+                return [ScaledMagnify(f.magnification * self._cfg.zoom_speed, PH_BEGAN)]
+        return []
 
     def _pan_scale(self) -> float:
         # Scroll deltas are the negated finger translation: verified in Fusion, this makes the
@@ -140,6 +166,14 @@ class GestureMachine:
         state = self._state
         self._state = _IDLE
         self._cfg = self._pending_cfg
+        if state == _SIMUL:
+            out = []
+            if self._panning:
+                out.append(PanScroll(0.0, 0.0, PH_ENDED))
+            if self._zooming:
+                out.append(ScaledMagnify(0.0, PH_ENDED))
+            self._panning = self._zooming = False
+            return out
         if state == _PAN:
             return [PanScroll(0.0, 0.0, PH_ENDED)]
         if state == _ZOOM:
