@@ -283,3 +283,30 @@ def test_end_recognizer_streams_closes_open_pan_and_zoom_once(tmp_path, monkeypa
     assert types == [22, 30]
     assert _phases([c for c in closing if objc.send_ulong(c[0], objc.sel("type")) == 22]) == [8]
     assert a.end_recognizer_streams() == []
+
+
+def test_design_product_arriving_after_start_turns_navigation_on(tmp_path, monkeypatch):
+    # 2026-11-30: started at Fusion launch (no product yet) or left on the Home tab, the
+    # adapter must pick up a Design product read later by the poll, not only at run()
+    monkeypatch.setattr(adapter, "is_over_canvas", lambda ev, vp: True)
+    a = adapter.TouchAdapter(Config(), PID, lambda: (1000, 800),
+                             settings_path=str(tmp_path / "settings.json"))
+    a.set_product("")
+    assert a.handle(scroll_ev(1), 22) is None and not a.wants_recognizers()
+    a.set_product(adapter.DESIGN_PRODUCT_TYPE)
+    assert a.design and a.wants_recognizers()
+    out = a.handle(scroll_ev(1), 22)
+    assert out and out[0][1] is True        # one-finger touch scroll -> Shift scroll (orbit)
+
+
+def test_set_product_outside_design_resets_only_when_leaving_design(tmp_path, monkeypatch):
+    a = make(tmp_path, monkeypatch=monkeypatch)
+    calls = []
+    monkeypatch.setattr(a, "reset", lambda: calls.append(1) or [])
+    a.set_product("")
+    a.set_product("")                       # polled again: already off, no second reset
+    a.set_product("CAMProductType")
+    assert calls == [1] and not a.design
+    a.set_product(adapter.DESIGN_PRODUCT_TYPE)
+    a.set_product(adapter.DESIGN_PRODUCT_TYPE)
+    assert calls == [1] and a.design

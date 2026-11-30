@@ -28,6 +28,18 @@ project folder. Both are the same add-in; run only the one whose path ends in
 A **Touch Navigation** checkbox appears in **Utilities → Add-Ins**; untick it to turn touch
 navigation off.
 
+### If touch stops working (one finger pans, two fingers do nothing)
+
+FusionTouch orbits by sending Fusion a Shift + scroll, so it only works while Fusion itself
+orbits on **Shift + two-finger trackpad scroll**. Try that first. If it pans instead, this is a
+known Fusion issue on macOS: set **System Settings → Appearance → Show scroll bars** to
+**Always**, then restart Fusion. (With "Automatically", macOS switches scroll-bar style when
+a mouse comes and goes, and Fusion's trackpad navigation changes with it.)
+
+`FusionTouch/debug.log` gets a `STATE` line whenever the add-in's state changes (workspace,
+hook, recognizers, Fusion's navigation preferences). Set `debug_log` to `true` for a line per
+touch event.
+
 ## Settings
 
 `FusionTouch/settings.json` (created when you use the toggle; you can create or edit it by

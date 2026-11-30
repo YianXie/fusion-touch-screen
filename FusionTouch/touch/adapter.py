@@ -85,6 +85,26 @@ def is_over_canvas(nsevent: int, viewport_px: tuple) -> bool:
     return _matches_viewport(hit, win, (vw, vh))
 
 
+def describe_hit(nsevent: int, viewport_px: tuple) -> str:
+    """For debug.log: the view under the event and whether it is taken for the 3D canvas."""
+    s = objc.sel
+    win = objc.send_id(nsevent, s("window"))
+    if not win:
+        return "hit=no-window vp=%sx%s" % tuple(viewport_px or (0, 0))
+    content = objc.send_id(win, s("contentView"))
+    sup = objc.send_id(content, s("superview")) if content else None
+    loc = objc.send_point(nsevent, s("locationInWindow"))
+    pt = objc.send_convert(sup, s("convertPoint:fromView:"), loc, None) if sup else loc
+    hit = objc.send_hit(content, s("hitTest:"), pt) if content else None
+    if not hit:
+        return "hit=none vp=%sx%s" % tuple(viewport_px or (0, 0))
+    size = objc.send_rect(hit, s("bounds")).size
+    return "hit=%s %.0fx%.0f scale=%.1f vp=%sx%s over=%s" % (
+        objc.class_name(hit), size.width, size.height,
+        objc.send_double(win, s("backingScaleFactor")), viewport_px[0], viewport_px[1],
+        bool(viewport_px[0] and viewport_px[1] and _matches_viewport(hit, win, viewport_px)))
+
+
 def _matches_viewport(view: int, win: int, viewport_px: tuple) -> bool:
     vw, vh = viewport_px
     size = objc.send_rect(view, objc.sel("bounds")).size
@@ -168,9 +188,19 @@ class TouchAdapter:
         self._enabled = on
         return closing
 
+    @property
+    def design(self) -> bool:
+        return self._design
+
+    @property
+    def enabled(self) -> bool:
+        return self._enabled
+
     def set_product(self, product_type: str) -> list:
+        """Called on every activation event and polled about once a second, so it resets the
+        gesture state only when leaving Design (not on every call outside it)."""
         design = product_type == DESIGN_PRODUCT_TYPE
-        closing = self.reset() if not design else []
+        closing = self.reset() if self._design and not design else []
         self._design = design
         return closing
 
@@ -204,6 +234,9 @@ class TouchAdapter:
 
     def on_pan(self, state: int, dx: float, dy: float, x: float, y: float, window_number: int) -> list:
         """A step from the touchscreen pan recognizer (touch.panrec)."""
+        if self.cfg.debug_log:
+            self._log_line("RECPAN-IN st=%d d=(%.2f,%.2f) enabled=%s design=%s"
+                           % (state, dx, dy, self._enabled, self._design))
         if not self._enabled or not self._design:
             return []
         if state == 1:
@@ -218,6 +251,9 @@ class TouchAdapter:
 
     def on_zoom(self, state: int, dmag: float, x: float, y: float, window_number: int) -> list:
         """A step from the touchscreen magnification recognizer (touch.panrec)."""
+        if self.cfg.debug_log:
+            self._log_line("RECZOOM-IN st=%d m=%.4f enabled=%s design=%s"
+                           % (state, dmag, self._enabled, self._design))
         if not self._enabled or not self._design:
             return []
         if state == 1:
@@ -242,6 +278,8 @@ class TouchAdapter:
         if not self._enabled or not self._design or ev_type not in CANDIDATE_TYPES:
             return None
         f = read_facts(nsevent, ev_type, True)
+        if self.cfg.debug_log:
+            self._log_raw(nsevent, f)
         if not is_touchscreen(f, self._pid):
             return None
 
@@ -367,11 +405,29 @@ class TouchAdapter:
         hook turns itself off after a burst)."""
         self._log_line("ERROR " + msg)
 
+    def log_state(self, msg: str) -> None:
+        """State changes (product, hook, recognizers) are always written: they are rare and are
+        what tells "touch stopped working" apart from a gesture-handling bug."""
+        self._log_line("STATE " + msg)
+
     def _log_line(self, msg: str) -> None:
         try:
             with open(DEBUG_LOG_PATH, "a", encoding="utf-8") as fh:
                 fh.write("EXP %s\n" % msg)
         except OSError:
+            pass
+
+    def _log_raw(self, nsevent: int, f: EventFacts) -> None:
+        """debug_log: every candidate event before the touchscreen test, with what the canvas
+        hit test sees at the start of a scroll (diagnoses "touch does nothing")."""
+        try:
+            extra = ""
+            if f.kind != SCROLL or (f.momentum_phase == 0 and f.phase in (PH_BEGAN, PH_MAY_BEGIN)):
+                extra = " " + describe_hit(nsevent, self._viewport_px())
+            self._log_line("RAW %.3f %s ph=%d mom=%d pid=%d own=%d ids=%s d=(%.2f,%.2f) mag=%.4f%s" % (
+                f.timestamp, f.kind, f.phase, f.momentum_phase, f.source_pid, self._pid, f.device_ids,
+                f.dx, f.dy, f.magnification, extra))
+        except Exception:
             pass
 
     def _debug(self, f: EventFacts, acts: list, out=None, over=None) -> None:

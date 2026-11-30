@@ -166,3 +166,17 @@ def test_fail_safe_works_again_after_reinstall(recorder):
         for _ in range(7):
             send(scroll_ev())
         assert not h.installed and len(fatal) == round_
+
+
+def test_is_current_detects_a_later_swizzle(recorder):
+    h = EventHook(lambda ev, t: None, lambda msg: None, {22})
+    assert not h.is_current()
+    h.install()
+    assert h.is_current()
+    m = objc.class_getInstanceMethod(objc.object_getClass(NSAPP), objc.sel("sendEvent:"))
+    ours = objc.method_setImplementation(m, h._send_orig_ptr)   # someone replaces us
+    assert not h.is_current()
+    objc.method_setImplementation(m, ours)
+    assert h.is_current()
+    h.remove()
+    assert not h.is_current()

@@ -40,6 +40,8 @@ class EventHook:
         self._flags_method = self._flags_orig_ptr = None
         self._keep = []
         self.installed = False
+        self.forced_dispatches = 0      # diagnostics: Shift-forced events sent ...
+        self.forced_flag_reads = 0      # ... and +[NSEvent modifierFlags] reads during them
 
     # -- lifecycle --------------------------------------------------------------
     def install(self) -> None:
@@ -67,7 +69,10 @@ class EventHook:
 
         def flags_hook(self_, cmd):
             v = flags_orig(self_, cmd)
-            return v | SHIFT if self._force else v
+            if self._force:
+                self.forced_flag_reads += 1
+                return v | SHIFT
+            return v
 
         def send_hook(self_, cmd, event):
             self._on_event(self_, cmd, event)
@@ -90,6 +95,15 @@ class EventHook:
         objc.method_setImplementation(self._flags_method, self._flags_orig_ptr)
         # keep callback objects referenced (self._keep) in case a call is still on the stack
 
+    def is_current(self) -> bool:
+        """True while both swizzled methods still run our code (something installed after us
+        could replace them, silently bypassing the hook). Used for diagnostics."""
+        if not self.installed:
+            return False
+        flags_cb, send_cb = self._keep[2], self._keep[3]
+        return (objc.method_getImplementation(self._send_method) == ctypes.cast(send_cb, V).value
+                and objc.method_getImplementation(self._flags_method) == ctypes.cast(flags_cb, V).value)
+
     def dispatch(self, nsevent: int, force_shift: bool = False) -> None:
         """Send an event (e.g. timer-emitted) straight to Fusion's original sendEvent:."""
         if not self._send_orig:
@@ -99,6 +113,7 @@ class EventHook:
     # -- internals --------------------------------------------------------------
     def _call_orig(self, self_, cmd, event, force_shift: bool) -> None:
         if force_shift:
+            self.forced_dispatches += 1
             self._force = True
             try:
                 self._send_orig(self_, cmd, event)
