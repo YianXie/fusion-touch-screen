@@ -42,6 +42,23 @@ method_getImplementation = _sig(_objc, "method_getImplementation", V, [V])
 method_setImplementation = _sig(_objc, "method_setImplementation", V, [V, V])
 objc_allocateClassPair = _sig(_objc, "objc_allocateClassPair", V, [V, ctypes.c_char_p, ctypes.c_size_t])
 objc_registerClassPair = _sig(_objc, "objc_registerClassPair", None, [V])
+class _DlInfo(ctypes.Structure):
+    _fields_ = [("fname", ctypes.c_char_p), ("fbase", V), ("sname", ctypes.c_char_p), ("saddr", V)]
+
+
+_dladdr = _sig(ctypes.CDLL(None), "dladdr", ctypes.c_int, [V, ctypes.POINTER(_DlInfo)])
+
+
+def describe_address(addr) -> str:
+    """'library:symbol' for a code address (diagnostics: who owns a method implementation)."""
+    info = _DlInfo()
+    if not addr or not _dladdr(addr, ctypes.byref(info)):
+        return "unknown(%s)" % (hex(addr) if addr else "nil")
+    lib = (info.fname or b"?").decode(errors="replace").rsplit("/", 1)[-1]
+    sym = (info.sname or b"?").decode(errors="replace")
+    return "%s:%s" % (lib, sym)
+
+
 class_replaceMethod = _sig(_objc, "class_replaceMethod", V, [V, V, V, ctypes.c_char_p])
 
 _get_int = _sig(_cg, "CGEventGetIntegerValueField", ctypes.c_int64, [V, ctypes.c_uint32])

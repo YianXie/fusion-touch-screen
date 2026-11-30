@@ -31,10 +31,13 @@ navigation off.
 ### If touch stops working (one finger pans, two fingers do nothing)
 
 FusionTouch orbits by sending Fusion a Shift + scroll, so it only works while Fusion itself
-orbits on **Shift + two-finger trackpad scroll**. Try that first. If it pans instead, this is a
-known Fusion issue on macOS: set **System Settings → Appearance → Show scroll bars** to
-**Always**, then restart Fusion. (With "Automatically", macOS switches scroll-bar style when
-a mouse comes and goes, and Fusion's trackpad navigation changes with it.)
+orbits on **Shift + two-finger trackpad scroll**. Try that first; if it pans, restart Fusion.
+
+Fusion hooks `-[NSApplication sendEvent:]` itself once a design opens (NuBase10,
+`-[NSApplication(Tracking) mySendEvent:]`) and takes Shift and gesture state from the events
+it sees there. FusionTouch therefore sends its replacement events from the top of that chain,
+and on stop it never removes a hook installed after its own (an older build did, which broke
+Fusion's own Shift + trackpad orbit until Fusion was restarted).
 
 `FusionTouch/debug.log` gets a `STATE` line whenever the add-in's state changes (workspace,
 hook, recognizers, Fusion's navigation preferences). Set `debug_log` to `true` for a line per

@@ -180,3 +180,56 @@ def test_is_current_detects_a_later_swizzle(recorder):
     assert h.is_current()
     h.remove()
     assert not h.is_current()
+
+
+def test_remove_keeps_a_hook_installed_after_ours(recorder):
+    # 2026-11-30: Fusion hooks +[NSEvent modifierFlags] after the add-in; restoring the system
+    # IMP on stop() deleted Fusion's hook (physical Shift + trackpad orbit died with it)
+    m = objc.class_getInstanceMethod(objc.object_getClass(NSAPP), objc.sel("sendEvent:"))
+    h = EventHook(lambda ev, t: [], lambda msg: None, {22})   # drops every scroll while on
+    h.install()
+    ours = IMP(objc.method_getImplementation(m))
+    later_seen = []
+
+    def later(self_, cmd, ev):
+        later_seen.append(ev)
+        ours(self_, cmd, ev)                 # a well-behaved later hook chains to ours
+    later_cb = IMP(later)
+    objc.method_setImplementation(m, ctypes.cast(later_cb, V))
+    h.remove()
+    assert objc.method_getImplementation(m) == ctypes.cast(later_cb, V).value
+    ev = scroll_ev()
+    send(ev)                                 # ours is now a pass-through to the original
+    assert later_seen == [ev] and recorder == [(ev, False)]
+
+
+def test_replacements_pass_a_hook_installed_after_ours(recorder):
+    # 2026-11-30: Fusion's own sendEvent: hook sits above ours and takes Shift/gesture state
+    # from what it sees; our replacement events must pass through it, and only once
+    m = objc.class_getInstanceMethod(objc.object_getClass(NSAPP), objc.sel("sendEvent:"))
+    rep = scroll_ev()
+    calls = []
+
+    def handler(ev, t):
+        calls.append(ev)
+        return [(rep, True)] if ev != rep else None
+    h = EventHook(handler, lambda msg: None, {22})
+    h.install()
+    ours = IMP(objc.method_getImplementation(m))
+    later_seen = []
+
+    def later(self_, cmd, ev):
+        later_seen.append((ev, shift_now()))
+        ours(self_, cmd, ev)
+    later_cb = IMP(later)
+    objc.method_setImplementation(m, ctypes.cast(later_cb, V))
+    try:
+        orig = scroll_ev()
+        send(orig)
+        h.dispatch(rep, force_shift=False)       # timer-driven sends take the same path
+    finally:
+        objc.method_setImplementation(m, ctypes.cast(ours, V))
+        h.remove()
+    assert calls == [orig]                       # the handler never sees its own output
+    assert later_seen == [(orig, False), (rep, True), (rep, False)]
+    assert recorder == [(rep, True), (rep, False)]

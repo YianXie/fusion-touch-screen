@@ -139,7 +139,7 @@ def _log_state_if_changed(product):
     state = "product=%s design=%s enabled=%s hook=%s hook_current=%s recognizers=%s" % (
         product or "-", _adapter.design, _adapter.enabled,
         bool(_hook and _hook.installed), bool(_hook and _hook.is_current()),
-        _recognizer_desc()) + " " + _nav_prefs()
+        _recognizer_desc()) + " " + _nav_prefs() + " " + (_hook.owners() if _hook else "")
     if state != _last_state:
         _last_state = state
         _adapter.log_state("%s pid=%d at=%s %s" % (time.strftime("%H:%M:%S"), os.getpid(), _HERE, state))

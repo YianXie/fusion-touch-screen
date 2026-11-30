@@ -17,6 +17,8 @@ V = ctypes.c_void_p
 _SEND_IMP = ctypes.CFUNCTYPE(None, V, V, V)
 _FLAGS_IMP = ctypes.CFUNCTYPE(ctypes.c_ulong, V, V)
 SHIFT = 0x20000
+# Hooks (and their ctypes callbacks) left in a method chain must outlive the add-in: see remove().
+_PROCESS_KEEP = ctypes.__dict__.setdefault("_fusiontouch_hook_keep", [])
 
 
 class HookError(Exception):
@@ -40,6 +42,8 @@ class EventHook:
         self._flags_method = self._flags_orig_ptr = None
         self._keep = []
         self.installed = False
+        self._passing = 0               # >0 while our own replacement event travels the chain
+        self._top_cache = (None, None)  # (IMP address, callable) of a hook installed above ours
         self.forced_dispatches = 0      # diagnostics: Shift-forced events sent ...
         self.forced_flag_reads = 0      # ... and +[NSEvent modifierFlags] reads during them
 
@@ -82,6 +86,7 @@ class EventHook:
         flags_cb = _FLAGS_IMP(flags_hook)
         send_cb = _SEND_IMP(send_hook)
         self._keep = [self._send_orig, flags_orig, flags_cb, send_cb]
+        _PROCESS_KEEP.append((self, self._keep))
         objc.method_setImplementation(flags_m, ctypes.cast(flags_cb, V))
         objc.method_setImplementation(send_m, ctypes.cast(send_cb, V))
         self.installed = True
@@ -91,9 +96,16 @@ class EventHook:
             return
         self.installed = False
         self._force = False
-        objc.method_setImplementation(self._send_method, self._send_orig_ptr)
-        objc.method_setImplementation(self._flags_method, self._flags_orig_ptr)
-        # keep callback objects referenced (self._keep) in case a call is still on the stack
+        # Restore a method only while it still runs our code. If something hooked it after us
+        # (Fusion hooks +[NSEvent modifierFlags] itself, 2026-11-30), its hook calls ours as
+        # "the original": putting the system IMP back would delete its hook (Fusion then lost
+        # Shift for trackpad orbit too). Ours stays in that chain as a pass-through instead
+        # (installed is False; _PROCESS_KEEP keeps it alive after the add-in unloads).
+        flags_cb, send_cb = self._keep[2], self._keep[3]
+        if objc.method_getImplementation(self._send_method) == ctypes.cast(send_cb, V).value:
+            objc.method_setImplementation(self._send_method, self._send_orig_ptr)
+        if objc.method_getImplementation(self._flags_method) == ctypes.cast(flags_cb, V).value:
+            objc.method_setImplementation(self._flags_method, self._flags_orig_ptr)
 
     def is_current(self) -> bool:
         """True while both swizzled methods still run our code (something installed after us
@@ -104,30 +116,56 @@ class EventHook:
         return (objc.method_getImplementation(self._send_method) == ctypes.cast(send_cb, V).value
                 and objc.method_getImplementation(self._flags_method) == ctypes.cast(flags_cb, V).value)
 
+    def owners(self) -> str:
+        """Who runs each hooked method now, and what we chained to (diagnostics)."""
+        if not self._send_method:
+            return "send=- flags=-"
+        flags_cb, send_cb = self._keep[2], self._keep[3]
+
+        def who(method, ours):
+            imp = objc.method_getImplementation(method)
+            return "ours" if imp == ctypes.cast(ours, V).value else objc.describe_address(imp)
+        return "send=%s(orig %s) flags=%s(orig %s)" % (
+            who(self._send_method, send_cb), objc.describe_address(self._send_orig_ptr),
+            who(self._flags_method, flags_cb), objc.describe_address(self._flags_orig_ptr))
+
     def dispatch(self, nsevent: int, force_shift: bool = False) -> None:
-        """Send an event (e.g. timer-emitted) straight to Fusion's original sendEvent:."""
+        """Send an event (e.g. timer-emitted) to Fusion, like a replacement event."""
         if not self._send_orig:
             return
         self._call_orig(self._nsapp, objc.sel("sendEvent:"), nsevent, force_shift)
 
     # -- internals --------------------------------------------------------------
     def _call_orig(self, self_, cmd, event, force_shift: bool) -> None:
+        """Deliver a replacement event from the top of the sendEvent: chain.
+
+        Fusion hooks sendEvent: itself once a design opens (NuBase10 -[NSApplication(Tracking)
+        mySendEvent:], seen 2026-11-30), above ours, and takes Shift and gesture state from the
+        events it sees there. Sent straight to the IMP below ours, our replacements bypassed it,
+        so Fusion panned on our Shift scrolls and ignored our pans and pinches. Sent from the top,
+        they pass every hook; when one reaches ours it goes straight on (_passing)."""
+        top = objc.method_getImplementation(self._send_method) if self._send_method else None
+        send = self._send_orig
+        if self.installed and top and top != ctypes.cast(self._keep[3], V).value:
+            if self._top_cache[0] != top:
+                self._top_cache = (top, _SEND_IMP(top))
+            send = self._top_cache[1]
         if force_shift:
             self.forced_dispatches += 1
-            self._force = True
-            try:
-                self._send_orig(self_, cmd, event)
-            finally:
-                self._force = False
-        else:
-            self._send_orig(self_, cmd, event)
+        self._passing += 1
+        self._force = force_shift
+        try:
+            send(self_, cmd, event)
+        finally:
+            self._force = False
+            self._passing -= 1
 
     def _on_event(self, self_, cmd, event) -> None:
         try:
             ev_type = objc.send_ulong(event, objc.sel("type"))
         except Exception:
             ev_type = -1
-        if ev_type not in self._candidates or not self.installed:
+        if ev_type not in self._candidates or not self.installed or self._passing:
             self._send_orig(self_, cmd, event)
             return
         try:
